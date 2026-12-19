@@ -1,8 +1,8 @@
-name: Actualizar EPG 2 Semanas
+name: Actualizar EPG Cada 3 Horas
 on:
   schedule:
-    # Se ejecuta todos los días a las 04:00 AM hora de Chile (07:00 UTC)
-    - cron: '0 7 * * *'
+    # Se ejecuta automáticamente cada 3 horas (00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00, 21:00 UTC)
+    - cron: '0 */3 * * *'
   push:
     # También se ejecuta solo cada vez que edites canales.json
     paths:
