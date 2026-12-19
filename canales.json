@@ -6,57 +6,56 @@
       [
         "00:00",
         "06:00",
-        "Trasnoche Continua",
-        "Emisión ininterrumpida de animación clásica durante toda la madrugada.",
-        "unico"
+        "Trasnoche Cartoon: Clásicos sin Cortes",
+        "Maratón nocturna con las mejores joyas animadas de los años 90 y 2000. Episodios clásicos ininterrumpidos para acompañar la madrugada."
       ],
       [
         "06:00",
         "10:00",
-        "Programa Matutino",
-        "Selección continua para comenzar el día.",
+        "Buenos Días Cartoon: Hora Acme",
+        "Cuatro horas continuas con las caricaturas más icónicas de la era dorada, llenas de comedia clásica y diversión para empezar la mañana.",
         "unico"
       ],
       [
         "10:00",
         "12:00",
-        "Bloque Matinal",
-        "Programación clásica de media mañana en emisión horaria.",
+        "Hora Cartoon",
+        "Una hora completa con episodios clásicos llenos de humor, locuras y las caricaturas más recordadas de los años 90 y 2000.",
         1
       ],
       [
         "12:00",
         "14:00",
-        "Especial de Mediodía",
-        "Programa continuo de dos horas con lo mejor del catálogo.",
+        "Mediodía Cartoon: Especial Retro",
+        "Dos horas continuas con las caricaturas más divertidas y los episodios favoritos de los fans para acompañar la hora de almuerzo.",
         "unico"
       ],
       [
         "14:00",
         "17:00",
-        "Tarde Animada",
-        "Selección vespertina de episodios clásicos en bloques de una hora.",
+        "Cartoon Cartoons",
+        "Una hora completa con las caricaturas más icónicas de la era dorada, cargada de humor, travesuras y nostalgia de los años 90 y 2000.",
         1
       ],
       [
         "17:00",
         "19:00",
-        "Maratón Vespertino",
-        "Programa continuo de dos horas antes del horario estelar.",
+        "Maratón Cartoon",
+        "Dos horas seguidas sin respiro con las caricaturas que hicieron historia. ¡Prepárate para una dosis doble de locuras, risas y pura nostalgia animada antes de que caiga la noche!",
         "unico"
       ],
       [
         "19:00",
         "22:00",
-        "Horario Estelar",
-        "Selección destacada en horario prime en bloques de una hora.",
+        "Noche de Cartoons",
+        "¡La pantalla se enciende en horario estelar! Una hora completa con los episodios más legendarios, humor sin filtros y la magia clásica de los años 90 y 2000.",
         1
       ],
       [
         "22:00",
         "24:00",
-        "Programa Nocturno",
-        "Emisión continua de cierre hasta la medianoche.",
+        "Última Función Cartoon",
+        "Antes de que termine el día, disfruta dos horas seguidas con los episodios más locos, oscuros e inolvidables de la época dorada.",
         "unico"
       ]
     ]
