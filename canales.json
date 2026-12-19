@@ -39,6 +39,19 @@
     ]
   },
   {
+    "id": "tvcoihueco.cl",
+    "nombre": "TV Coihueco",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "TV Coihueco: Nuestra Señal",
+        "Desde los pies de la cordillera en la Región de Ñuble, llevamos a tu pantalla el acontecer de Coihueco: noticias locales, tradiciones campesinas, música folclórica, panoramas rurales y el protagonismo de nuestra gente.",
+        0.5
+      ]
+    ]
+  },
+  {
     "id": "cn.classic.fans",
     "nombre": "Cartoon Network Classic",
     "programas": [
