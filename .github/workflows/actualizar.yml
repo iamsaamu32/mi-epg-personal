@@ -1,12 +1,13 @@
 name: Actualizar EPG 2 Semanas
 on:
   schedule:
-    # Se ejecuta automáticamente los días 1 y 15 de cada mes a las 04:00 AM (hora de Chile)
-    - cron: '0 7 * * 1'
+    # Se ejecuta todos los días a las 04:00 AM hora de Chile (07:00 UTC)
+    - cron: '0 7 * * *'
   push:
     # También se ejecuta solo cada vez que edites canales.json
     paths:
       - 'canales.json'
+      - 'externos.json'
   workflow_dispatch: # Te permite ejecutarlo manualmente cuando quieras
 
 permissions:
