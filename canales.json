@@ -257,6 +257,185 @@
     ]
   },
   {
+    "id": "aventura.wbd",
+    "nombre": "Aventura by WarnerTV",
+    "programas": [
+      [
+        "00:00",
+        "06:00",
+        "Territorio Hostil: Expedición Nocturna",
+        "Cuando cae la oscuridad en los rincones más remotos del planeta, comienza la verdadera prueba de resistencia. Crónicas de supervivencia y exploración durante toda la madrugada.",
+        "unico"
+      ],
+      [
+        "06:00",
+        "10:00",
+        "Rutas Salvajes: Amanecer en la Naturaleza",
+        "Un recorrido por senderos extremos, parques naturales y destinos indómitos para comenzar el día con espíritu explorador.",
+        1
+      ],
+      [
+        "10:00",
+        "13:00",
+        "Instinto Animal: Mundo Indómito",
+        "Adéntrate en los hábitats más peligrosos de la Tierra para conocer de cerca a los depredadores y criaturas más sorprendentes de la vida silvestre.",
+        1.5
+      ],
+      [
+        "13:00",
+        "15:00",
+        "Adrenalina Pura: Desafío Extremo",
+        "Episodios dinámicos cargados de acción, velocidad y hazañas al aire libre para acompañar la tarde.",
+        0.5
+      ],
+      [
+        "15:00",
+        "18:00",
+        "Horizontes Extremos: Cumbres y Océanos",
+        "Desde las cordilleras más altas hasta las profundidades marinas más inexploradas. Grandes travesías y documentales de aventura en bloques de hora y media.",
+        1.5
+      ],
+      [
+        "18:00",
+        "21:00",
+        "Supervivencia sin Límites",
+        "Sin mapa, sin refugio y contra las fuerzas de la naturaleza. Acompaña a expertos y aventureros en misiones reales donde cada decisión es vital.",
+        1
+      ],
+      [
+        "21:00",
+        "24:00",
+        "Especial Aventura WarnerTV: En lo Profundo",
+        "Tres horas ininterrumpidas con producciones épicas de exploración, expediciones extremas y naturaleza indómita en horario estelar.",
+        "unico"
+      ]
+    ]
+  },
+  {
+    "id": "sobrenatural.wbd",
+    "nombre": "Expedientes Sobrenaturales by WarnerTV",
+    "programas": [
+      [
+        "00:00",
+        "04:00",
+        "La Hora Bruja: Investigación Paranormal",
+        "En plena madrugada, cuando el silencio lo invade todo, expertos en fenómenos inexplicables se adentran en los sitios más embrujados en busca de evidencia real.",
+        2
+      ],
+      [
+        "04:00",
+        "08:00",
+        "Ecos del Más Allá: Relatos de Medianoche",
+        "Cuatro horas continuas con testimonios estremecedores, apariciones inexplicables y sucesos paranormales que desafían toda explicación científica.",
+        "unico"
+      ],
+      [
+        "08:00",
+        "11:00",
+        "Objetos Malditos y Enigmas Históricos",
+        "Detrás de reliquias antiguas y misterios sin resolver se esconden historias oscuras. Un recorrido por los casos más intrigantes registrados a lo largo del tiempo.",
+        1
+      ],
+      [
+        "11:00",
+        "13:00",
+        "Captado en Cámara: Evidencia Inexplicable",
+        "Episodios dinámicos de media hora analizando grabaciones reales, psicofonías y registros visuales de actividad paranormal alrededor del mundo.",
+        0.5
+      ],
+      [
+        "13:00",
+        "16:00",
+        "Arquitectura del Miedo: Lugares Abandonados",
+        "Antiguos sanatorios, hoteles clausurados y mansiones en ruinas guardan secretos inquietantes. Exploraciones de hora y media en escenarios cargados de historia.",
+        1.5
+      ],
+      [
+        "16:00",
+        "18:00",
+        "Leyendas Urbanas y Mitos Ocultos",
+        "Media hora tras otra desentrañando el origen real detrás de las historias más escalofriantes del folclore popular y los relatos que pasan de generación en generación.",
+        0.5
+      ],
+      [
+        "18:00",
+        "21:00",
+        "Contacto Desconocido: Enigmas del Cosmos",
+        "Avistamientos inexplicables, archivos desclasificados y fenómenos aéreos no identificados en la antesala de la noche.",
+        1
+      ],
+      [
+        "21:00",
+        "24:00",
+        "Archivos Clasificados: Especial Sobrenatural",
+        "Horario estelar con los expedientes más perturbadores, posesiones, fenómenos poltergeist e investigaciones de alto impacto para cerrar la jornada.",
+        1.5
+      ]
+    ]
+  },
+  {
+    "id": "bodasplus.wbd",
+    "nombre": "Bodas+ by WarnerTV",
+    "programas": [
+      [
+        "00:00",
+        "05:00",
+        "Romance sin Pausa: Trasnoche Nupcial",
+        "Cinco horas continuas con las historias de amor más conmovedoras, pedidas de mano inolvidables y ceremonias llenas de emoción durante toda la madrugada.",
+        "unico"
+      ],
+      [
+        "05:00",
+        "08:00",
+        "Crónicas del Altar: Rumbo al Sí",
+        "Desde los primeros preparativos hasta el momento de caminar hacia el altar. Acompaña a las parejas en los días previos al evento más importante de sus vidas.",
+        1.5
+      ],
+      [
+        "08:00",
+        "12:00",
+        "El Vestido Soñado: Prueba de Estilo",
+        "Encajes, sedas y diseños exclusivos en una búsqueda llena de emociones. Expertos en moda nupcial ayudan a cada novia a encontrar el traje perfecto en episodios de media hora.",
+        0.5
+      ],
+      [
+        "12:00",
+        "15:00",
+        "Arquitectos de Bodas: Diseño y Banquete",
+        "Flores, decoración, pasteles monumentales y logística contrarreloj. Los mejores organizadores de eventos hacen realidad celebraciones espectaculares.",
+        1
+      ],
+      [
+        "15:00",
+        "18:00",
+        "Destinos de Ensueño: Bodas por el Mundo",
+        "Playas paradisíacas, castillos históricos y viñedos románticos sirven de escenario para enlaces matrimoniales únicos en bloques de hora y media.",
+        1.5
+      ],
+      [
+        "18:00",
+        "20:00",
+        "Estilo Nupcial: Transformación Total",
+        "Asesoría de imagen, peinados y detalles de última hora para que novias e invitados deslumbren en la celebración en episodios de treinta minutos.",
+        0.5
+      ],
+      [
+        "20:00",
+        "22:00",
+        "Grandes Celebraciones: Horario Estelar",
+        "Bodas de alto nivel, presupuestos sin límites y fiestas inolvidables donde el lujo y el romance son los verdaderos protagonistas de la noche.",
+        1
+      ],
+      [
+        "22:00",
+        "24:00",
+        "Especial Bodas+: El Gran Día",
+        "Dos horas ininterrumpidas con los momentos más emotivos, votos matrimoniales y celebraciones espectaculares para cerrar la jornada.",
+        "unico"
+      ]
+    ]
+  },
+  {
     "id": "cn.classic.fans",
     "nombre": "Cartoon Network Classic",
     "programas": [
