@@ -91,40 +91,60 @@ for ext in canales_externos:
     cid = saxutils.escape(ext["id"])
     url = ext["url"]
     try:
-        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-        with urllib.request.urlopen(req, timeout=20) as resp:
+        headers = {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+            'Accept': 'application/json, text/plain, */*',
+            'Accept-Language': 'es-CL,es;q=0.9,en;q=0.8',
+            'Referer': 'https://40mediagroup.com',
+            'Origin': 'https://40mediagroup.com'
+        }
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=25) as resp:
             datos = json.loads(resp.read().decode('utf-8'))
             
-        for prog in datos.get("programmes", []):
-            # Convertir hora ISO UTC (+00:00) a hora oficial de Chile
-            dt_ini = datetime.datetime.fromisoformat(prog["start"]).astimezone(tz)
-            dt_fin = datetime.datetime.fromisoformat(prog["stop"]).astimezone(tz)
+        # Soporta {"programmes": [...]}, {"programs": [...]} o lista directa [...]
+        if isinstance(datos, list):
+            lista_progs = datos
+        else:
+            lista_progs = datos.get("programmes") or datos.get("programs") or []
+            
+        contador = 0
+        for prog in lista_progs:
+            inicio_raw = prog.get("start")
+            fin_raw = prog.get("stop") or prog.get("end")
+            if not inicio_raw or not fin_raw:
+                continue
+                
+            # Soporta formato ISO con 'Z' o '+00:00'
+            dt_ini = datetime.datetime.fromisoformat(inicio_raw.replace("Z", "+00:00")).astimezone(tz)
+            dt_fin = datetime.datetime.fromisoformat(fin_raw.replace("Z", "+00:00")).astimezone(tz)
             
             str_inicio = dt_ini.strftime("%Y%m%d%H%M%S %z")
             str_fin = dt_fin.strftime("%Y%m%d%H%M%S %z")
             
-            titulo_esc = saxutils.escape(prog.get("title") or "Sin título")
+            titulo_esc = saxutils.escape(str(prog.get("title") or prog.get("name") or "Sin título"))
             lineas.append(f'  <programme start="{str_inicio}" stop="{str_fin}" channel="{cid}">')
             lineas.append(f'    <title lang="es">{titulo_esc}</title>')
             
             if prog.get("subtitle"):
-                sub_esc = saxutils.escape(prog["subtitle"])
+                sub_esc = saxutils.escape(str(prog["subtitle"]))
                 lineas.append(f'    <sub-title lang="es">{sub_esc}</sub-title>')
                 
-            if prog.get("desc"):
-                desc_esc = saxutils.escape(prog["desc"])
+            if prog.get("desc") or prog.get("description"):
+                desc_esc = saxutils.escape(str(prog.get("desc") or prog.get("description")))
                 lineas.append(f'    <desc lang="es">{desc_esc}</desc>')
                 
             if prog.get("category"):
-                cat_esc = saxutils.escape(prog["category"])
+                cat_esc = saxutils.escape(str(prog["category"]))
                 lineas.append(f'    <category lang="es">{cat_esc}</category>')
                 
             if prog.get("icon"):
-                icon_esc = saxutils.escape(prog["icon"])
+                icon_esc = saxutils.escape(str(prog["icon"]))
                 lineas.append(f'    <icon src="{icon_esc}" />')
                 
             lineas.append('  </programme>')
-        print(f"OK externo: {ext['nombre']}")
+            contador += 1
+        print(f"OK externo: {ext['nombre']} ({contador} programas agregados)")
     except Exception as e:
         print(f"Error descargando {ext['nombre']}: {e}")
 
