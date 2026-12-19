@@ -13,6 +13,19 @@
     ]
   },
   {
+    "id": "canal1.nuble.cl",
+    "nombre": "Canal 1 Ñuble",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Canal 1 Ñuble",
+        "Señal televisiva regional desde Chillán con noticias locales, actualidad, servicio comunitario, cultura y entretención para toda la Región de Ñuble.",
+        2
+      ]
+    ]
+  },
+  {
     "id": "cn.classic.fans",
     "nombre": "Cartoon Network Classic",
     "programas": [
