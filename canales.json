@@ -4,43 +4,62 @@
     "nombre": "Cartoon Network Classic",
     "programas": [
       [
-        "Clásicos de la Mañana",
-        "Selección continua de animación retro para comenzar el día."
+        "00:00",
+        "06:00",
+        "Trasnoche Continua",
+        "Emisión ininterrumpida de animación clásica durante toda la madrugada.",
+        "unico"
       ],
       [
-        "Tarde de Animación",
-        "Bloque con los mejores episodios clásicos de todos los tiempos."
+        "06:00",
+        "10:00",
+        "Programa Matutino",
+        "Selección continua para comenzar el día.",
+        "unico"
       ],
       [
-        "Maratón Nostalgia",
-        "Programación animada ininterrumpida en su idioma original y doblaje clásico."
+        "10:00",
+        "12:00",
+        "Bloque Matinal",
+        "Programación clásica de media mañana en emisión horaria.",
+        1
       ],
       [
-        "Especial Nocturno",
-        "Selección de capítulos destacados para cerrar la jornada."
-      ]
-    ]
-  },
-  {
-    "id": "simpson.247",
-    "nombre": "Los Simpson 24/7",
-    "programas": [
-      [
-        "Transmisión Continua: Mañana",
-        "Episodios seguidos sin cortes comerciales."
+        "12:00",
+        "14:00",
+        "Especial de Mediodía",
+        "Programa continuo de dos horas con lo mejor del catálogo.",
+        "unico"
       ],
       [
-        "Bloque de Mediodía",
-        "Selección aleatoria de capítulos clásicos y modernos."
+        "14:00",
+        "17:00",
+        "Tarde Animada",
+        "Selección vespertina de episodios clásicos en bloques de una hora.",
+        1
       ],
       [
-        "Maratón de la Tarde",
-        "Horas continuas de comedia animada para toda la familia."
+        "17:00",
+        "19:00",
+        "Maratón Vespertino",
+        "Programa continuo de dos horas antes del horario estelar.",
+        "unico"
       ],
       [
-        "Sesión Nocturna 24/7",
-        "Emisión ininterrumpida durante toda la noche y madrugada."
+        "19:00",
+        "22:00",
+        "Horario Estelar",
+        "Selección destacada en horario prime en bloques de una hora.",
+        1
+      ],
+      [
+        "22:00",
+        "24:00",
+        "Programa Nocturno",
+        "Emisión continua de cierre hasta la medianoche.",
+        "unico"
       ]
     ]
   }
 ]
+
