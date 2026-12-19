@@ -1,5 +1,18 @@
 [
   {
+    "id": "girovisualnoticias.cl",
+    "nombre": "Girovisual Solo Noticias",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Noticias en Girovisual",
+        "Transmisión informativa continua desde la Región de Valparaíso para todo Chile. Actualidad regional, nacional e internacional, entrevistas, debate político y ediciones en vivo.",
+        1
+      ]
+    ]
+  },
+  {
     "id": "rtv.nuble.cl",
     "nombre": "RTV Ñuble",
     "programas": [
