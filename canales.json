@@ -26,6 +26,19 @@
     ]
   },
   {
+    "id": "vltv.cl",
+    "nombre": "VLTV",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "VLTV Una Nueva TV",
+        "Señal televisiva regional desde el Valle del Loncomilla (Región del Maule) con noticieros locales, magazine matinal, salud, deporte y cultura comunitaria para toda la familia.",
+        1.5
+      ]
+    ]
+  },
+  {
     "id": "cn.classic.fans",
     "nombre": "Cartoon Network Classic",
     "programas": [
