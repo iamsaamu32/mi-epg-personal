@@ -52,6 +52,97 @@
     ]
   },
   {
+    "id": "juntostv.cl",
+    "nombre": "Juntos TV",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Juntos TV",
+        "Señal televisiva regional desde Yumbel para toda la Región del Biobío. Noticias comunales, eventos culturales, tradiciones locales y actualidad comunitaria de Yumbel, Laja, Cabrero, Mulchén y el Gran Concepción.",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "pacificotv.cl",
+    "nombre": "Pacífico Televisión",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Pacífico Televisión",
+        "Con 30 años de trayectoria desde Los Ángeles para toda la Provincia de Biobío, llevamos a tu pantalla noticias verificadas, cobertura en terreno, cultura, deporte y producciones originales con identidad local.",
+        1.5
+      ]
+    ]
+  },
+  {
+    "id": "concepciontv.cl",
+    "nombre": "Concepción TV",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Concepción TV",
+        "Desde el corazón del Gran Concepción para toda la Región del Biobío, llevamos a tu pantalla contingencia regional, matinales en vivo, conversación ciudadana, emprendimiento, historia y patrimonio local.",
+        0,5
+      ]
+    ]
+  },
+  {
+    "id": "dinamicatv.cl",
+    "nombre": "Dinámica TV",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Dinámica TV",
+        "Señal televisiva regional desde Coronel conectando a Lota y la Provincia de Arauco (Región del Biobío) con noticias locales, actualidad, conversación ciudadana, emprendimiento y música.",
+        1.5
+      ]
+    ]
+  },
+  {
+    "id": "clubtv.cl",
+    "nombre": "Club TV",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Club TV: Nuestra Señal",
+        "La pantalla que acompaña el día a día de Santa Juana y sus sectores rurales. Conversación cercana, emprendedores locales, eventos comunitarios y música para compartir en familia.",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "corcubiotv.cl",
+    "nombre": "Corcubio TV",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Programación Corcubio TV",
+        "Señal televisiva de la Corporación Cultural Biobío dedicada las 24 horas al arte y la cultura. Disfruta de conciertos de música clásica, presentaciones sinfónicas y espacios dedicados a la creación artística y el patrimonio de la Región del Biobío.",
+        1.5
+      ]
+    ]
+  },
+  {
+    "id": "expreziontv.cl",
+    "nombre": "Exprezión TV",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Exprezión TV",
+        "Desde Los Álamos para toda la Provincia de Arauco y el país, llevamos a tu pantalla noticieros locales, deporte provincial, magazines de conversación, cultura y el acontecer comunitario más cerca de ti.",
+        0.5
+      ]
+    ]
+  },
+  {
     "id": "cn.classic.fans",
     "nombre": "Cartoon Network Classic",
     "programas": [
