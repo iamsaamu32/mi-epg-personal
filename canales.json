@@ -143,6 +143,45 @@
     ]
   },
   {
+    "id": "tv5angol.cl",
+    "nombre": "TV5 Angol",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "TV5 Angol",
+        "La ventana televisiva de la capital de Malleco. Espacios de conversación, el acontecer de nuestros vecinos, tradiciones de La Araucanía Norte, música y compañía durante toda la jornada.",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "uct.araucania.cl",
+    "nombre": "UCT Araucanía",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "UCT Araucanía",
+        "Señal televisiva de la Universidad Católica de Temuco que retrata la identidad de La Araucanía, su interculturalidad, sabiduría mapuche, naturaleza, divulgación científica, arte y actualidad regional.",
+        1.5
+      ]
+    ]
+  },
+  {
+    "id": "primitivostv.cl",
+    "nombre": "Primitivos TV",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Primitivos TV",
+        "La ventana televisiva de Valdivia con identidad propia. Conversación cercana, gastronomía local, panoramas fluviales, actualidad regional y espacios comunitarios emitidos las 24 horas.",
+        1.5
+      ]
+    ]
+  },
+  {
     "id": "cn.classic.fans",
     "nombre": "Cartoon Network Classic",
     "programas": [
