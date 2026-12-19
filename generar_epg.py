@@ -13,6 +13,10 @@ inicio_dia = ahora.replace(hour=0, minute=0, second=0, microsecond=0)
 
 TOTAL_DIAS = 14
 
+def a_minutos(hora_str):
+    partes = hora_str.split(":")
+    return int(partes[0]) * 60 + (int(partes[1]) if len(partes) > 1 else 0)
+
 lineas = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<tv generator-info-name="EPG-Personal-Auto">'
@@ -33,29 +37,28 @@ for dia in range(TOTAL_DIAS):
     for canal in canales:
         cid = saxutils.escape(canal["id"])
         programas = canal["programas"]
-        paso_canal = canal.get("duracion_bloque", 1)
+        paso_canal_horas = canal.get("duracion_bloque", 1)
         
         if len(programas[0]) >= 4:
             for item in programas:
                 h_inicio_str, h_fin_str, titulo, desc = item[:4]
-                # Si tiene un 5to elemento (ej. "unico", 1, 2, 6), lo usa; si no, usa el del canal
-                modo_tramo = item[4] if len(item) >= 5 else paso_canal
+                modo_tramo = item[4] if len(item) >= 5 else paso_canal_horas
                 
-                h_ini = int(h_inicio_str.split(":")[0])
-                h_fin = int(h_fin_str.split(":")[0])
-                if h_fin <= h_ini:
-                    h_fin += 24
+                m_ini = a_minutos(h_inicio_str)
+                m_fin = a_minutos(h_fin_str)
+                if m_fin <= m_ini:
+                    m_fin += 24 * 60
                 
                 titulo_esc = saxutils.escape(titulo)
                 desc_esc = saxutils.escape(desc)
                 
-                # Si es "unico", crea 1 solo bloque continuo de h_ini a h_fin
-                paso_actual = (h_fin - h_ini) if modo_tramo == "unico" else int(modo_tramo)
+                # Convierte horas a minutos (ej: 0.5 -> 30 min, 1 -> 60 min, "unico" -> todo el tramo)
+                paso_min = (m_fin - m_ini) if modo_tramo == "unico" else int(round(float(modo_tramo) * 60))
                 
-                for h in range(h_ini, h_fin, paso_actual):
-                    fin_sub = min(h + paso_actual, h_fin)
-                    inicio_bloque = fecha_base + datetime.timedelta(hours=h)
-                    fin_bloque = fecha_base + datetime.timedelta(hours=fin_sub)
+                for m in range(m_ini, m_fin, paso_min):
+                    fin_sub = min(m + paso_min, m_fin)
+                    inicio_bloque = fecha_base + datetime.timedelta(minutes=m)
+                    fin_bloque = fecha_base + datetime.timedelta(minutes=fin_sub)
                     
                     str_inicio = inicio_bloque.strftime("%Y%m%d%H%M%S %z")
                     str_fin = fin_bloque.strftime("%Y%m%d%H%M%S %z")
@@ -65,11 +68,11 @@ for dia in range(TOTAL_DIAS):
                     lineas.append(f'    <desc lang="es">{desc_esc}</desc>')
                     lineas.append('  </programme>')
         else:
-            paso_actual = 24 if paso_canal == "unico" else int(paso_canal)
-            for idx, h in enumerate(range(0, 24, paso_actual)):
-                fin_sub = min(h + paso_actual, 24)
-                inicio_bloque = fecha_base + datetime.timedelta(hours=h)
-                fin_bloque = fecha_base + datetime.timedelta(hours=fin_sub)
+            paso_min = (24 * 60) if paso_canal_horas == "unico" else int(round(float(paso_canal_horas) * 60))
+            for idx, m in enumerate(range(0, 24 * 60, paso_min)):
+                fin_sub = min(m + paso_min, 24 * 60)
+                inicio_bloque = fecha_base + datetime.timedelta(minutes=m)
+                fin_bloque = fecha_base + datetime.timedelta(minutes=fin_sub)
                 
                 titulo, desc = programas[idx % len(programas)]
                 titulo_esc = saxutils.escape(titulo)
