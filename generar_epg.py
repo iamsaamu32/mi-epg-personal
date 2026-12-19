@@ -33,12 +33,14 @@ for dia in range(TOTAL_DIAS):
     for canal in canales:
         cid = saxutils.escape(canal["id"])
         programas = canal["programas"]
-        # Por defecto divide en 1 hora, salvo que el canal indique otro valor (ej: 6)
-        paso = canal.get("duracion_bloque", 1)
+        paso_canal = canal.get("duracion_bloque", 1)
         
-        # Modo 1: Franjas horarias reales ["00:00", "06:00", "Título", "Desc"]
-        if len(programas[0]) == 4:
-            for h_inicio_str, h_fin_str, titulo, desc in programas:
+        if len(programas[0]) >= 4:
+            for item in programas:
+                h_inicio_str, h_fin_str, titulo, desc = item[:4]
+                # Si tiene un 5to elemento (ej. "unico", 1, 2, 6), lo usa; si no, usa el del canal
+                modo_tramo = item[4] if len(item) >= 5 else paso_canal
+                
                 h_ini = int(h_inicio_str.split(":")[0])
                 h_fin = int(h_fin_str.split(":")[0])
                 if h_fin <= h_ini:
@@ -47,8 +49,11 @@ for dia in range(TOTAL_DIAS):
                 titulo_esc = saxutils.escape(titulo)
                 desc_esc = saxutils.escape(desc)
                 
-                for h in range(h_ini, h_fin, paso):
-                    fin_sub = min(h + paso, h_fin)
+                # Si es "unico", crea 1 solo bloque continuo de h_ini a h_fin
+                paso_actual = (h_fin - h_ini) if modo_tramo == "unico" else int(modo_tramo)
+                
+                for h in range(h_ini, h_fin, paso_actual):
+                    fin_sub = min(h + paso_actual, h_fin)
                     inicio_bloque = fecha_base + datetime.timedelta(hours=h)
                     fin_bloque = fecha_base + datetime.timedelta(hours=fin_sub)
                     
@@ -60,9 +65,9 @@ for dia in range(TOTAL_DIAS):
                     lineas.append(f'    <desc lang="es">{desc_esc}</desc>')
                     lineas.append('  </programme>')
         else:
-            # Modo 2: Rotación circular simple cada 'paso' horas
-            for idx, h in enumerate(range(0, 24, paso)):
-                fin_sub = min(h + paso, 24)
+            paso_actual = 24 if paso_canal == "unico" else int(paso_canal)
+            for idx, h in enumerate(range(0, 24, paso_actual)):
+                fin_sub = min(h + paso_actual, 24)
                 inicio_bloque = fecha_base + datetime.timedelta(hours=h)
                 fin_bloque = fecha_base + datetime.timedelta(hours=fin_sub)
                 
