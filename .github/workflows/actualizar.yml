@@ -1,0 +1,36 @@
+name: Actualizar EPG 2 Semanas
+on:
+  schedule:
+    # Se ejecuta automáticamente los días 1 y 15 de cada mes a las 04:00 AM (hora de Chile)
+    - cron: '0 7 1,15 * *'
+  push:
+    # También se ejecuta solo cada vez que edites canales.json
+    paths:
+      - 'canales.json'
+  workflow_dispatch: # Te permite ejecutarlo manualmente cuando quieras
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generar nueva guía EPG
+        run: python3 generar_epg.py
+
+      - name: Guardar archivos en GitHub
+        run: |
+          git config user.name "EPG Bot"
+          git config user.email "bot@https://github.com"
+          git add guia.xml guia.xml.gz
+          git commit -m "Actualización automática EPG (2 semanas)" || exit 0
+          git push
