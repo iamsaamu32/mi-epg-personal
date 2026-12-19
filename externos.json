@@ -38,5 +38,20 @@
     "id": "ent.life",
     "nombre": "ENT Life",
     "url": "https://api.40mediagroup.com/xmltv/programacion/entlife/guia.json"
+  },
+  {
+    "id": "totalmusic",
+    "nombre": "Totalmusic",
+    "url": "https://api.40mediagroup.com/xmltv/programacion/totalmusic/guia.json"
+  },
+  {
+    "id": "totalmusic80s",
+    "nombre": "Totalmusic 80s",
+    "url": "https://api.40mediagroup.com/xmltv/programacion/totalmusic80s/guia.json"
+  },
+    {
+    "id": "totalmusic00s",
+    "nombre": "Totalmusic 2000s",
+    "url": "https://api.40mediagroup.com/xmltv/programacion/totalmusic00s/guia.json"
   }
 ]
