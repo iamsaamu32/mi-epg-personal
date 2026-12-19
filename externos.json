@@ -1,5 +1,40 @@
 [
   {
+    "id": "ent.channel",
+    "nombre": "ENT Channel",
+    "url": "https://api.40mediagroup.com/xmltv/programacion/entchannel/guia.json"
+  },
+  {
+    "id": "ent.family",
+    "nombre": "ENT Family",
+    "url": "https://api.40mediagroup.com/xmltv/programacion/entfamily/guia.json"
+  },
+  {
+    "id": "ent.extreme",
+    "nombre": "ENT Extreme",
+    "url": "https://api.40mediagroup.com/xmltv/programacion/entextreme/guia.json"
+  },
+  {
+    "id": "ent.movies",
+    "nombre": "ENT Movies",
+    "url": "https://api.40mediagroup.com/xmltv/programacion/entmovies/guia.json"
+  },
+  {
+    "id": "ent.comedy",
+    "nombre": "ENT Comedy",
+    "url": "https://api.40mediagroup.com/xmltv/programacion/entcomedy/guia.json"
+  },
+  {
+    "id": "ent.drama",
+    "nombre": "ENT Drama",
+    "url": "https://api.40mediagroup.com/xmltv/programacion/entdrama/guia.json"
+  },
+  {
+    "id": "ent.classic",
+    "nombre": "ENT Classic",
+    "url": "https://api.40mediagroup.com/xmltv/programacion/entclassic/guia.json"
+  },
+  {
     "id": "ent.life",
     "nombre": "ENT Life",
     "url": "https://api.40mediagroup.com/xmltv/programacion/entlife/guia.json"
