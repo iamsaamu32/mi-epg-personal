@@ -119,8 +119,8 @@ for ext in canales_externos:
             dt_ini = datetime.datetime.fromisoformat(inicio_raw.replace("Z", "+00:00")).astimezone(tz)
             dt_fin = datetime.datetime.fromisoformat(fin_raw.replace("Z", "+00:00")).astimezone(tz)
             
-            str_inicio = dt_ini.strftime("%Y%m%d%H%M%S %z")
-            str_fin = dt_fin.strftime("%Y%m%d%H%M%S %z")
+            str_inicio = dt_ini.strftime("%Y%m%d%H%M00 %z")
+            str_fin = dt_fin.strftime("%Y%m%d%H%M00 %z")
             
             titulo_esc = saxutils.escape(str(prog.get("title") or prog.get("name") or "Sin título"))
             lineas.append(f'  <programme start="{str_inicio}" stop="{str_fin}" channel="{cid}">')
