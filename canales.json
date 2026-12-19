@@ -195,6 +195,68 @@
     ]
   },
   {
+    "id": "tudiscovery.wbd",
+    "nombre": "Tu Discovery by WarnerTV",
+    "programas": [
+      [
+        "00:00",
+        "06:00",
+        "Expedientes Nocturnos: Misterios sin Resolver",
+        "Cuando cae la noche comienza la investigación. Enigmas históricos, fenómenos inexplicables y casos reales que desafían toda lógica en bloques de dos horas.",
+        2
+      ],
+      [
+        "06:00",
+        "09:00",
+        "¿Cómo Funciona?: Ciencia Cotidiana",
+        "Descubre los secretos detrás de los objetos y procesos que usamos todos los días. Episodios dinámicos de media hora cargados de ingeniería y datos asombrosos.",
+        0.5
+      ],
+      [
+        "09:00",
+        "12:00",
+        "Cazadores de Tesoros y Subastas",
+        "En depósitos olvidados y talleres antiguos se esconden verdaderas fortunas. Acompaña a los expertos en la búsqueda, negociación y restauración de reliquias únicas.",
+        1
+      ],
+      [
+        "12:00",
+        "15:00",
+        "Sabores Extremos: Ruta Culinaria",
+        "Un viaje gastronómico por las cocinas más intensas y los platos más exóticos del mundo. Desafíos culinarios y cultura local para acompañar la hora de almuerzo.",
+        1.5
+      ],
+      [
+        "15:00",
+        "19:00",
+        "Garaje de Leyendas: Motores al Límite",
+        "De chatarra oxidada a joyas de colección sobre ruedas. Los mejores mecánicos trabajan contrarreloj para devolverle la vida a máquinas clásicas y personalizadas.",
+        1
+      ],
+      [
+        "19:00",
+        "20:00",
+        "Hazañas Imposibles",
+        "Media hora tras otra con los récords más insólitos, experimentos extremos y pruebas de destreza humana en la antesala del horario estelar.",
+        0.5
+      ],
+      [
+        "20:00",
+        "22:00",
+        "Al Límite: Supervivencia Salvaje",
+        "Sin mapas, sin comodidades y frente a los entornos más hostiles del planeta. Historias reales donde la resistencia física y el instinto marcan la diferencia.",
+        1
+      ],
+      [
+        "22:00",
+        "24:00",
+        "Especial Estelar Discovery: Documental",
+        "Dos horas ininterrumpidas con producciones de alto impacto sobre naturaleza indómita, megaestructuras y grandes expediciones alrededor del mundo.",
+        "unico"
+      ]
+    ]
+  },
+  {
     "id": "cn.classic.fans",
     "nombre": "Cartoon Network Classic",
     "programas": [
