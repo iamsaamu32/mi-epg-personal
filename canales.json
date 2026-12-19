@@ -1,0 +1,46 @@
+[
+  {
+    "id": "cn.classic.fans",
+    "nombre": "Cartoon Network Classic",
+    "programas": [
+      [
+        "Clásicos de la Mañana",
+        "Selección continua de animación retro para comenzar el día."
+      ],
+      [
+        "Tarde de Animación",
+        "Bloque con los mejores episodios clásicos de todos los tiempos."
+      ],
+      [
+        "Maratón Nostalgia",
+        "Programación animada ininterrumpida en su idioma original y doblaje clásico."
+      ],
+      [
+        "Especial Nocturno",
+        "Selección de capítulos destacados para cerrar la jornada."
+      ]
+    ]
+  },
+  {
+    "id": "simpson.247",
+    "nombre": "Los Simpson 24/7",
+    "programas": [
+      [
+        "Transmisión Continua: Mañana",
+        "Episodios seguidos sin cortes comerciales."
+      ],
+      [
+        "Bloque de Mediodía",
+        "Selección aleatoria de capítulos clásicos y modernos."
+      ],
+      [
+        "Maratón de la Tarde",
+        "Horas continuas de comedia animada para toda la familia."
+      ],
+      [
+        "Sesión Nocturna 24/7",
+        "Emisión ininterrumpida durante toda la noche y madrugada."
+      ]
+    ]
+  }
+]
