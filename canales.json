@@ -1,5 +1,18 @@
 [
   {
+    "id": "rtv.nuble.cl",
+    "nombre": "RTV Ñuble",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "RTV Ñuble",
+        "Señal televisiva regional desde Chillán con información local, cultura, actualidad y entretención variada para toda la familia de la Región de Ñuble.",
+        1.5
+      ]
+    ]
+  },
+  {
     "id": "cn.classic.fans",
     "nombre": "Cartoon Network Classic",
     "programas": [
