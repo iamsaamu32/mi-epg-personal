@@ -182,6 +182,19 @@
     ]
   },
   {
+    "id": "kninotv.cl",
+    "nombre": "KNino",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Especial Mascotas: Compañía 24/7",
+        "Programación continua adaptada a la vista y el oído de nuestros mejores amigos, alternando momentos de juego visual con paisajes tranquilos y consejos de tenencia responsable para toda la familia.",
+        0.5
+      ]
+    ]
+  },
+  {
     "id": "cn.classic.fans",
     "nombre": "Cartoon Network Classic",
     "programas": [
