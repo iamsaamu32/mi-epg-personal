@@ -38919,34 +38919,6 @@
     <title lang="es">¡No Molestar! - Los Simpson</title>
     <desc lang="es">El bloque nocturno más irreverente de la pantalla. Episodios consecutivos con el humor ácido, las sátiras y las desventuras de Homero, Marge, Bart, Lisa y Maggie en Springfield.</desc>
   </programme>
-  <programme start="20261219235900 -0300" stop="20261220001000 -0300" channel="ent.channel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">Charlie y Pim contra el alienígena</sub-title>
-    <desc lang="es">Este episodio cuenta la historia de un niño de treinta y cuatro años llamado Pim, que se propone salvar a su madre en Marte.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/01b3facc51b2c9bd1a99dd00e4fc2e10?w=400" />
-  </programme>
-  <programme start="20261220001000 -0300" stop="20261220003100 -0300" channel="ent.channel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">La joya mágica</sub-title>
-    <desc lang="es">El Jefe y Pim luchan por sus vidas en un mundo misterioso llamado Spamtopia. Mientras tanto, Charlie confronta a Allan por algo serio.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/65b099cd9c20855d3b30c42ea80ccaa6?w=400" />
-  </programme>
-  <programme start="20261220003100 -0300" stop="20261220010100 -0300" channel="ent.channel">
-    <title lang="es">El asombroso circo digital</title>
-    <sub-title lang="es">Piloto</sub-title>
-    <desc lang="es">Atrapada en el Circo Digital y ansiosa por escapar, Pomni conoce a otras personas transformadas en caricaturas y a Caine, el excéntrico director del circo.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/aa706a6f2d5c9d24dcf233855e516a3c?w=400" />
-  </programme>
-  <programme start="20261220010100 -0300" stop="20261220014900 -0300" channel="ent.channel">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">No más</sub-title>
-    <desc lang="es">Tras el desastre aéreo de Albuquerque, Skyler obliga a Walt a mudarse, mientras la estadía de Jesse en rehabilitación lo ayuda a aceptar su rol en el fatal choque aéreo.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7d5eb9d5669a548c1870ab5efcc700c7?w=400" />
-  </programme>
   <programme start="20261220014900 -0300" stop="20261220034800 -0300" channel="ent.channel">
     <title lang="es">Mad Max: Furia en el camino</title>
     <desc lang="es">Perseguido por su turbulento pasado, Mad Max cree que la mejor forma de sobrevivir es ir solo por el mundo. Sin embargo, se ve arrastrado a formar parte de un grupo que huye a través del desierto en un War Rig conducido por una Emperatriz de élite: Furiosa. Escapan de una Ciud...</desc>
@@ -39587,12 +39559,6 @@
     <desc lang="es">Para resolver los problemas económicos de la ciudad, el alcalde Diamante legaliza el juego y Burns construye un casino. Marge le agarra gusto a tirar de la manivela de las máquinas tragamonedas...</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/29ca5e63d8844da402a2966b7a5dc3e6?w=400" />
-  </programme>
-  <programme start="20261220000200 -0300" stop="20261220014100 -0300" channel="ent.family">
-    <title lang="es">Cómo Entrenar A Tu Dragón 3</title>
-    <desc lang="es">Lo que comenzó con una insólita amistad entre un adolescente vikingo y un temible dragón Furia Nocturna, se ha convertido en una trilogía legendaria que abarca sus vidas. En este capítulo, Hipo y Chimuelo finalmente descubrirán sus verdaderos destinos: ser el jefe del pueblo y...</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ad68622d921d2ac98eadea67593fee43?w=400" />
   </programme>
   <programme start="20261220014100 -0300" stop="20261220032400 -0300" channel="ent.family">
     <title lang="es">Hannah Montana: La película</title>
@@ -41422,13 +41388,7 @@
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8d5c978b4cd4d75befe912e017892475?w=400" />
   </programme>
-  <programme start="20261219235900 -0300" stop="20261220014800 -0300" channel="ent.comedy">
-    <title lang="es">Los espíritus de la isla</title>
-    <desc lang="es">Ambientada en una isla remota frente a la costa oeste de Irlanda, ‘Almas en pena de Inisherin’ cuenta la historia de dos amigos de toda la vida, Pádraic y Colm, quienes se encuentran en un callejón sin salida cuando Colm pone fin a su amistad de un modo abrupto. Un Pádraic ató...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2d4ddb531bd417c11e25761d434628ee?w=400" />
-  </programme>
-  <programme start="20261220014800 -0300" stop="20261220034900 -0300" channel="ent.comedy">
+  <programme start="20261220015200 -0300" stop="20261220034900 -0300" channel="ent.comedy">
     <title lang="es">Birdman o (La inesperada virtud de la ignorancia)</title>
     <desc lang="es">Después de hacerse famoso interpretando a un célebre superhéroe, un actor trata de darle un nuevo rumbo a su vida, recuperando a su familia y preparándose para el estreno de una obra teatral en Broadway.</desc>
     <category lang="es">Drama</category>
@@ -42244,20 +42204,6 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/01b3facc51b2c9bd1a99dd00e4fc2e10?w=400" />
   </programme>
-  <programme start="20261220000300 -0300" stop="20261220010100 -0300" channel="ent.drama">
-    <title lang="es">Hermanos de Sangre</title>
-    <sub-title lang="es">¿Por Qué Peleamos?</sub-title>
-    <desc lang="es">La Compañía Easy cruza hacia Alemania y descubre el campo de concentración de Kaufering cerca de Landsberg. Está narrado desde el punto de vista de Lewis Nixon.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/82f869561e28a13c62fb9a816df4f8d6?w=400" />
-  </programme>
-  <programme start="20261220010100 -0300" stop="20261220020400 -0300" channel="ent.drama">
-    <title lang="es">Hermanos de Sangre</title>
-    <sub-title lang="es">Puntos</sub-title>
-    <desc lang="es">La Compañía Easy captura el Nido del Águila (Kehlsteinhaus) de Hitler, acaba la guerra en Europa y ahora los hombres de la Easy se preparan para ser trasladados al Teatro del Pacífico para ayudar a vencer al Japón. Afortunadamente, la guerra finaliza y los hombres de la Compañ...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2676f303d3dc7221334f7274f65c80b2?w=400" />
-  </programme>
   <programme start="20261220020400 -0300" stop="20261220030100 -0300" channel="ent.drama">
     <title lang="es">Jack Ryan</title>
     <sub-title lang="es">El lobo</sub-title>
@@ -42279,14 +42225,14 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/98802d9ae1faae39c025d5c89c59f5cf?w=400" />
   </programme>
-  <programme start="20261220044600 -0300" stop="20261220055000 -0300" channel="ent.drama">
+  <programme start="20261220044600 -0300" stop="20261220055100 -0300" channel="ent.drama">
     <title lang="es">Por mandato del cielo</title>
     <sub-title lang="es">Ríndete</sub-title>
     <desc lang="es">La investigación en curso lleva a Pyre y a Taba a un bosque desconocido.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/868ab5469aef8873e31323dffeb166cf?w=400" />
   </programme>
-  <programme start="20261220055000 -0300" stop="20261220083400 -0300" channel="ent.drama">
+  <programme start="20261220055100 -0300" stop="20261220083400 -0300" channel="ent.drama">
     <title lang="es">Batman: El caballero de la noche asciende</title>
     <desc lang="es">Ocho años después del reinado de anarquía del Joker, Batman, con la ayuda de la enigmática Gatúbela, se ve obligado a salir de su exilio para salvar a Ciudad Gótica del brutal terrorista guerrillero Bane.</desc>
     <category lang="es">Acción</category>
@@ -42328,13 +42274,13 @@
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/21c0c35622e19cdbb2bf4a73c363c38f?w=400" />
   </programme>
-  <programme start="20261220194600 -0300" stop="20261220213800 -0300" channel="ent.drama">
+  <programme start="20261220194600 -0300" stop="20261220213900 -0300" channel="ent.drama">
     <title lang="es">Terremoto: La Falla De San Andrés</title>
     <desc lang="es">La falla de San Andrés acaba cediendo ante las temibles fuerzas telúricas y desencadena un terremoto de magnitud 9 en California. Ante tal catástrofe, el piloto de helicóptero de búsqueda y rescate Ray y su ex esposa Emma viajan juntos desde Los Ángeles hasta San Francisco par...</desc>
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/bcbc26699e68bb29e1de2de813493309?w=400" />
   </programme>
-  <programme start="20261220213800 -0300" stop="20261221000000 -0300" channel="ent.drama">
+  <programme start="20261220213900 -0300" stop="20261221000000 -0300" channel="ent.drama">
     <title lang="es">Náufrago</title>
     <desc lang="es">Chuck Noland, un ejecutivo de la empresa multinacional de mensajería FedEx, se ve apartado de su cómoda vida y de su prometida a causa de un accidente de avión por el que queda aislado de la civilización en una remota isla tropical. Único superviviente y solo en la isla, tras...</desc>
     <category lang="es">Aventura</category>
@@ -42354,14 +42300,14 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/61677ddf6f79fd7ce8a14e297f318bc5?w=400" />
   </programme>
-  <programme start="20261221013400 -0300" stop="20261221021900 -0300" channel="ent.drama">
+  <programme start="20261221013400 -0300" stop="20261221022000 -0300" channel="ent.drama">
     <title lang="es">Breaking Bad</title>
     <sub-title lang="es">Puntos clave</sub-title>
     <desc lang="es">Mientras Skyler arma una historia elaborada para explicar las finanzas de los White, Walt, preocupado, descubre que Hank ha comenzado una nueva investigación.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ff519e0437a0f90c61bc9f6a1d136c54?w=400" />
   </programme>
-  <programme start="20261221021900 -0300" stop="20261221030800 -0300" channel="ent.drama">
+  <programme start="20261221022000 -0300" stop="20261221030800 -0300" channel="ent.drama">
     <title lang="es">Breaking Bad</title>
     <sub-title lang="es">Copiloto</sub-title>
     <desc lang="es">Jesse acompaña como copiloto a Mike en una riesgosa serie de picadas, lo que hace que Walt se preocupe por la posible muerte de su socio</desc>
@@ -42878,13 +42824,7 @@
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f3b6bb64da0f91a8a4d1581e89698218?w=400" />
   </programme>
-  <programme start="20261219235800 -0300" stop="20261220013000 -0300" channel="ent.classic">
-    <title lang="es">Wet Hot American Summer</title>
-    <desc lang="es">Set on the last day of camp, in the hot summer of 1981, a group of counselors try to complete their unfinished business before the day ends.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f7e4e6a6c0b4de5b78251810637c498c?w=400" />
-  </programme>
-  <programme start="20261220013000 -0300" stop="20261220031900 -0300" channel="ent.classic">
+  <programme start="20261220013500 -0300" stop="20261220031900 -0300" channel="ent.classic">
     <title lang="es">Snatch: Cerdos y diamantes</title>
     <desc lang="es">Franky es un ladrón de diamantes que tiene que entregar un valioso ejemplar a su jefe Avi, pero, antes de hacerlo, se deja convencer por un tal Boris para apostar en un combate ilegal de boxeo. En realidad, se trata de una trampa para arrebatarle el diamante. Cuando Avi se ent...</desc>
     <category lang="es">Crimen</category>
@@ -43593,12 +43533,6 @@
     <desc lang="es">Después de que Rocky va la distancia con el campeón Apolo Creed, ambo intento de poner la lucha detrás de ellos y circular. Rocky se instala con Adrian, pero no puede reunir su vida fuera del anillo, mientras Creed busca una revancha para restaurar su reputación. Bastante pron...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a9c19a0032fb79ae5ec57a81859b2542?w=400" />
-  </programme>
-  <programme start="20261220000400 -0300" stop="20261220014400 -0300" channel="ent.life">
-    <title lang="es">MaXXXine</title>
-    <desc lang="es">En los años 80 en Hollywood, la estrella de cine para adultos y aspirante a actriz Maxine Minx finalmente obtiene su gran oportunidad. Pero cuando un misterioso asesino acecha a las estrellas de Hollywood, un rastro de sangre amenaza con revelar su siniestro pasado.</desc>
-    <category lang="es">Terror</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/30c2001cf15588d40cb66edb962e4e3c?w=400" />
   </programme>
   <programme start="20261220014400 -0300" stop="20261220034000 -0300" channel="ent.life">
     <title lang="es">El ladrón de orquídeas</title>
