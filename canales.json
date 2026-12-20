@@ -929,5 +929,31 @@
         1
       ]
     ]
+  },
+  {
+    "id": "dragonball.tv",
+    "nombre": "Dragon Ball / Dragon Ball Z",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Zona Dragon Ball",
+        "Sigue las aventuras de Goku desde su infancia en busca de las Esferas del Dragón hasta las batallas más épicas como Saiyajin: revive todos los torneos, transformaciones y sagas clásicas las 24 horas.",
+        0.5
+      ]
+    ]
+  },
+  {
+    "id": "dragonballsuper.tv",
+    "nombre": "Dragon Ball Super",
+    "programas": [
+      [
+        "00:30",
+        "00:30",
+        "Dragon Ball Super - El Despertar del Ultra Instinto",
+        "Entra en la era de los Dioses de la Destrucción y los doce universos las 24 horas: sigue a Goku y Vegeta en su camino por dominar el ki divino, desde el Super Saiyajin Dios y Blue hasta el legendario Ultra Instinto y Mega Instinto, enfrentando amenazas cósmicas como Bills, Freezer Dorado, Zamasu y los guerreros más poderosos de toda la existencia en el Torneo del Poder.",
+        0.5
+      ]
+    ]
   }
 ]
