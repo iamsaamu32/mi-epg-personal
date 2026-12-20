@@ -1,5 +1,18 @@
 [
   {
+    "id": "hiperconectadostv.cl",
+    "nombre": "HiperTV",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Tecnología en Hiperconectados",
+        "Señal televisiva chilena dedicada las 24 horas a la tecnología, la ciencia, los videojuegos y el entretenimiento digital, con análisis de tendencias, gadgets, entrevistas e innovación.",
+        2
+      ]
+    ]
+  },
+  {
     "id": "girovisualnoticias.cl",
     "nombre": "Girovisual Solo Noticias",
     "programas": [
