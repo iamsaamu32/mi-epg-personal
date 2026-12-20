@@ -13,6 +13,45 @@
     ]
   },
   {
+    "id": "chikitoonz.pe",
+    "nombre": "Chikitoonz",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Chikitoonz",
+        "Canal infantil de Perú con canciones educativas, rondas clásicas y bailes divertidos para que los niños aprendan cantando y jugando en familia.",
+        0.5
+      ]
+    ]
+  },
+  {
+    "id": "canalipe.pe",
+    "nombre": "Canal IPE",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Canal IPE",
+        "Señal cultural y educativa del Perú dirigida al público infantil y juvenil. Disfruta de series animadas, producciones nacionales como Chicos IPe, música, danza, ciencia y espacios en lenguas originarias que celebran la identidad y creatividad peruana.",
+        0.5
+      ]
+    ]
+  },
+   {
+    "id": "pequestv.pe",
+    "nombre": "Peques TV",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Peques TV",
+        "Disfruta de la programación de Peques TV, un canal diseñado especialmente para acompañar el crecimiento y entretenimiento de niños en edad preescolar e infantil. Ofrece series animadas, rondas musicales, relatos fantásticos y valores positivos en un ambiente seguro.",
+        0.5
+      ]
+    ]
+  },
+  {
     "id": "girovisualnoticias.cl",
     "nombre": "Girovisual Solo Noticias",
     "programas": [
