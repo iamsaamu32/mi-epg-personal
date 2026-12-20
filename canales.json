@@ -760,5 +760,96 @@
         0.5
       ]
     ]
+  },
+  {
+    "id": "mirai.tv",
+    "nombre": "Mirai",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Mirai - K-Dramas y Cultura K-Pop",
+        "Lo mejor del entretenimiento surcoreano las 24 horas: disfruta de exitosos K-Dramas, videoclips de K-Pop, conciertos, programas de variedades y toda la cultura Hallyu en un solo lugar.",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "miraianime.tv",
+    "nombre": "Mirai Anime",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Lo Mejor de la Animación Japonesa",
+        "Disfruta las 24 horas de las mejores series de anime, clásicos inolvidables, películas animadas, openings musicales y estrenos directos desde Japón.",
+        0.5
+      ]
+    ]
+  },
+  {
+    "id": "animakids.tv",
+    "nombre": "AnimaKids",
+    "programas": [
+      [
+        "00:15",
+        "00:15",
+        "AnimaKids: Mundo Anime 24/7",
+        "Un espacio dedicado al mejor anime infantil y juvenil con batallas épicas, personajes entrañables, maratones de series favoritas y especiales animados sin interrupciones.",
+        0.5
+      ]
+    ]
+  },
+  {
+    "id": "aniretro.cl",
+    "nombre": "ANIRetro",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "ANIRetro - Clásicos del Anime",
+        "Revive la época dorada de la animación japonesa las 24 horas con los animes retro más icónicos de los años 80, 90 y 2000, series de culto, acción y aventuras que marcaron generaciones.",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "animash.tv",
+    "nombre": "Animash",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Animash: Universo Anime",
+        "Un viaje continuo por los mundos más atrapantes de la animación japonesa: disfruta sin interrupciones de tus series favoritas de shonen, isekai, comedia romántica y grandes éxitos del anime.",
+        0.5
+      ]
+    ]
+  },
+  {
+    "id": "animextv.tv",
+    "nombre": "Anime XTV",
+    "programas": [
+      [
+        "00:30",
+        "00:30",
+        "Anime XTV Zona Otaku 24/7",
+        "Disfruta las 24 horas de una selección intensa de animación japonesa con las series más populares, batallas épicas, películas de anime y maratones sin interrupciones.",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "animezone.tv",
+    "nombre": "Anime Zone TV",
+    "programas": [
+      [
+        "00:15",
+        "00:15",
+        "AZTV - De Fans para Fans",
+        "Conoce y revive lo mejor del anime en español con historias inolvidables de acción, aventura y fantasía en emisión continua durante todo el día.",
+        0.5
+      ]
+    ]
   }
 ]
