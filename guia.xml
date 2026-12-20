@@ -56106,13 +56106,7 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/393d13f0818d68d96a5e9b37a4f70307?w=400" />
   </programme>
-  <programme start="20261220055900 -0300" stop="20261220074200 -0300" channel="ent.comedy">
-    <title lang="es">¿Quién engañó a Roger Rabbit?</title>
-    <desc lang="es">La estrella de animación Roger Rabbit teme que su esposa Jessica lo engañe con alguien, por lo que el estudio decide contratar al detective Eddie Valiant para que la espíe, pero todo cambia súbitamente cuando encuentran el cadáver de Marvin Acme y Roger es el principal sospech...</desc>
-    <category lang="es">Fantasía</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b7cd28833300f2b261cf8e8c020bd5b6?w=400" />
-  </programme>
-  <programme start="20261220074200 -0300" stop="20261220090100 -0300" channel="ent.comedy">
+  <programme start="20261220073700 -0300" stop="20261220090100 -0300" channel="ent.comedy">
     <title lang="es">¿Y dónde está el policía? 33⅓: El insulto final</title>
     <desc lang="es">Frank Drebin sale de su retiro para ayudar al Escuadrón Policial a infiltrarse en una banda de terroristas que planean detonar una bomba en los Premios de la Academia.</desc>
     <category lang="es">Comedia</category>
