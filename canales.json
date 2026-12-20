@@ -615,6 +615,58 @@
     ]
   },
   {
+    "id": "dreiko.tv",
+    "nombre": "Dreiko TV",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Dreiko TV",
+        "¡Tu máquina del tiempo directa a la animación retro! Disfruta de pura nostalgia y buena vibra con los mejores dibujos animados de los 70, 80 y 90. Un espacio hecho para revivir recuerdos y compartir las caricaturas de siempre en familia.",
+        0.5
+      ]
+    ]
+  },
+  {
+    "id": "31minutos.cl",
+    "nombre": "31 Minutos",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Especial 24 Horas: 31 Minutos",
+        "¡El noticiero más veraz de la televisión, en vivo las 24 horas por la señal oficial de TVN! Disfruta sin parar de las locuras de Tulio Triviño, las notas verdes de Juan Carlos Bodoque, el Ranking Top y las mejores aventuras de todo el equipo en un maratón lleno de humor, música y nostalgia.",
+        0.5
+      ]
+    ]
+  },
+  {
+    "id": "futurama.247",
+    "nombre": "Futurama",
+    "programas": [
+      [
+        "00:15",
+        "00:15",
+        "Futurama: Maratón del Año 3000",
+        "¡Buenas noticias, amigos! Prepárate para viajar al siglo XXXI sin pausas en un maratón intergaláctico las 24 horas. Acompaña a Fry, Leela, Bender y toda la tripulación de Planet Express en las misiones más absurdas, divertidas y disparatadas del universo.",
+        0.5
+      ]
+    ]
+  },
+  {
+    "id": "elchavo.247",
+    "nombre": "El Chavo",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "El Chavo: La Vecindad 24/7",
+        "¡Eso, eso, eso! Disfruta las 24 horas de las mejores travesuras y enredos de la vecindad más querida de la televisión. Acompaña al Chavo, Don Ramón, Quico, la Chilindrina y Doña Florinda en un maratón sin pausas lleno de risas, ternura y nostalgia para toda la familia.",
+        1
+      ]
+    ]
+  },
+  {
     "id": "simpson.247",
     "nombre": "Los Simpson",
     "programas": [
