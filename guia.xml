@@ -86258,12 +86258,6 @@
     <title lang="es">Dragon Ball Super - El Despertar del Ultra Instinto</title>
     <desc lang="es">Entra en la era de los Dioses de la Destrucción y los doce universos las 24 horas: sigue a Goku y Vegeta en su camino por dominar el ki divino, desde el Super Saiyajin Dios y Blue hasta el legendario Ultra Instinto y Mega Instinto, enfrentando amenazas cósmicas como Bills, Freezer Dorado, Zamasu y los guerreros más poderosos de toda la existencia en el Torneo del Poder.</desc>
   </programme>
-  <programme start="20261220093000 -0300" stop="20261220112600 -0300" channel="ent.channel">
-    <title lang="es">Volver al Futuro</title>
-    <desc lang="es">El adolescente de los ochenta Marty McFly es enviado accidentalmente al pasado, a 1955, interrumpiendo sin darse cuenta el primer encuentro de sus padres y atrayendo el interés romántico de su madre. Marty debe reparar el daño a la historia reavivando el romance de sus padres...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/617783c9ba25d5d55f6b0fb260a702c3?w=400" />
-  </programme>
   <programme start="20261220112600 -0300" stop="20261220133700 -0300" channel="ent.channel">
     <title lang="es">Wall Street: Money Never Sleeps</title>
     <desc lang="es">Now out of prison but still disgraced by his peers, Gordon Gekko works his future son-in-law, an idealistic stock broker, when he sees an opportunity to take down a Wall Street enemy and rebuild his empire.</desc>
@@ -86876,14 +86870,7 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/29ca5e63d8844da402a2966b7a5dc3e6?w=400" />
   </programme>
-  <programme start="20261220112400 -0300" stop="20261220120100 -0300" channel="ent.family">
-    <title lang="es">Es Pony</title>
-    <sub-title lang="es">Episodio 4</sub-title>
-    <desc lang="es">Annie can avoid detention if she can heal the principal's dying plant, but the plan goes awry when Pony becomes attached to it. Pony's half-baked plan causes Annie to lose one of her boots, which she desperately needs for a family...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3bc1dfa42a866b58cd9b5a273df550cc?w=400" />
-  </programme>
-  <programme start="20261220120100 -0300" stop="20261220123000 -0300" channel="ent.family">
+  <programme start="20261220115900 -0300" stop="20261220123000 -0300" channel="ent.family">
     <title lang="es">El Chapulín Colorado</title>
     <sub-title lang="es">El hombre invisible es tan antipático que nadie lo puede ver</sub-title>
     <category lang="es">Serie</category>
@@ -88588,21 +88575,7 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2a3014c13af767a53c9910d3975d99bd?w=400" />
   </programme>
-  <programme start="20261220110100 -0300" stop="20261220113000 -0300" channel="ent.comedy">
-    <title lang="es">Malcolm el de en Medio</title>
-    <sub-title lang="es">De Robots y Abejas</sub-title>
-    <desc lang="es">Lois va a la escuela militar para cuidar a Francis, mientras Hal quien sufre de su ausencia empieza a ayudarle a los Kreelboys a hacer un robot pero... todo se sale de control cuando Hal se adueña totalmente del proyecto para sus propias intenciones.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f6c5830302d4be3ac951bb6692e626b5?w=400" />
-  </programme>
-  <programme start="20261220113000 -0300" stop="20261220120100 -0300" channel="ent.comedy">
-    <title lang="es">Friends</title>
-    <sub-title lang="es">Ross y Rachel se dan un respiro</sub-title>
-    <desc lang="es">Ross busca consuelo en una fiesta después de una dura pelea con Rachel y termina en los brazos de otra mujer.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/06ac887f3bbfa06bb17e631396a531eb?w=400" />
-  </programme>
-  <programme start="20261220120100 -0300" stop="20261220123100 -0300" channel="ent.comedy">
+  <programme start="20261220115300 -0300" stop="20261220123100 -0300" channel="ent.comedy">
     <title lang="es">El Chavo</title>
     <sub-title lang="es">Jugando a los pasteleros</sub-title>
     <desc lang="es">Los niños viven agarrando las cosas de Don Ramón prestadas, solo que sin pedir permiso. Incluso una crema de rasurar, que la Chilindrina usa para hacer "pasteles de merengue".</desc>
@@ -89421,12 +89394,6 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/65b099cd9c20855d3b30c42ea80ccaa6?w=400" />
   </programme>
-  <programme start="20261220094900 -0300" stop="20261220113500 -0300" channel="ent.drama">
-    <title lang="es">Contratiempo</title>
-    <desc lang="es">Barcelona, España. Adrián Doria, un joven y exitoso empresario acusado de homicidio, se reúne una noche con Virginia Goodman, una abogada experta en interrogatorios, con el propósito de urdir una estrategia de defensa.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/71db798e7763d487758771e6c8768d43?w=400" />
-  </programme>
   <programme start="20261220113500 -0300" stop="20261220131800 -0300" channel="ent.drama">
     <title lang="es">El planeta de los simios: (R)evolución</title>
     <desc lang="es">Will Rodman es un joven científico que está investigando con monos para obtener un tratamiento contra el alzheimer, una enfermedad que afecta a su padre. Uno de esos primates, al que llaman César, experimenta una evolución en su inteligencia tan notable que el protagonista dec...</desc>
@@ -90013,21 +89980,7 @@
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9c572c3d9d658657fc2080468fb8a751?w=400" />
   </programme>
-  <programme start="20261220110000 -0300" stop="20261220113000 -0300" channel="ent.classic">
-    <title lang="es">El Zorro</title>
-    <sub-title lang="es">Invitación a la muerte</sub-title>
-    <desc lang="es">El Gobernador sufre un accidente y es llevado a la hacienda De La Vega para su reposo. Sin embargo todos creen que fue un atentado perpetrado por los rebeldes.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c81539a7a068c086448dc72d6ba99328?w=400" />
-  </programme>
-  <programme start="20261220113000 -0300" stop="20261220115900 -0300" channel="ent.classic">
-    <title lang="es">La Niñera</title>
-    <sub-title lang="es">La exhibición de autos</sub-title>
-    <desc lang="es">Maxwell le enseña a Fran a manejar un auto estandar, pero accidentalmente atropella a un conejo en la carretera y Fran tiene un fuerte cargo de consciencia, para ayudarla a superar su trauma, Maxwell la lleva a un evento en casa de Barbaa Streisand.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/df3e3cc9de0a799af1b4902d8bb11681?w=400" />
-  </programme>
-  <programme start="20261220115900 -0300" stop="20261220140700 -0300" channel="ent.classic">
+  <programme start="20261220115300 -0300" stop="20261220140700 -0300" channel="ent.classic">
     <title lang="es">El Imperio contraataca</title>
     <desc lang="es">Tras un ataque sorpresa de las tropas imperiales a las bases camufladas de la alianza rebelde, Luke Skywalker, en compañía de R2D2, parte hacia el planeta Dagobah en busca de Yoda, el último maestro Jedi, para que le enseñe los secretos de la Fuerza. Mientras, Han Solo, la pri...</desc>
     <category lang="es">Aventura</category>
@@ -90684,21 +90637,7 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/132bbd9e295ffb36caee499df8ec1197?w=400" />
   </programme>
-  <programme start="20261220104600 -0300" stop="20261220113000 -0300" channel="ent.life">
-    <title lang="es">Anatomía según Grey</title>
-    <sub-title lang="es">Ahora o nunca</sub-title>
-    <desc lang="es">George le da una noticia sensacional a Bailey que repercute en todo el hospital.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0d491f77a1a90f1ecb7d1af0bee7e1e7?w=400" />
-  </programme>
-  <programme start="20261220113000 -0300" stop="20261220115900 -0300" channel="ent.life">
-    <title lang="es">Tacaños extremos</title>
-    <sub-title lang="es">Los O'Brien</sub-title>
-    <desc lang="es">Los O'Brien se niegan a comprar cosas nuevas y encuentran formas ingeniosas para reparar sus pertenencias rotas. El patrimonio neto total de Aimee es 5.3 millones de dólares, pero ella se niega a gastar más de $1000 al mes.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/34b95746d07ca2986303a8611dfb82e4?w=400" />
-  </programme>
-  <programme start="20261220115900 -0300" stop="20261220154400 -0300" channel="ent.life">
+  <programme start="20261220115200 -0300" stop="20261220154400 -0300" channel="ent.life">
     <title lang="es">Lo que el viento se llevó</title>
     <desc lang="es">Georgia, 1861. En la elegante mansión sureña de Tara, vive Scarlett O'Hara, la joven más bella, caprichosa y egoísta de la región. Ella suspira por el amor de Ashley, pero él está prometido con su prima, la dulce y bondadosa Melanie. En la última fiesta antes del estallido de...</desc>
     <category lang="es">Drama</category>
