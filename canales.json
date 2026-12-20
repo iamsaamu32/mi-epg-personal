@@ -851,5 +851,83 @@
         0.5
       ]
     ]
+  },
+  {
+    "id": "maxanime.tv",
+    "nombre": "MAX Anime",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "MAX Anime",
+        "Tu espacio televisivo dedicado por completo al entretenimiento oriental: sumérgete en maratones de series shonen y shojo, aventuras épicas y lo mejor de la cultura japonesa en emisión continua.",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "maxesports.tv",
+    "nombre": "MAX eSports",
+    "programas": [
+      [
+        "00:15",
+        "00:15",
+        "Max eSports: Torneos y Cultura Gaming",
+        "Disfruta las 24 horas de la máxima emoción de los deportes electrónicos en Latinoamérica con transmisiones de torneos de League of Legends, Valorant y Call of Duty, análisis, noticias y especiales del mundo gamer.",
+        1.5
+      ]
+    ]
+  },
+  {
+    "id": "janimotion.tv",
+    "nombre": "Janimotion",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Janimotion",
+        "Una programación continua hecha por y para fanáticos de la animación: sintoniza en vivo las mejores series retro, largometrajes inolvidables y especiales nocturnos sin interrupciones.",
+        0.5
+      ]
+    ]
+  },
+  {
+    "id": "locomotion.tv",
+    "nombre": "Locomotion",
+    "programas": [
+      [
+        "00:15",
+        "00:15",
+        "Locomotion",
+        "Revive la señal más irreverente de la televisión latinoamericana las 24 horas: disfruta de joyas del anime clásico, ciencia ficción, cyberpunk, animación experimental para adultos y los icónicos bumpers que marcaron una época.",
+        1.5
+      ]
+    ]
+  },
+  {
+    "id": "locomotion2.tv",
+    "nombre": "Locomotion 2",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Locomotion 2",
+        "Más espacio para tus series de culto favoritas: maratones sin cortes de anime clásico, cortos animados, videoclips de música electrónica y programación alternativa en emisión continua.",
+        0.5
+      ]
+    ]
+  },
+  {
+    "id": "studioghibli.tv",
+    "nombre": "Studio Ghibli",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Colección Studio Ghibli",
+        "Un recorrido continuo por el catálogo cinematográfico más querido del anime: revive clásicos eternos, mundos fantásticos y bandas sonoras inolvidables en emisión ininterrumpida.",
+        1
+      ]
+    ]
   }
 ]
