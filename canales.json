@@ -734,5 +734,31 @@
         0.5
       ]
     ]
+  },
+  {
+    "id": "energeekradio.cl",
+    "nombre": "EnerGeek Radio",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "EnerGeek Radio",
+        "Disfruta de la mejor selección musical de anime, J-Pop, J-Rock, K-Pop y bandas sonoras de videojuegos, junto con toda la actualidad del mundo geek y la cultura pop.",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "japanmotion.com",
+    "nombre": "Japanmotion",
+    "programas": [
+      [
+        "00:15",
+        "00:15",
+        "Japanmotion: Zona Anime アニメ",
+        "Señal continua dedicada al anime, películas de culto, OVAs y cultura japonesa para jóvenes y adultos. Disfruta de una programación variada con grandes historias de animación japonesa transmitidas en vivo las 24 horas.",
+        0.5
+      ]
+    ]
   }
 ]
