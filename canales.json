@@ -563,6 +563,58 @@
     ]
   },
   {
+    "id": "vibra.junior",
+    "nombre": "Vibra Junior",
+    "programas": [
+      [
+        "00:30",
+        "00:30",
+        "Vibra Junior",
+        "Un espacio colorido y lleno de imaginación diseñado especialmente para los más pequeños de la casa. Acompaña cada momento del día con entretenimiento sano que fomenta la curiosidad, la creatividad y el aprendizaje en familia.",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "epictoon.cl",
+    "nombre": "EpicToon",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "EpicToon",
+        "Un canal dedicado a revivir la magia de la animación clásica en alta definición. Disfruta durante todo el día de una señal pensada para volver a vivir tu infancia con las mejores historias, humor y aventuras de época.",
+        0.5
+      ]
+    ]
+  },
+  {
+    "id": "monitv.cl",
+    "nombre": "MoniTV",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "MoniTV",
+        "¡Tu rincón favorito para maratonear sin parar! Disfruta las 24 horas de puro entretenimiento con las mejores series y películas que te atraparán de principio a fin. Ponte cómodo y dale play a la diversión.",
+        2
+      ]
+    ]
+  },
+    {
+    "id": "monitv.cl",
+    "nombre": "MoniTV",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "MoniTV",
+        "¡Tu rincón favorito para maratonear sin parar! Disfruta las 24 horas de puro entretenimiento con las mejores series y películas que te atraparán de principio a fin. Ponte cómodo y dale play a la diversión.",
+        2
+      ]
+    ]
+  },
+  {
     "id": "simpson.247",
     "nombre": "Los Simpson",
     "programas": [
