@@ -931,6 +931,32 @@
     ]
   },
   {
+    "id": "tlmas.tv",
+    "nombre": "TL+",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "TL+",
+        "Tu Portal al Mundo Anime. Somos un canal de Televisión online de origen salvadoreño con programación de contenido anime para toda América Latina.",
+        0.5
+      ]
+    ]
+  },
+  {
+    "id": "tlmassantaana.tv",
+    "nombre": "TL+ Santa Ana",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "TL+ Santa Ana",
+        "TL+ Santa Ana es un canal de tv online regional de corte generalista, cuyo enfoque es el público familiar del distrito de Santa Ana en el municipio de Santa Ana Centro, departamento de Santa Ana en El Salvador. Nuestra programación incluye lo más selecto en series, animación, anime variados, programas de entretenimiento, además de espacios informativos y culturales.",
+        2
+      ]
+    ]
+  }
+  {
     "id": "dragonball.tv",
     "nombre": "Dragon Ball / Dragon Ball Z",
     "programas": [
