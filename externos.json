@@ -1,5 +1,10 @@
 [
   {
+    "id": "ent.cuarentatv",
+    "nombre": "cuarentaTV",
+    "url": "https://api.40mediagroup.com/xmltv/programacion/cuarentatv/guia.json"
+  },
+  {
     "id": "ent.channel",
     "nombre": "ENT Channel",
     "url": "https://api.40mediagroup.com/xmltv/programacion/entchannel/guia.json"
