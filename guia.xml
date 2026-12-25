@@ -89624,18 +89624,6 @@
     <title lang="es">Dragon Ball Super - El Despertar del Ultra Instinto</title>
     <desc lang="es">Entra en la era de los Dioses de la Destrucción y los doce universos las 24 horas: sigue a Goku y Vegeta en su camino por dominar el ki divino, desde el Super Saiyajin Dios y Blue hasta el legendario Ultra Instinto y Mega Instinto, enfrentando amenazas cósmicas como Bills, Freezer Dorado, Zamasu y los guerreros más poderosos de toda la existencia en el Torneo del Poder.</desc>
   </programme>
-  <programme start="20261224103000 -0300" stop="20261224131300 -0300" channel="ent.channel">
-    <title lang="es">Batman: El caballero de la noche asciende</title>
-    <desc lang="es">Ocho años después del reinado de anarquía del Joker, Batman, con la ayuda de la enigmática Gatúbela, se ve obligado a salir de su exilio para salvar a Ciudad Gótica del brutal terrorista guerrillero Bane.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/fa8d92a556b5da4c510f639777ad2ece?w=400" />
-  </programme>
-  <programme start="20261224131300 -0300" stop="20261224145100 -0300" channel="ent.channel">
-    <title lang="es">Austin Powers 2: El Espía Seductor</title>
-    <desc lang="es">Tras ser congelado, Austin Powers, un agente secreto de los años 60, vuelve a la vida en los años 90. Se encuentra con una nueva sociedad en la que tendrá que enfrentarse con nuevos villanos, pero también con el Doctor Maligno, su máximo enemigo. El malvado doctor tiene un sin...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e4030ad43e085e192416325c9cad37c6?w=400" />
-  </programme>
   <programme start="20261224145100 -0300" stop="20261224165500 -0300" channel="ent.channel">
     <title lang="es">Piratas del Caribe 5: La Venganza de Salazar</title>
     <desc lang="es">Inmerso en una nueva aventura, el desafortunado Capitán Jack Sparrow siente que la mala suerte se cierne sobre él con más fuerza cuando unos letales marineros fantasma, liderados por su antiguo némesis, el malvado Capitán Salazar, escapan del Triángulo de las Bermudas. La únic...</desc>
@@ -90270,45 +90258,6 @@
     <desc lang="es">Lisa se compra la nueva muñeca Stacy Malibú parlante. Cuando Lisa oye hablar a su muñeca, se da cuenta rápidamente que sus frases son muy machistas y que influirán negativamente en las niñas que la tengan. Para intentar evitarlo, Lisa visita a la inventora de la muñeca, que pe...</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ec58f719dcda158007ab637d39a4e424?w=400" />
-  </programme>
-  <programme start="20261224102400 -0300" stop="20261224110000 -0300" channel="ent.family">
-    <title lang="es">El Chapulín Colorado</title>
-    <sub-title lang="es">Búsqueda del enfermo</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/94203cd185cf56633b38e52c838201ef?w=400" />
-  </programme>
-  <programme start="20261224110000 -0300" stop="20261224113100 -0300" channel="ent.family">
-    <title lang="es">ALF</title>
-    <sub-title lang="es">Ah, la Navidad</sub-title>
-    <desc lang="es">It's Christmas time. Unfortunately ALF chops the Christmas tree into firewood before anyone notices. The Tanners then have two tasks: To teach ALF all about Christmas and find a new Christmas tree as well.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/73e3c19c43936d0771d69ff59a15e9f9?w=400" />
-  </programme>
-  <programme start="20261224113100 -0300" stop="20261224120000 -0300" channel="ent.family">
-    <title lang="es">Dinosaurios</title>
-    <sub-title lang="es">La guerra de los Frutos Secos - 1ª parte</sub-title>
-    <desc lang="es">Un boletín informativo anuncia la escasez nacional de pistachos, de lo que se culpa a los dinosaurios cuadrúpedos. La guerra estalla entre los bípedos y los cuadrúpedos, y Robbie y Spike se unen a la batalla. En un principio, Earl apoya la batalla, pero se cuestiona si realmen...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/476af9443ac73980bcbe743bc7fc96fe?w=400" />
-  </programme>
-  <programme start="20261224120000 -0300" stop="20261224123100 -0300" channel="ent.family">
-    <title lang="es">El Zorro</title>
-    <sub-title lang="es">Dulce rostro del peligro</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/20438342de455ffce3adb0f357e5e6e6?w=400" />
-  </programme>
-  <programme start="20261224123100 -0300" stop="20261224125900 -0300" channel="ent.family">
-    <title lang="es">El Chavo</title>
-    <sub-title lang="es">Los novilleros - parte 1</sub-title>
-    <desc lang="es">El Chavo, Kiko y todos los niños de la vecindad juegan a 'los toreros' usando de capote el mantel de don Ramón.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/032bb4330b54c84bf379cd0f1de89aef?w=400" />
-  </programme>
-  <programme start="20261224125900 -0300" stop="20261224150600 -0300" channel="ent.family">
-    <title lang="es">El Imperio contraataca</title>
-    <desc lang="es">Tras un ataque sorpresa de las tropas imperiales a las bases camufladas de la alianza rebelde, Luke Skywalker, en compañía de R2D2, parte hacia el planeta Dagobah en busca de Yoda, el último maestro Jedi, para que le enseñe los secretos de la Fuerza. Mientras, Han Solo, la pri...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/30bba19444794a595294a04c6644966f?w=400" />
   </programme>
   <programme start="20261224150600 -0300" stop="20261224164200 -0300" channel="ent.family">
     <title lang="es">Toy Story 4</title>
@@ -91080,18 +91029,6 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/11ee96a8bdbc702bc4fe7503afd54277?w=400" />
   </programme>
-  <programme start="20261224094700 -0300" stop="20261224114500 -0300" channel="ent.extreme">
-    <title lang="es">Thunderbolts*</title>
-    <desc lang="es">Un grupo de supervillanos poco convencional es reclutado para hacer misiones para el gobierno: Yelena Belova, Bucky Barnes, Red Guardian, Ghost, Taskmaster y John Walker. Después de verse atrapados en una trampa mortal urdida por Valentina Allegra de Fontaine, estos marginados...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cfc4a54b020dea6a47af90e474c7b583?w=400" />
-  </programme>
-  <programme start="20261224114500 -0300" stop="20261224135700 -0300" channel="ent.extreme">
-    <title lang="es">El fugitivo</title>
-    <desc lang="es">Condenado injustamente al asesinato de su esposa y sentenciado a muerte, Richard Kimble escapa de la justicia en un intento por encontrar al verdadero asesino y limpiar su nombre.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ed61c4a4d96ce08995832af319d97b25?w=400" />
-  </programme>
   <programme start="20261224135700 -0300" stop="20261224160200 -0300" channel="ent.extreme">
     <title lang="es">Sonido de Libertad</title>
     <desc lang="es">La historia de Tim Ballard, un ex agente del gobierno de EE. UU., que deja su trabajo para dedicar su vida a rescatar a niños de los traficantes sexuales mundiales.</desc>
@@ -91517,18 +91454,6 @@
     <desc lang="es">En la agreste isla de Berk, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo se distingue, desafiando siglos de tradición al entablar amistad con Desdentao, un temido dragón Furia Nocturna. Su improbable vínculo revela la verdadera naturaleza de...</desc>
     <category lang="es">Fantasía</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/acf468a398fc17922eed38fd3ae9371e?w=400" />
-  </programme>
-  <programme start="20261224094500 -0300" stop="20261224121900 -0300" channel="ent.movies">
-    <title lang="es">Pantera Negra: Wakanda por siempre</title>
-    <desc lang="es">La reina Ramonda, Shuri, M'Baku, Okoye y las Dora Milaje luchan por proteger a su nación de las potencias mundiales que intervienen tras la muerte del Rey T'Challa. Mientras los habitantes de Wakanda se esfuerzan por embarcarse en un nuevo capítulo, los héroes deben unirse con...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/53a941430dc05a7bc6e11ee8d9b6e207?w=400" />
-  </programme>
-  <programme start="20261224121900 -0300" stop="20261224135400 -0300" channel="ent.movies">
-    <title lang="es">Bolt: Un perro fuera de serie</title>
-    <desc lang="es">¡Que comience la acción! Prepárate para la aventura más absolutamente fabulosa de todos los tiempos cuando Bolt, el mejor héroe de todo el planeta, y yo, Rhino, su fiel compañero y leal hámster acompañante, ¡emprendemos una misión súper secreta! Como uno de los integrantes de...</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/52549fed2d52f047ed6c95998d121400?w=400" />
   </programme>
   <programme start="20261224135400 -0300" stop="20261224161500 -0300" channel="ent.movies">
     <title lang="es">Star Wars: Episodio II: El Ataque de los Clones</title>
@@ -91991,47 +91916,6 @@
     <desc lang="es">Después de haber entrenado y representado a los mejores púgiles, Frankie Dunn regenta un gimnasio con la ayuda de Scrap, un ex-boxeador que es además su único amigo. Frankie es un hombre solitario y adusto que se refugia desde hace años en la religión buscando una redención qu...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/747cd068dd298b0efcea80202d2983ed?w=400" />
-  </programme>
-  <programme start="20261224102900 -0300" stop="20261224110100 -0300" channel="ent.comedy">
-    <title lang="es">ALF</title>
-    <sub-title lang="es">Ah, la Navidad</sub-title>
-    <desc lang="es">It's Christmas time. Unfortunately ALF chops the Christmas tree into firewood before anyone notices. The Tanners then have two tasks: To teach ALF all about Christmas and find a new Christmas tree as well.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/73e3c19c43936d0771d69ff59a15e9f9?w=400" />
-  </programme>
-  <programme start="20261224110100 -0300" stop="20261224113100 -0300" channel="ent.comedy">
-    <title lang="es">Malcolm el de en Medio</title>
-    <sub-title lang="es">El vestido rojo</sub-title>
-    <desc lang="es">Es el aniversario de boda de Hal y Lois, la cita es en un lujoso restaurant con todos los detalles de una cena inolvidable, excepto por una cosa... Lois encuentra su vestido rojo (por el cual trabajó mucho para comprarselo) completamente quemado y metido en el inodoro, el deli...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d9146b33fa915cadae7a3a63562538e6?w=400" />
-  </programme>
-  <programme start="20261224113100 -0300" stop="20261224120000 -0300" channel="ent.comedy">
-    <title lang="es">Friends</title>
-    <sub-title lang="es">El armadillo navideño</sub-title>
-    <desc lang="es">Ross se disfraza de un armadillo y, con la ayuda de Monica, Chandler y Joey, le enseña a Ben acerca de Janucá.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f28361a7421efa4ccec3890932bde10a?w=400" />
-  </programme>
-  <programme start="20261224120000 -0300" stop="20261224123100 -0300" channel="ent.comedy">
-    <title lang="es">El Chavo</title>
-    <sub-title lang="es">Fútbol en la vecindad</sub-title>
-    <desc lang="es">En el patio de la vecindad, el Chavo y Quico resuelven jugar fútbol, disputándose el quien será Enrique Borja.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5075339a1f57295f200c0c22e92b2639?w=400" />
-  </programme>
-  <programme start="20261224123100 -0300" stop="20261224125900 -0300" channel="ent.comedy">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">Hermano Mayor, Hermano Menor</sub-title>
-    <desc lang="es">Bart decide obtener un hermano mayor cuando Homero olvida ir a buscarlo después de un partido de fútbol. Homero reemplaza a Bart con un hermano menor. Mientras, Lisa se hace adicta a una hot-line de Corey.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f2964026ffc49ec36c4070e17f186b86?w=400" />
-  </programme>
-  <programme start="20261224125900 -0300" stop="20261224143100 -0300" channel="ent.comedy">
-    <title lang="es">Monkeybone</title>
-    <desc lang="es">La vida no le podía ir mejor al dibujante de cómics Stu Miley: ha creado una tira cómica de grán éxito protagonizada por Monkeybone, un mono deslenguado y tunante con una inclinación casi enfermiza por las puyas inteligentes y las payasadas subidas de tono. Pero la noche en qu...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e965bdb250efa1ba432eb0f974ce755c?w=400" />
   </programme>
   <programme start="20261224143100 -0300" stop="20261224161500 -0300" channel="ent.comedy">
     <title lang="es">¡Esto es guerra!</title>
@@ -92808,24 +92692,6 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/072083cb81d550ac68ecde3b3484d6a4?w=400" />
   </programme>
-  <programme start="20261224090300 -0300" stop="20261224111900 -0300" channel="ent.drama">
-    <title lang="es">Por amor al juego</title>
-    <desc lang="es">El veterano lanzador de los Tigres de Detroit, Billy Chapel, siempre ha sido mejor en el béisbol que en el amor. Su novia, que no siempre sale con él, le dice que lo dejará... para siempre. Ahora que su carrera y su vida amorosa están en equilibrio, Billy lucha contra sus lími...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ad8fd9571a5324f1b56cfd583380db1c?w=400" />
-  </programme>
-  <programme start="20261224111900 -0300" stop="20261224130500 -0300" channel="ent.drama">
-    <title lang="es">Rápidos y furiosos</title>
-    <desc lang="es">El fugitivo Dom Toretto (Vin Diesel) y el detective Brian O’Conner (Paul Walker) vuelven a encontrarse en Los Ángeles, pero sus relaciones no mejoran. Sin embargo, obligados a enfrentarse a un enemigo común, no les queda más remedio que unir sus fuerzas si quieren vencerlo. De...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4f0b6a92e442daa439504c5b84c3a902?w=400" />
-  </programme>
-  <programme start="20261224130500 -0300" stop="20261224144300 -0300" channel="ent.drama">
-    <title lang="es">Los tipos malos 2</title>
-    <desc lang="es">Un genial equipo de animales que no respetan la ley, los ahora muy reformados Tipos Malos, se esfuerzan (mucho, muchísimo) en ser buenos, pero se ven envueltos involuntariamente en un golpe de envergadura mundial planeado por un inesperado grupo de criminales: las Tipas Malas.</desc>
-    <category lang="es">Familia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/53e64dc703936d29b4779fcbac1e72a9?w=400" />
-  </programme>
   <programme start="20261224144300 -0300" stop="20261224162600 -0300" channel="ent.drama">
     <title lang="es">Rápido y furioso: Reto Tokio</title>
     <desc lang="es">Shaun Boswell es un chico que no acaba de encajar en ningún grupo. En el instituto es un solitario, su única conexión con el mundo de indiferencia que le rodea es a través de las carreras ilegales, lo que no le ha convertido en el chico favorito de la policía. Cuando amenazan...</desc>
@@ -93421,32 +93287,6 @@
     <desc lang="es">Nos cuenta la extraordinaria historia de amistad que surge entre el joven Albert y un caballo llamado Joey, separándose sus caminos a causa de la Primera Guerra Mundial. El padre de Albert vende a Joey a la caballería del ejército británico para luchar en el frente. Joey será...</desc>
     <category lang="es">Bélica</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b2f1ab026d9dbcada985653e034c3ddd?w=400" />
-  </programme>
-  <programme start="20261224102500 -0300" stop="20261224110100 -0300" channel="ent.classic">
-    <title lang="es">ALF</title>
-    <sub-title lang="es">Ah, la Navidad</sub-title>
-    <desc lang="es">It's Christmas time. Unfortunately ALF chops the Christmas tree into firewood before anyone notices. The Tanners then have two tasks: To teach ALF all about Christmas and find a new Christmas tree as well.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/73e3c19c43936d0771d69ff59a15e9f9?w=400" />
-  </programme>
-  <programme start="20261224110100 -0300" stop="20261224113100 -0300" channel="ent.classic">
-    <title lang="es">El Zorro</title>
-    <sub-title lang="es">Tesoro para el rey</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cec6bd61b485c0720c938eb14448d0af?w=400" />
-  </programme>
-  <programme start="20261224113100 -0300" stop="20261224115900 -0300" channel="ent.classic">
-    <title lang="es">La Niñera</title>
-    <sub-title lang="es">Especial de navidad</sub-title>
-    <desc lang="es">Fran pasará su primera Navidad en la Mansión de los Sheffield, pero queda muy consternada cuando se entera que Maxwell Sheffield contrata una "compradora de regalos" para obtener los regalos de los niños. Así que Fran reta a Maxwell para que consiga un "regalo de corazón" para...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f6034ba25872ea1f32badb58f2b558c6?w=400" />
-  </programme>
-  <programme start="20261224115900 -0300" stop="20261224135600 -0300" channel="ent.classic">
-    <title lang="es">Camino a la Perdicion</title>
-    <desc lang="es">En los oscuros años de la Gran Depresión, Michael Sullivan es un asesino a sueldo que profesa una lealtad inquebrantable a su jefe, el señor Rooney, y, al mismo tiempo, un buen padre de familia. Son tiempos duros en Rock Island, donde domina la mafia irlandesa, la Ley Seca sig...</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/959c3733fa24f683aaf19bea105d9e0e?w=400" />
   </programme>
   <programme start="20261224135600 -0300" stop="20261224154700 -0300" channel="ent.classic">
     <title lang="es">Top Gun: Pasión y gloria</title>
@@ -94100,39 +93940,6 @@
     <desc lang="es">Cuando la cruel madrastra de Cenicienta le impide asistir al Baile Real, recibe ayuda inesperada de los adorables ratones Gus y Jaq, y de su Hada Madrina.</desc>
     <category lang="es">Familia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3a776a419d72cb13ac7efd89e30f1e3d?w=400" />
-  </programme>
-  <programme start="20261224100000 -0300" stop="20261224104500 -0300" channel="ent.life">
-    <title lang="es">Dr. House</title>
-    <sub-title lang="es">Una pequeña Feliz Navidad</sub-title>
-    <desc lang="es">Todos reprochan a House por casi "cortar a una niña a la mitad", tras esto Tritter da dos opciones a House como ultimátum: ir a una clínica para drogadictos o ir a la cárcel. Mientras, una niña, hija de una "enana", sufre trastornos y no averiguan lo que le pasa, ya que Cuddy...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cbc7e12e8e132259fbc6cc5de38b7d32?w=400" />
-  </programme>
-  <programme start="20261224104500 -0300" stop="20261224113000 -0300" channel="ent.life">
-    <title lang="es">Anatomía según Grey</title>
-    <sub-title lang="es">Obligación condicionada</sub-title>
-    <desc lang="es">Cuando el padre de Lexie y Meredith vuelve al hospital con insuficiencia hepática, depende de Meredith salvarle la vida.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a7d41ad7de6babd1ef9b1d5775fdf0e1?w=400" />
-  </programme>
-  <programme start="20261224113000 -0300" stop="20261224115800 -0300" channel="ent.life">
-    <title lang="es">Tacaños extremos</title>
-    <sub-title lang="es">Episodio 2</sub-title>
-    <desc lang="es">Todd Moriarty is obsessed with preserving the value of his assets. In an effort to keep his home looking like new, he wraps all of his possessions - from his car to his bathroom, in plastic wrap.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c62390afbc9fd076c351f0a9b1b87240?w=400" />
-  </programme>
-  <programme start="20261224115800 -0300" stop="20261224135500 -0300" channel="ent.life">
-    <title lang="es">La otra Reina</title>
-    <desc lang="es">Inglaterra, siglo XVI. Narra la historia de dos hermanas, Ana y María Bolena (Portman &amp; Johansson). El padre y el tío de ambas, movidos por la ambición de mejorar el nivel social y el poder de la familia, convencen a las jóvenes para que conquisten el amor de Enrique VIII (Eri...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e2c94baf55e93dccc6b56dd0cbb57b43?w=400" />
-  </programme>
-  <programme start="20261224135500 -0300" stop="20261224151600 -0300" channel="ent.life">
-    <title lang="es">¿Y dónde está el policía? 33⅓: El insulto final</title>
-    <desc lang="es">Frank Drebin sale de su retiro para ayudar al Escuadrón Policial a infiltrarse en una banda de terroristas que planean detonar una bomba en los Premios de la Academia.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/58a2e0b1f42ff76ed43f53530824da11?w=400" />
   </programme>
   <programme start="20261224151600 -0300" stop="20261224172900 -0300" channel="ent.life">
     <title lang="es">Golpes del Destino</title>
