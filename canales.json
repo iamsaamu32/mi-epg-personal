@@ -13,6 +13,19 @@
     ]
   },
   {
+    "id": "municipalstgo.cl",
+    "nombre": "Municipal de Santiago",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Teatro Municipal de Santiago",
+        "Disfruta de lo mejor de las artes escénicas y la música clásica desde el escenario cultural más emblemático de Chile. El canal del Teatro Municipal de Santiago ofrece una programación continua con presentaciones de ballet, ópera, conciertos de orquesta sinfónica y espectáculos musicales protagonizados por sus cuerpos estables e invitados internacionales. Ideal para vivir la cultura y el arte en primera fila desde tu hogar.",
+        1
+      ]
+    ]
+  }
+  {
     "id": "chikitoonz.pe",
     "nombre": "Chikitoonz",
     "programas": [
