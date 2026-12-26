@@ -66,6 +66,9 @@
   <channel id="primitivostv.cl">
     <display-name lang="es">Primitivos TV</display-name>
   </channel>
+  <channel id="santamaria.cl">
+    <display-name lang="es">Santa Maria</display-name>
+  </channel>
   <channel id="kninotv.cl">
     <display-name lang="es">KNino</display-name>
   </channel>
@@ -2523,6 +2526,54 @@
   <programme start="20261226223000 -0300" stop="20261227000000 -0300" channel="primitivostv.cl">
     <title lang="es">Primitivos TV</title>
     <desc lang="es">La ventana televisiva de Valdivia con identidad propia. Conversación cercana, gastronomía local, panoramas fluviales, actualidad regional y espacios comunitarios emitidos las 24 horas.</desc>
+  </programme>
+  <programme start="20261226000000 -0300" stop="20261226020000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261226020000 -0300" stop="20261226040000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261226040000 -0300" stop="20261226060000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261226060000 -0300" stop="20261226080000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261226080000 -0300" stop="20261226100000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261226100000 -0300" stop="20261226120000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261226120000 -0300" stop="20261226140000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261226140000 -0300" stop="20261226160000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261226160000 -0300" stop="20261226180000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261226180000 -0300" stop="20261226200000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261226200000 -0300" stop="20261226220000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261226220000 -0300" stop="20261227000000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
   </programme>
   <programme start="20261226000000 -0300" stop="20261226003000 -0300" channel="kninotv.cl">
     <title lang="es">Especial Mascotas: Compañía 24/7</title>
@@ -9152,6 +9203,54 @@
     <title lang="es">Primitivos TV</title>
     <desc lang="es">La ventana televisiva de Valdivia con identidad propia. Conversación cercana, gastronomía local, panoramas fluviales, actualidad regional y espacios comunitarios emitidos las 24 horas.</desc>
   </programme>
+  <programme start="20261227000000 -0300" stop="20261227020000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261227020000 -0300" stop="20261227040000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261227040000 -0300" stop="20261227060000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261227060000 -0300" stop="20261227080000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261227080000 -0300" stop="20261227100000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261227100000 -0300" stop="20261227120000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261227120000 -0300" stop="20261227140000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261227140000 -0300" stop="20261227160000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261227160000 -0300" stop="20261227180000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261227180000 -0300" stop="20261227200000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261227200000 -0300" stop="20261227220000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261227220000 -0300" stop="20261228000000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
   <programme start="20261227000000 -0300" stop="20261227003000 -0300" channel="kninotv.cl">
     <title lang="es">Especial Mascotas: Compañía 24/7</title>
     <desc lang="es">Programación continua adaptada a la vista y el oído de nuestros mejores amigos, alternando momentos de juego visual con paisajes tranquilos y consejos de tenencia responsable para toda la familia.</desc>
@@ -15779,6 +15878,54 @@
   <programme start="20261228223000 -0300" stop="20261229000000 -0300" channel="primitivostv.cl">
     <title lang="es">Primitivos TV</title>
     <desc lang="es">La ventana televisiva de Valdivia con identidad propia. Conversación cercana, gastronomía local, panoramas fluviales, actualidad regional y espacios comunitarios emitidos las 24 horas.</desc>
+  </programme>
+  <programme start="20261228000000 -0300" stop="20261228020000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261228020000 -0300" stop="20261228040000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261228040000 -0300" stop="20261228060000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261228060000 -0300" stop="20261228080000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261228080000 -0300" stop="20261228100000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261228100000 -0300" stop="20261228120000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261228120000 -0300" stop="20261228140000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261228140000 -0300" stop="20261228160000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261228160000 -0300" stop="20261228180000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261228180000 -0300" stop="20261228200000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261228200000 -0300" stop="20261228220000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261228220000 -0300" stop="20261229000000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
   </programme>
   <programme start="20261228000000 -0300" stop="20261228003000 -0300" channel="kninotv.cl">
     <title lang="es">Especial Mascotas: Compañía 24/7</title>
@@ -22408,6 +22555,54 @@
     <title lang="es">Primitivos TV</title>
     <desc lang="es">La ventana televisiva de Valdivia con identidad propia. Conversación cercana, gastronomía local, panoramas fluviales, actualidad regional y espacios comunitarios emitidos las 24 horas.</desc>
   </programme>
+  <programme start="20261229000000 -0300" stop="20261229020000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261229020000 -0300" stop="20261229040000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261229040000 -0300" stop="20261229060000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261229060000 -0300" stop="20261229080000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261229080000 -0300" stop="20261229100000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261229100000 -0300" stop="20261229120000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261229120000 -0300" stop="20261229140000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261229140000 -0300" stop="20261229160000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261229160000 -0300" stop="20261229180000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261229180000 -0300" stop="20261229200000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261229200000 -0300" stop="20261229220000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261229220000 -0300" stop="20261230000000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
   <programme start="20261229000000 -0300" stop="20261229003000 -0300" channel="kninotv.cl">
     <title lang="es">Especial Mascotas: Compañía 24/7</title>
     <desc lang="es">Programación continua adaptada a la vista y el oído de nuestros mejores amigos, alternando momentos de juego visual con paisajes tranquilos y consejos de tenencia responsable para toda la familia.</desc>
@@ -29035,6 +29230,54 @@
   <programme start="20261230223000 -0300" stop="20261231000000 -0300" channel="primitivostv.cl">
     <title lang="es">Primitivos TV</title>
     <desc lang="es">La ventana televisiva de Valdivia con identidad propia. Conversación cercana, gastronomía local, panoramas fluviales, actualidad regional y espacios comunitarios emitidos las 24 horas.</desc>
+  </programme>
+  <programme start="20261230000000 -0300" stop="20261230020000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261230020000 -0300" stop="20261230040000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261230040000 -0300" stop="20261230060000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261230060000 -0300" stop="20261230080000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261230080000 -0300" stop="20261230100000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261230100000 -0300" stop="20261230120000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261230120000 -0300" stop="20261230140000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261230140000 -0300" stop="20261230160000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261230160000 -0300" stop="20261230180000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261230180000 -0300" stop="20261230200000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261230200000 -0300" stop="20261230220000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261230220000 -0300" stop="20261231000000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
   </programme>
   <programme start="20261230000000 -0300" stop="20261230003000 -0300" channel="kninotv.cl">
     <title lang="es">Especial Mascotas: Compañía 24/7</title>
@@ -35664,6 +35907,54 @@
     <title lang="es">Primitivos TV</title>
     <desc lang="es">La ventana televisiva de Valdivia con identidad propia. Conversación cercana, gastronomía local, panoramas fluviales, actualidad regional y espacios comunitarios emitidos las 24 horas.</desc>
   </programme>
+  <programme start="20261231000000 -0300" stop="20261231020000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261231020000 -0300" stop="20261231040000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261231040000 -0300" stop="20261231060000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261231060000 -0300" stop="20261231080000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261231080000 -0300" stop="20261231100000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261231100000 -0300" stop="20261231120000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261231120000 -0300" stop="20261231140000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261231140000 -0300" stop="20261231160000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261231160000 -0300" stop="20261231180000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261231180000 -0300" stop="20261231200000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261231200000 -0300" stop="20261231220000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20261231220000 -0300" stop="20270101000000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
   <programme start="20261231000000 -0300" stop="20261231003000 -0300" channel="kninotv.cl">
     <title lang="es">Especial Mascotas: Compañía 24/7</title>
     <desc lang="es">Programación continua adaptada a la vista y el oído de nuestros mejores amigos, alternando momentos de juego visual con paisajes tranquilos y consejos de tenencia responsable para toda la familia.</desc>
@@ -42291,6 +42582,54 @@
   <programme start="20270101223000 -0300" stop="20270102000000 -0300" channel="primitivostv.cl">
     <title lang="es">Primitivos TV</title>
     <desc lang="es">La ventana televisiva de Valdivia con identidad propia. Conversación cercana, gastronomía local, panoramas fluviales, actualidad regional y espacios comunitarios emitidos las 24 horas.</desc>
+  </programme>
+  <programme start="20270101000000 -0300" stop="20270101020000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270101020000 -0300" stop="20270101040000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270101040000 -0300" stop="20270101060000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270101060000 -0300" stop="20270101080000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270101080000 -0300" stop="20270101100000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270101100000 -0300" stop="20270101120000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270101120000 -0300" stop="20270101140000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270101140000 -0300" stop="20270101160000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270101160000 -0300" stop="20270101180000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270101180000 -0300" stop="20270101200000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270101200000 -0300" stop="20270101220000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270101220000 -0300" stop="20270102000000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
   </programme>
   <programme start="20270101000000 -0300" stop="20270101003000 -0300" channel="kninotv.cl">
     <title lang="es">Especial Mascotas: Compañía 24/7</title>
@@ -48920,6 +49259,54 @@
     <title lang="es">Primitivos TV</title>
     <desc lang="es">La ventana televisiva de Valdivia con identidad propia. Conversación cercana, gastronomía local, panoramas fluviales, actualidad regional y espacios comunitarios emitidos las 24 horas.</desc>
   </programme>
+  <programme start="20270102000000 -0300" stop="20270102020000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270102020000 -0300" stop="20270102040000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270102040000 -0300" stop="20270102060000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270102060000 -0300" stop="20270102080000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270102080000 -0300" stop="20270102100000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270102100000 -0300" stop="20270102120000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270102120000 -0300" stop="20270102140000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270102140000 -0300" stop="20270102160000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270102160000 -0300" stop="20270102180000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270102180000 -0300" stop="20270102200000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270102200000 -0300" stop="20270102220000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270102220000 -0300" stop="20270103000000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
   <programme start="20270102000000 -0300" stop="20270102003000 -0300" channel="kninotv.cl">
     <title lang="es">Especial Mascotas: Compañía 24/7</title>
     <desc lang="es">Programación continua adaptada a la vista y el oído de nuestros mejores amigos, alternando momentos de juego visual con paisajes tranquilos y consejos de tenencia responsable para toda la familia.</desc>
@@ -55547,6 +55934,54 @@
   <programme start="20270103223000 -0300" stop="20270104000000 -0300" channel="primitivostv.cl">
     <title lang="es">Primitivos TV</title>
     <desc lang="es">La ventana televisiva de Valdivia con identidad propia. Conversación cercana, gastronomía local, panoramas fluviales, actualidad regional y espacios comunitarios emitidos las 24 horas.</desc>
+  </programme>
+  <programme start="20270103000000 -0300" stop="20270103020000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270103020000 -0300" stop="20270103040000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270103040000 -0300" stop="20270103060000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270103060000 -0300" stop="20270103080000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270103080000 -0300" stop="20270103100000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270103100000 -0300" stop="20270103120000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270103120000 -0300" stop="20270103140000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270103140000 -0300" stop="20270103160000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270103160000 -0300" stop="20270103180000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270103180000 -0300" stop="20270103200000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270103200000 -0300" stop="20270103220000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270103220000 -0300" stop="20270104000000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
   </programme>
   <programme start="20270103000000 -0300" stop="20270103003000 -0300" channel="kninotv.cl">
     <title lang="es">Especial Mascotas: Compañía 24/7</title>
@@ -62176,6 +62611,54 @@
     <title lang="es">Primitivos TV</title>
     <desc lang="es">La ventana televisiva de Valdivia con identidad propia. Conversación cercana, gastronomía local, panoramas fluviales, actualidad regional y espacios comunitarios emitidos las 24 horas.</desc>
   </programme>
+  <programme start="20270104000000 -0300" stop="20270104020000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270104020000 -0300" stop="20270104040000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270104040000 -0300" stop="20270104060000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270104060000 -0300" stop="20270104080000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270104080000 -0300" stop="20270104100000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270104100000 -0300" stop="20270104120000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270104120000 -0300" stop="20270104140000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270104140000 -0300" stop="20270104160000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270104160000 -0300" stop="20270104180000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270104180000 -0300" stop="20270104200000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270104200000 -0300" stop="20270104220000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270104220000 -0300" stop="20270105000000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
   <programme start="20270104000000 -0300" stop="20270104003000 -0300" channel="kninotv.cl">
     <title lang="es">Especial Mascotas: Compañía 24/7</title>
     <desc lang="es">Programación continua adaptada a la vista y el oído de nuestros mejores amigos, alternando momentos de juego visual con paisajes tranquilos y consejos de tenencia responsable para toda la familia.</desc>
@@ -68803,6 +69286,54 @@
   <programme start="20270105223000 -0300" stop="20270106000000 -0300" channel="primitivostv.cl">
     <title lang="es">Primitivos TV</title>
     <desc lang="es">La ventana televisiva de Valdivia con identidad propia. Conversación cercana, gastronomía local, panoramas fluviales, actualidad regional y espacios comunitarios emitidos las 24 horas.</desc>
+  </programme>
+  <programme start="20270105000000 -0300" stop="20270105020000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270105020000 -0300" stop="20270105040000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270105040000 -0300" stop="20270105060000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270105060000 -0300" stop="20270105080000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270105080000 -0300" stop="20270105100000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270105100000 -0300" stop="20270105120000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270105120000 -0300" stop="20270105140000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270105140000 -0300" stop="20270105160000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270105160000 -0300" stop="20270105180000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270105180000 -0300" stop="20270105200000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270105200000 -0300" stop="20270105220000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270105220000 -0300" stop="20270106000000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
   </programme>
   <programme start="20270105000000 -0300" stop="20270105003000 -0300" channel="kninotv.cl">
     <title lang="es">Especial Mascotas: Compañía 24/7</title>
@@ -75432,6 +75963,54 @@
     <title lang="es">Primitivos TV</title>
     <desc lang="es">La ventana televisiva de Valdivia con identidad propia. Conversación cercana, gastronomía local, panoramas fluviales, actualidad regional y espacios comunitarios emitidos las 24 horas.</desc>
   </programme>
+  <programme start="20270106000000 -0300" stop="20270106020000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270106020000 -0300" stop="20270106040000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270106040000 -0300" stop="20270106060000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270106060000 -0300" stop="20270106080000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270106080000 -0300" stop="20270106100000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270106100000 -0300" stop="20270106120000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270106120000 -0300" stop="20270106140000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270106140000 -0300" stop="20270106160000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270106160000 -0300" stop="20270106180000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270106180000 -0300" stop="20270106200000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270106200000 -0300" stop="20270106220000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270106220000 -0300" stop="20270107000000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
   <programme start="20270106000000 -0300" stop="20270106003000 -0300" channel="kninotv.cl">
     <title lang="es">Especial Mascotas: Compañía 24/7</title>
     <desc lang="es">Programación continua adaptada a la vista y el oído de nuestros mejores amigos, alternando momentos de juego visual con paisajes tranquilos y consejos de tenencia responsable para toda la familia.</desc>
@@ -82059,6 +82638,54 @@
   <programme start="20270107223000 -0300" stop="20270108000000 -0300" channel="primitivostv.cl">
     <title lang="es">Primitivos TV</title>
     <desc lang="es">La ventana televisiva de Valdivia con identidad propia. Conversación cercana, gastronomía local, panoramas fluviales, actualidad regional y espacios comunitarios emitidos las 24 horas.</desc>
+  </programme>
+  <programme start="20270107000000 -0300" stop="20270107020000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270107020000 -0300" stop="20270107040000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270107040000 -0300" stop="20270107060000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270107060000 -0300" stop="20270107080000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270107080000 -0300" stop="20270107100000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270107100000 -0300" stop="20270107120000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270107120000 -0300" stop="20270107140000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270107140000 -0300" stop="20270107160000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270107160000 -0300" stop="20270107180000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270107180000 -0300" stop="20270107200000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270107200000 -0300" stop="20270107220000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270107220000 -0300" stop="20270108000000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
   </programme>
   <programme start="20270107000000 -0300" stop="20270107003000 -0300" channel="kninotv.cl">
     <title lang="es">Especial Mascotas: Compañía 24/7</title>
@@ -88688,6 +89315,54 @@
     <title lang="es">Primitivos TV</title>
     <desc lang="es">La ventana televisiva de Valdivia con identidad propia. Conversación cercana, gastronomía local, panoramas fluviales, actualidad regional y espacios comunitarios emitidos las 24 horas.</desc>
   </programme>
+  <programme start="20270108000000 -0300" stop="20270108020000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270108020000 -0300" stop="20270108040000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270108040000 -0300" stop="20270108060000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270108060000 -0300" stop="20270108080000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270108080000 -0300" stop="20270108100000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270108100000 -0300" stop="20270108120000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270108120000 -0300" stop="20270108140000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270108140000 -0300" stop="20270108160000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270108160000 -0300" stop="20270108180000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270108180000 -0300" stop="20270108200000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270108200000 -0300" stop="20270108220000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
+  <programme start="20270108220000 -0300" stop="20270109000000 -0300" channel="santamaria.cl">
+    <title lang="es">Santa María TV</title>
+    <desc lang="es">Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.</desc>
+  </programme>
   <programme start="20270108000000 -0300" stop="20270108003000 -0300" channel="kninotv.cl">
     <title lang="es">Especial Mascotas: Compañía 24/7</title>
     <desc lang="es">Programación continua adaptada a la vista y el oído de nuestros mejores amigos, alternando momentos de juego visual con paisajes tranquilos y consejos de tenencia responsable para toda la familia.</desc>
@@ -93938,12 +94613,6 @@
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/37c2ec4be6092fb9ef90dcdfceab377a?w=400" />
   </programme>
-  <programme start="20261226104300 -0300" stop="20261226131000 -0300" channel="ent.channel">
-    <title lang="es">Piratas del Caribe 2: El Cofre de la Muerte</title>
-    <desc lang="es">El capitán Jack Sparrow tiene una deuda de sangre que saldar: le debe su alma al legendario Davy Jones, el temible gobernante de las profundidades oceánicas. Para escapar de la servidumbre eterna a bordo del Holandés Errante, el astuto Jack debe encontrar el corazón aún palpit...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/173ae01bb0da983648604b8d5bb8cce7?w=400" />
-  </programme>
   <programme start="20261226131000 -0300" stop="20261226152100 -0300" channel="ent.channel">
     <title lang="es">Wall Street: Money Never Sleeps</title>
     <desc lang="es">Now out of prison but still disgraced by his peers, Gordon Gekko works his future son-in-law, an idealistic stock broker, when he sees an opportunity to take down a Wall Street enemy and rebuild his empire.</desc>
@@ -94594,13 +95263,6 @@
     <desc lang="es">Homero quiere entradas para el partido de los Átomos, el equipo de fútbol americano de Springfield, pero no puede conseguir ninguna. Ned Flanders gana dos en un programa de radio e invita a Homero, quien acepta a ir con él a regañadientes. Homero y Ned se lo pasan tan bien, qu...</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d8dee2ded9831181065600c0e4fb0da7?w=400" />
-  </programme>
-  <programme start="20261226123000 -0300" stop="20261226130100 -0300" channel="ent.family">
-    <title lang="es">ALF</title>
-    <sub-title lang="es">Ah, la Navidad</sub-title>
-    <desc lang="es">It's Christmas time. Unfortunately ALF chops the Christmas tree into firewood before anyone notices. The Tanners then have two tasks: To teach ALF all about Christmas and find a new Christmas tree as well.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/73e3c19c43936d0771d69ff59a15e9f9?w=400" />
   </programme>
   <programme start="20261226130100 -0300" stop="20261226133000 -0300" channel="ent.family">
     <title lang="es">Dinosaurios</title>
@@ -96298,13 +96960,6 @@
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e49ec2ea03193c66d4083301d3c1ade6?w=400" />
   </programme>
-  <programme start="20261226123000 -0300" stop="20261226125900 -0300" channel="ent.comedy">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">Hermano Mayor, Hermano Menor</sub-title>
-    <desc lang="es">Bart decide obtener un hermano mayor cuando Homero olvida ir a buscarlo después de un partido de fútbol. Homero reemplaza a Bart con un hermano menor. Mientras, Lisa se hace adicta a una hot-line de Corey.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f2964026ffc49ec36c4070e17f186b86?w=400" />
-  </programme>
   <programme start="20261226125900 -0300" stop="20261226143400 -0300" channel="ent.comedy">
     <title lang="es">Cabezas Huecas</title>
     <desc lang="es">Los Lone Rangers son una banda de Rock de Los Ángeles que lucha por abrirse camino y que lo tiene todo: el sonido, el look y la actitud. Seguros de su talento, lo único que necesitan es alguien que les escuche y por eso secuestran una emisora de radio.</desc>
@@ -97085,12 +97740,6 @@
     <desc lang="es">Está en el maldito título, hermano - léelo y tendrás una idea de lo que sucede... Paz y amor.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/75cdde500b64ff096226c9ef9ac8dfc4?w=400" />
-  </programme>
-  <programme start="20261226112900 -0300" stop="20261226130200 -0300" channel="ent.drama">
-    <title lang="es">Rebeldes</title>
-    <desc lang="es">Una rivalidad entre pandillas provoca una tragedia en la década de los sesenta en Oklahoma entre los Soc y los Greasers. Un joven sensible enloquece cuando su mejor amigo mata a un miembro de una pandilla rival.</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7a21599e268a47eb572cabc803582f92?w=400" />
   </programme>
   <programme start="20261226130200 -0300" stop="20261226161400 -0300" channel="ent.drama">
     <title lang="es">Titanic</title>
