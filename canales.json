@@ -299,6 +299,19 @@
     ]
   },
   {
+    "id": "coyhaique.cl",
+    "nombre": "Coyhaique TV",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Coyhaique TV",
+        "Medio de comunicación regional con estudios en Coyhaique que transmite por streaming para toda la Región de Aysén. Su parrilla incluye el programa matinal Buen Día Coyhaique, entrevistas de interés público, microespacios como Datos Culturales y Datos Deportivos, además de música y contenido comunitario que conecta a la ciudadanía patagónica.",
+        0.5
+      ]
+    ]
+  },
+  {
     "id": "kninotv.cl",
     "nombre": "KNino",
     "programas": [
