@@ -89627,21 +89627,9 @@
     <title lang="es">Dragon Ball Super - El Despertar del Ultra Instinto</title>
     <desc lang="es">Entra en la era de los Dioses de la Destrucción y los doce universos las 24 horas: sigue a Goku y Vegeta en su camino por dominar el ki divino, desde el Super Saiyajin Dios y Blue hasta el legendario Ultra Instinto y Mega Instinto, enfrentando amenazas cósmicas como Bills, Freezer Dorado, Zamasu y los guerreros más poderosos de toda la existencia en el Torneo del Poder.</desc>
   </programme>
-  <programme start="20261226051800 -0300" stop="20261226070900 -0300" channel="ent.cuarentatv">
-    <title lang="es">Duro de Domar</title>
-    <sub-title lang="es">DDD - 10 de Diciembre de</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/92faf81a7d89bbc4e519c93ce3b34482?w=400" />
-  </programme>
-  <programme start="20261226070900 -0300" stop="20261226073100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Todo sobre Diego</title>
-    <sub-title lang="es">Todo sobre Diego - Programa 01</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/87ae9459ababce452b92f5582b47cfdb?w=400" />
-  </programme>
-  <programme start="20261226073100 -0300" stop="20261226090000 -0300" channel="ent.cuarentatv">
+  <programme start="20261226075500 -0300" stop="20261226090000 -0300" channel="ent.cuarentatv">
     <title lang="es">Mini Totalmusic</title>
-    <desc lang="es">25 videoclips</desc>
+    <desc lang="es">18 videoclips</desc>
     <category lang="es">Música</category>
   </programme>
   <programme start="20261226090000 -0300" stop="20261226090400 -0300" channel="ent.cuarentatv">
@@ -89744,356 +89732,398 @@
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cba2a4ca7d54574bcfa3e0e726b02234?w=400" />
   </programme>
-  <programme start="20261227000000 -0300" stop="20261227003100 -0300" channel="ent.cuarentatv">
+  <programme start="20261227000000 -0300" stop="20261227000600 -0300" channel="ent.cuarentatv">
     <title lang="es">South Park</title>
-    <sub-title lang="es">Aumento De Peso 4000</sub-title>
-    <desc lang="es">Los chicos se van de caza con Jimbo, el tío de Stan y su viejo amigo Ned. Allí y Cartman cuenta la historia de "Culo Sucio", un mounstro que vive en la montaña y tiene a Ricky Martin como pierna.</desc>
+    <sub-title lang="es">Episodio 1</sub-title>
+    <desc lang="es">Cuatro niños, todos ellos sin nombre excepto uno, construyen un muñeco de nieve que cobra vida y amenaza a su pueblo.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/fd74016c11fb7124294fef48598ea87a?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cbf9e6fe7bcc0e77d0d9e26c98dfda7e?w=400" />
   </programme>
-  <programme start="20261227003100 -0300" stop="20261227012900 -0300" channel="ent.cuarentatv">
+  <programme start="20261227000600 -0300" stop="20261227003000 -0300" channel="ent.cuarentatv">
+    <title lang="es">South Park</title>
+    <sub-title lang="es">Episodio 3</sub-title>
+    <desc lang="es">Cuatro niños que cantan villancicos conocen a Jesús y a Santa Claus y aprenden el verdadero significado de la Navidad.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/fc5c5c13cc41b53ffc51ad21af4819b4?w=400" />
+  </programme>
+  <programme start="20261227003000 -0300" stop="20261227013200 -0300" channel="ent.cuarentatv">
     <title lang="es">El juego del calamar</title>
-    <sub-title lang="es">Un mundo justo</sub-title>
-    <desc lang="es">Gi‑hun y su equipo se turnan para hacer guardia durante la noche. Los enmascarados enfrentan problemas con sus cómplices.</desc>
+    <sub-title lang="es">Luz roja, luz verde</sub-title>
+    <desc lang="es">En bancarrota y con la esperanza de ganar dinero fácil, Gi‑hun acepta participar en un enigmático juego. Pero en la primera ronda, impensados horrores empiezan a ocurrir.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2d6757bfe0aae4885832a8718a8a0f88?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5ed2f5b0be4ccf6252cf3857493a3185?w=400" />
   </programme>
-  <programme start="20261227012900 -0300" stop="20261227040600 -0300" channel="ent.cuarentatv">
+  <programme start="20261227013200 -0300" stop="20261227040700 -0300" channel="ent.cuarentatv">
     <title lang="es">Tiempos Violentos</title>
     <desc lang="es">Jules y Vincent, dos asesinos a sueldo con muy pocas luces, trabajan para Marsellus Wallace. Vincent le confiesa a Jules que Marsellus le ha pedido que cuide de Mia, su mujer. Jules le recomienda prudencia porque es muy peligroso sobrepasarse con la novia del jefe. Cuando lleg...</desc>
     <category lang="es">Suspense</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/463bdfc998129aefb505835d4ef3ab33?w=400" />
   </programme>
-  <programme start="20261227040600 -0300" stop="20261227063100 -0300" channel="ent.cuarentatv">
+  <programme start="20261227040700 -0300" stop="20261227063200 -0300" channel="ent.cuarentatv">
     <title lang="es">Los Infiltrados</title>
     <desc lang="es">Dos hombres, uno un policía encubierto y el otro un criminal infiltrado en la policía. Mientras intentan desenmascararse, se ven atrapados en una peligrosa red de engaños y traiciones en Boston. Ambos luchan por su supervivencia mientras intentan descubrir la identidad del otro.</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c9748ebf0573774cf5c5adec24d03c60?w=400" />
   </programme>
-  <programme start="20261227063100 -0300" stop="20261227070000 -0300" channel="ent.cuarentatv">
+  <programme start="20261227063200 -0300" stop="20261227070000 -0300" channel="ent.cuarentatv">
     <title lang="es">CuarentaTV CLIPS</title>
     <desc lang="es">8 videoclips</desc>
     <category lang="es">Música</category>
   </programme>
-  <programme start="20261227070000 -0300" stop="20261227075000 -0300" channel="ent.cuarentatv">
+  <programme start="20261227070000 -0300" stop="20261227074900 -0300" channel="ent.cuarentatv">
     <title lang="es">Utilísima</title>
     <sub-title lang="es">Utilisima</sub-title>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/48b6a53add51d686c7104c70e6dda775?w=400" />
   </programme>
-  <programme start="20261227075000 -0300" stop="20261227090100 -0300" channel="ent.cuarentatv">
+  <programme start="20261227074900 -0300" stop="20261227090100 -0300" channel="ent.cuarentatv">
     <title lang="es">Mini Totalmusic</title>
     <desc lang="es">20 videoclips</desc>
     <category lang="es">Música</category>
   </programme>
   <programme start="20261227090100 -0300" stop="20261227090800 -0300" channel="ent.cuarentatv">
     <title lang="es">Monstruos Rodantes</title>
-    <sub-title lang="es">Monstruos Rodantes T01C10 Prezipizia y los germenes</sub-title>
+    <sub-title lang="es">Monstruos Rodantes T01C02 Indio y la soledad</sub-title>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ca931b108973b10678fed03213d8d542?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3438f9de0ebb45e97254d47f4c9ffd77?w=400" />
   </programme>
   <programme start="20261227090800 -0300" stop="20261227091500 -0300" channel="ent.cuarentatv">
     <title lang="es">Monstruos Rodantes</title>
-    <sub-title lang="es">Monstruos Rodantes T01C11 Miedusa y la escuela</sub-title>
+    <sub-title lang="es">Monstruos Rodantes T01C03 Prezipizia y las alturas</sub-title>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2d587a562ffb06bb9bfd208d3494a216?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e0a4ce48177cb3b0c996be447c8b4906?w=400" />
   </programme>
-  <programme start="20261227091500 -0300" stop="20261227093000 -0300" channel="ent.cuarentatv">
+  <programme start="20261227091500 -0300" stop="20261227093100 -0300" channel="ent.cuarentatv">
     <title lang="es">Detectives de animales (Pakapaka)</title>
-    <sub-title lang="es">Detectives de animales E04 - Hámster</sub-title>
+    <sub-title lang="es">Detectives de animales E01 - Doberman</sub-title>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f6f5221dc2b8eaf3664c7384f081aa6b?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/82631da0db46073baf4d8961ee180827?w=400" />
   </programme>
-  <programme start="20261227093000 -0300" stop="20261227100100 -0300" channel="ent.cuarentatv">
+  <programme start="20261227093100 -0300" stop="20261227095600 -0300" channel="ent.cuarentatv">
     <title lang="es">Los Backyardigans</title>
-    <sub-title lang="es">Episodio 8</sub-title>
-    <desc lang="es">When Mounties Tyrone and Pablo meet ski patrollers Uniqua and Tasha in the rugged Yukon, snowy confusion ensues. Music: Western Swing</desc>
+    <sub-title lang="es">Episodio 3</sub-title>
+    <desc lang="es">Pablo announces that he is the Yeti - a hairy, smelly creature of the frozen north. He leads Uniqua, Tasha, and Tyrone on a Yeti-chase into the frozen north.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6f287424bb174c2d3c2d8157f387febe?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1037805ddba98346d00713426762fa6e?w=400" />
   </programme>
-  <programme start="20261227100100 -0300" stop="20261227103100 -0300" channel="ent.cuarentatv">
+  <programme start="20261227095600 -0300" stop="20261227102000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Los Backyardigans</title>
+    <sub-title lang="es">Episodio 4</sub-title>
+    <desc lang="es">Tyrone is Tarzan. and so are Pablo and Austin. They all have a different jungle skill, and use them to help Uniqua the brilliant scientist.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4aa5ce3e80e05ddf61b3d12e3f88b879?w=400" />
+  </programme>
+  <programme start="20261227102000 -0300" stop="20261227103000 -0300" channel="ent.cuarentatv">
     <title lang="es">CuarentaTV CLIPS</title>
-    <desc lang="es">8 videoclips</desc>
+    <desc lang="es">2 videoclips</desc>
     <category lang="es">Música</category>
   </programme>
-  <programme start="20261227103100 -0300" stop="20261227105400 -0300" channel="ent.cuarentatv">
+  <programme start="20261227103000 -0300" stop="20261227105200 -0300" channel="ent.cuarentatv">
     <title lang="es">Hora de Aventura</title>
-    <sub-title lang="es">Ricardio corazón de león</sub-title>
-    <desc lang="es">Cuando un chico corazón llamado Ricardio llega al Dulce Reino, Finn se pone realmente celoso y encuentra una manera de expulsarlo de la Tierra de Ooo.</desc>
+    <sub-title lang="es">Problemas en el espacio grumoso</sub-title>
+    <desc lang="es">Finn debe viajar al Espacio Grumoso para encontrar la cura para salvar a Jake, quién fue accidentalmente mordido por la Princesa Grumosa en una fiesta de té.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/137ebdccfd45acc109cd92d9a2d6b945?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/24cb30a5f6184dd00982462523cbf950?w=400" />
   </programme>
-  <programme start="20261227105400 -0300" stop="20261227110600 -0300" channel="ent.cuarentatv">
+  <programme start="20261227105200 -0300" stop="20261227110500 -0300" channel="ent.cuarentatv">
     <title lang="es">Duck Dodgers</title>
     <sub-title lang="es">Cadete del amor</sub-title>
     <desc lang="es">Duck Dodgers accidentalmente explota el núcleo de energía de la nave.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/15ec95684fdd88da33beb304398c39a8?w=400" />
   </programme>
-  <programme start="20261227110600 -0300" stop="20261227113600 -0300" channel="ent.cuarentatv">
+  <programme start="20261227110500 -0300" stop="20261227113400 -0300" channel="ent.cuarentatv">
     <title lang="es">31 Minutos</title>
-    <sub-title lang="es">31 minutos - Episodio 1#05 - Monstruo Chupachupa</sub-title>
+    <sub-title lang="es">31 minutos - Episodio 1#01 - El comienzo</sub-title>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/73b51b8e83204835e438a19c53ac5573?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4e9141508ea1e57e7658fdde714a9bed?w=400" />
   </programme>
-  <programme start="20261227113600 -0300" stop="20261227120000 -0300" channel="ent.cuarentatv">
+  <programme start="20261227113400 -0300" stop="20261227120000 -0300" channel="ent.cuarentatv">
     <title lang="es">ALF</title>
-    <sub-title lang="es">Solo para tus ojos</sub-title>
-    <desc lang="es">Alf becomes the friend of a lonely blind woman.</desc>
+    <sub-title lang="es">Extraños en la noche</sub-title>
+    <desc lang="es">When everyone is leaving the house for the night except Brian and ALF, Kate doesn't want ALF to babysit him, so they ask Mrs. Ochmonek to babysit. When Mrs. Ochmonek starts to watch Psycho (1960), ALF tries to sneak out of the bed...</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/223c2968877644633b0d506a50e5ef05?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/dd3b845ae4c768f96f4cce9d864be72e?w=400" />
   </programme>
   <programme start="20261227120000 -0300" stop="20261227123200 -0300" channel="ent.cuarentatv">
     <title lang="es">Casados con Hijos</title>
-    <sub-title lang="es">Te lo digo por mi bien</sub-title>
-    <desc lang="es">Dardo y María Elena planean añadir otra habitación a su casa gracias a su devolución de impuestos, pero todo se pone complicado cuando Pepe y Dardo quieren un metegol, mientras Moni y María Elena quieren tener un gimnasio.</desc>
+    <sub-title lang="es">Hogar dulce hogar</sub-title>
+    <desc lang="es">Un desafortunado vendedor de zapatos llamado Pepe Argento, casado tristemente con dos hijos, es forzado a renunciar a ver el partido de fútbol Racing - Deportivo Mandiyú del cual tenía entradas que le obsequió su jefe para dejar a su perezosa esposa, Moni, a conocer a los nuev...</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7d85bb4637e18f5dc6f787a4a8995f85?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7d4998ac608f5d0ad9de55da6c2a6bfb?w=400" />
   </programme>
   <programme start="20261227123200 -0300" stop="20261227130000 -0300" channel="ent.cuarentatv">
     <title lang="es">Murder Drones</title>
-    <sub-title lang="es">Latidos</sub-title>
-    <desc lang="es">Uzi y N regresan a la colonia para investigar una serie de brutales asesinatos, y parece que alguien de su pasado podría estar detrás de ellos.</desc>
+    <sub-title lang="es">Piloto</sub-title>
+    <desc lang="es">Frustrada por estar encerrada dentro de los muros de su colonia, la rebelde dron adolescente, Uzi, decide buscar una forma de destruir a los "drones de desmontaje" que amenazan a su gente. Sin embargo, sus acciones imprudentes podrían tener consecuencias graves para todos los...</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1a7047f2412d21808b46273b497420a1?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d6511beec275b6c067f54de61e4c3708?w=400" />
   </programme>
   <programme start="20261227130000 -0300" stop="20261227134400 -0300" channel="ent.cuarentatv">
     <title lang="es">Dr. House</title>
-    <sub-title lang="es">Esquizofrenia</sub-title>
-    <desc lang="es">Una mujer con esquizofrenia ingresa en el hospital con un trombo. El equipo de House cree que el trombo se debe a la esquizofrenia. El hijo de la mujer, un adolescente, es el único que se hace cargo de ella.</desc>
+    <sub-title lang="es">Principio de parsimonia, lo más simple es lo mejor</sub-title>
+    <desc lang="es">Brandon un joven de 22 años es internado en el hospital tras haber sufrido un colapso después de mantener relaciones sexuales con su novia.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d7c45236ae16d6e3ced2670819e20199?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/89339a686130652728037c89cf000458?w=400" />
   </programme>
-  <programme start="20261227134400 -0300" stop="20261227171100 -0300" channel="ent.cuarentatv">
+  <programme start="20261227134400 -0300" stop="20261227152600 -0300" channel="ent.cuarentatv">
+    <title lang="es">My Hero Academia: Dos héroes</title>
+    <desc lang="es">Deku y All-Might visitan la isla I, una ciudad flotante hecha por el hombre. Allí, conocen a una chica y pelean contra un villano que domina el lugar. Además, se develará información sobre el pasado de All-Might.</desc>
+    <category lang="es">Animación</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6c2120a0cdc5d103c6ddf6a3ed82848e?w=400" />
+  </programme>
+  <programme start="20261227152600 -0300" stop="20261227185200 -0300" channel="ent.cuarentatv">
     <title lang="es">El señor de los anillos: La comunidad del anillo</title>
     <desc lang="es">En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, qu...</desc>
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/adb40cd33fb86fe1d4a2328da1113954?w=400" />
   </programme>
-  <programme start="20261227171100 -0300" stop="20261227190500 -0300" channel="ent.cuarentatv">
+  <programme start="20261227185200 -0300" stop="20261227204500 -0300" channel="ent.cuarentatv">
     <title lang="es">Space Jam: Una nueva era</title>
     <desc lang="es">Con la ayuda de Bugs Bunny y la pandilla de los Looney Toons, la súper estrella de la NBA LeBron James tendrá que rescatar a su hijo perdido navegando en muchas películas del catálogo de Warner Bros mientras desafían el plan del algoritmo de computadora llamado Al-G Ritmo para...</desc>
     <category lang="es">Familia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/36d7d42fe1dc54e103761f35b4f8ae79?w=400" />
   </programme>
-  <programme start="20261227190500 -0300" stop="20261227210400 -0300" channel="ent.cuarentatv">
-    <title lang="es">Tornados de hielo</title>
-    <desc lang="es">Charlie Price, a former scientist turned science fiction author, starts living one of his novels when the Federal Science Foundation's weather experiments escape control and turn disastrous.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/54141db6bfcaa19ad65b98f0fb4a92a8?w=400" />
+  <programme start="20261227204500 -0300" stop="20261227223900 -0300" channel="ent.cuarentatv">
+    <title lang="es">Defending Your Life: El Cielo... próximamente</title>
+    <desc lang="es">El día de su cumpleaños, cuando acaba de estrenar un magnífico coche, Daniel muere en el acto al chocar contra otro vehículo. Instantes después, se encuentra en La Ciudad del Juicio, rodeado de personas que también esperan la decisión de un tribunal que puede decidir enviarlos...</desc>
+    <category lang="es">Romance</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/39c011f214f75ed4d8f3e9f7f27ba884?w=400" />
   </programme>
-  <programme start="20261227210400 -0300" stop="20261227224300 -0300" channel="ent.cuarentatv">
-    <title lang="es">La Tierra Perdida</title>
-    <desc lang="es">En su última expedición, el Dr. Rick Marshall es absorbido por un vórtice de espacio-tiempo junto a su asistente de investigación y un superviviente sureño. En este universo alternativo, el trío se hace amigo de un primate llamado Chaka, su único aliado en un mundo lleno de di...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7edf9b536de7b8d3870095e7207182df?w=400" />
-  </programme>
-  <programme start="20261227224300 -0300" stop="20261228000100 -0300" channel="ent.cuarentatv">
+  <programme start="20261227223900 -0300" stop="20261228000000 -0300" channel="ent.cuarentatv">
     <title lang="es">Chicken Little</title>
     <desc lang="es">Cuando el cielo se está cayendo y la cordura ha volado del nido, Chicken Little debe urdir un plan para salvar al planeta de la invasión alienígena y demostrar que el héroe más grande del mundo es un pollito.</desc>
     <category lang="es">Animación</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b4b75f0337b7cf844723c619c8c3df3b?w=400" />
   </programme>
-  <programme start="20261228000100 -0300" stop="20261228003100 -0300" channel="ent.cuarentatv">
+  <programme start="20261228000000 -0300" stop="20261228003100 -0300" channel="ent.cuarentatv">
     <title lang="es">Rick y Morty</title>
-    <sub-title lang="es">La poción de Rick</sub-title>
-    <desc lang="es">Morty usa una poción para ser atractivo a las chicas, pero el efecto se vuelve viral y contagia a todos en la Tierra, así que queda en manos de Rick limpiar el desorden.</desc>
+    <sub-title lang="es">Invasión canina</sub-title>
+    <desc lang="es">Rick diseña un aparato para que Snuffles sea más inteligente, pero resulta mal. Rick y Morty invaden los sueños del profesor de matemáticas de Morty.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d7f199c022193eb6ba329065108a043c?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/372d6fbfd2b3c4147e76cd2384c8fe00?w=400" />
   </programme>
   <programme start="20261228003100 -0300" stop="20261228012900 -0300" channel="ent.cuarentatv">
     <title lang="es">La casa de papel</title>
-    <sub-title lang="es">Episodio 6</sub-title>
-    <desc lang="es">The problems inside and outside the National Currency and Stamp Factory are growing. The biggest robbery in history does not allow any mistakes and each time, the tension and fear is rising. What opportunities are there for everyt...</desc>
+    <sub-title lang="es">Episodio 2</sub-title>
+    <desc lang="es">Hostage negotiator Raquel makes initial contact with the Professor. One of the hostages is a crucial part of the thieves' plans.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c7560e5b186dfe8e456448acbe577ee3?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/90e537a190742de7f289725e5800f172?w=400" />
   </programme>
-  <programme start="20261228012900 -0300" stop="20261228033200 -0300" channel="ent.cuarentatv">
-    <title lang="es">La leyenda del tesoro perdido 2: El libro de los secretos</title>
-    <desc lang="es">En esta segunda parte, el buscador de tesoros Ben Gates se ve de nuevo envuelto en una increíble aventura en la que se relacionan capítulos desconocidos de la historia con tesoros ocultos. Cuando una página del diario de John Wilkes Booth, el asesino de Abraham Lincoln, sale a...</desc>
+  <programme start="20261228012900 -0300" stop="20261228030200 -0300" channel="ent.cuarentatv">
+    <title lang="es">Comando</title>
+    <desc lang="es">John Matrix es un ex-coronel de una unidad de Fuerzas Especiales del Ejército de los Estados Unidos y padre soltero, que se ha retirado a vivir en una cabaña en la montaña junto a su hija Jenny. Sin saberlo él, sus ex-compañeros en el ejército están siendo asesinados uno a uno...</desc>
     <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c00f82009c1a9bb357026c79ef81bbec?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2165b7ddce48d5cbf6df32af07eb8b9c?w=400" />
   </programme>
-  <programme start="20261228033200 -0300" stop="20261228060100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Duna</title>
-    <desc lang="es">Paul Atreides, un joven brillante y talentoso nacido en un gran destino más allá de su entendimiento, debe viajar al planeta más peligroso del universo para asegurar el futuro de su familia y de su pueblo.</desc>
-    <category lang="es">Ciencia ficción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/da38da1eb8617d2ea076139c6c869eca?w=400" />
+  <programme start="20261228030200 -0300" stop="20261228043100 -0300" channel="ent.cuarentatv">
+    <title lang="es">Zombieland</title>
+    <desc lang="es">Un tímido estudiante tratando de alcanzar a su familia en Ohio, un tipo duro armado tratando de encontrar el último Twinkie, y un par de hermanas tratando de llegar a un parque de diversiones se unen para viajar a través de un Estados Unidos lleno de zombis.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/bf845904f961987b43cc6377baec2b7d?w=400" />
   </programme>
-  <programme start="20261228060100 -0300" stop="20261228073000 -0300" channel="ent.cuarentatv">
+  <programme start="20261228043100 -0300" stop="20261228060100 -0300" channel="ent.cuarentatv">
+    <title lang="es">A la hora señalada</title>
+    <desc lang="es">Gene Watson (Johnny Depp), un contable viudo, y su hija de seis años son secuestrados en la estación de tren de Los Angeles por unos impostores que se hacen pasar por policías. Sus secuestradores entregan a Watson un arma y le ordenan que cometa un asesinato en un plazo de nov...</desc>
+    <category lang="es">Suspense</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d2be192893715cb68f322627905fb3f5?w=400" />
+  </programme>
+  <programme start="20261228060100 -0300" stop="20261228073100 -0300" channel="ent.cuarentatv">
     <title lang="es">Bendita TV</title>
-    <sub-title lang="es">Los mediáticos</sub-title>
+    <sub-title lang="es">El pasado de Ivo con Sandra Bullock ¦ #Bendita Completo 02⁄12 - El nueve</sub-title>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b0c20085aa8f1da99de945a8255b6bb1?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d1908ac7a71b691676bcf2254a4e1b4d?w=400" />
   </programme>
-  <programme start="20261228073000 -0300" stop="20261228092000 -0300" channel="ent.cuarentatv">
+  <programme start="20261228073100 -0300" stop="20261228080000 -0300" channel="ent.cuarentatv">
     <title lang="es">Alejo y Valentina</title>
-    <sub-title lang="es">Episodio 5</sub-title>
+    <sub-title lang="es">Episodio 1</sub-title>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/803bd86698240868c8e8a1fb5c4bc24d?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4f9cc350c2466bea9d080e4425651ef7?w=400" />
   </programme>
-  <programme start="20261228093200 -0300" stop="20261228094600 -0300" channel="ent.cuarentatv">
+  <programme start="20261228080000 -0300" stop="20261228090000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Mini Totalmusic</title>
+    <desc lang="es">17 videoclips</desc>
+    <category lang="es">Música</category>
+  </programme>
+  <programme start="20261228090000 -0300" stop="20261228091500 -0300" channel="ent.cuarentatv">
+    <title lang="es">Floopaloo, Dónde estás</title>
+    <sub-title lang="es">Floopaloo ¿Dónde estás¿ Capítulo _El resfriado del Floopaloo_</sub-title>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9575d67f5d6af5e6704af573a73d4139?w=400" />
+  </programme>
+  <programme start="20261228091500 -0300" stop="20261228093000 -0300" channel="ent.cuarentatv">
     <title lang="es">Hostal Morrison</title>
-    <sub-title lang="es">Duende</sub-title>
-    <desc lang="es">Socorro sueña con encontrar el amor de su vida y consulta a la guía de monstruos, escogiendo uno (un duende o gnomo) que promete cumplir sus sueños. En este episodio, Socorro sueña con encontrar el amor de su vida y consulta a la guía de monstruos, escogiendo uno (un duende o...</desc>
+    <sub-title lang="es">De embrujo en brujo</sub-title>
+    <desc lang="es">El hostal recibe una convención de brujos contra todas las advertencias del padre de Celeste y de Tirso el mayordomo. Pues según ellos, todos los males de los monstruos ocurren por culpa de los brujos. En este episodio, el hostal recibe una convención de brujos contra todas la...</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/062cc95673c9b18c3cddc3ba007c84e7?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7d918a52d630e461599b2ea1f181f0aa?w=400" />
   </programme>
-  <programme start="20261228094600 -0300" stop="20261228101000 -0300" channel="ent.cuarentatv">
+  <programme start="20261228093000 -0300" stop="20261228100000 -0300" channel="ent.cuarentatv">
     <title lang="es">Jake y los piratas del País de Nunca Jamás</title>
     <sub-title lang="es">¡Esconder el escondite! / El viejo juego de las conchas</sub-title>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d0e37047955eb7ae0c60865189a8dd19?w=400" />
   </programme>
-  <programme start="20261228101000 -0300" stop="20261228103200 -0300" channel="ent.cuarentatv">
+  <programme start="20261228100000 -0300" stop="20261228103000 -0300" channel="ent.cuarentatv">
     <title lang="es">El Principito</title>
-    <sub-title lang="es">El Principito T1 El Planeta del Tiempo</sub-title>
+    <sub-title lang="es">El Principito T1 El Planeta De Los Vientos</sub-title>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1bc9dd19d5b24638646bd38d65abdd0d?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1f3e38a892ba8896a1b998d1cbfbdd5f?w=400" />
   </programme>
-  <programme start="20261228103200 -0300" stop="20261228110100 -0300" channel="ent.cuarentatv">
+  <programme start="20261228103000 -0300" stop="20261228110100 -0300" channel="ent.cuarentatv">
     <title lang="es">Star vs las fuerzas del mal</title>
     <sub-title lang="es">Star llega a la Tierra</sub-title>
     <desc lang="es">Star Butterfly es enviada a la Tierra por sus padres desde Mewni para entrenarse al recibir la varita mágica real de la familia. Una vez ahí conoce a Marco Díaz, quien es asignado para cuidarla, noticia que no tomará muy bien, en especial al descubrir los poderes de Star.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3c00581dd33f832d9ab90e1a0c4f8e22?w=400" />
   </programme>
-  <programme start="20261228110100 -0300" stop="20261228113100 -0300" channel="ent.cuarentatv">
+  <programme start="20261228110100 -0300" stop="20261228111200 -0300" channel="ent.cuarentatv">
     <title lang="es">Un show más: Las cintas perdidas</title>
-    <sub-title lang="es">Plato Secreto del Menú</sub-title>
-    <desc lang="es">¿A quién no le encanta un ingrediente secreto en un menú?</desc>
+    <sub-title lang="es">Lugar de siesta</sub-title>
+    <desc lang="es">Un lugar secreto para siestas causa grandes problemas.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/47a0e0927a6cf238ddbcd8834ff8a01c?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4c22a37f6ffd87302f9ad369b4564144?w=400" />
   </programme>
-  <programme start="20261228113100 -0300" stop="20261228120100 -0300" channel="ent.cuarentatv">
+  <programme start="20261228111200 -0300" stop="20261228113000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Un show más: Las cintas perdidas</title>
+    <sub-title lang="es">Guerra de cafeterías</sub-title>
+    <desc lang="es">Una cafetería rival se muda a la ciudad</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f7c87c8baa6cd6f12c01e916bfc96f1c?w=400" />
+  </programme>
+  <programme start="20261228113000 -0300" stop="20261228120000 -0300" channel="ent.cuarentatv">
     <title lang="es">Hi Hi Puffy AmiYumi</title>
-    <sub-title lang="es">El Secreto de Ami</sub-title>
-    <desc lang="es">Ami comienza a actuar extraño y Yumi y Kaz deducen que está emprendiendo una carrera de solista en secreto.</desc>
+    <sub-title lang="es">Ninja Instántaneo</sub-title>
+    <desc lang="es">Yumi encarga un curso de ninja por correspondencia.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7ecd05a7d056f16aeed7efe790510e3f?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/926e8363cabb66f08aca22babc6a47a1?w=400" />
   </programme>
-  <programme start="20261228120100 -0300" stop="20261228123000 -0300" channel="ent.cuarentatv">
+  <programme start="20261228120000 -0300" stop="20261228123000 -0300" channel="ent.cuarentatv">
     <title lang="es">Malcolm el de en Medio</title>
-    <sub-title lang="es">El día de campo</sub-title>
-    <desc lang="es">La escuela de Malcolm ha preparado un día de campo, todos los alumnos de la clase de avanzados han preparado proyectos para la feria de ciencias y Malcolm tambien está incluido, solo que le molesta tener que hacerlo... Malcolm tratará de sabotear el dia de campo para no tener...</desc>
+    <sub-title lang="es">Vergüenza</sub-title>
+    <desc lang="es">Malcolm golpea a un niño de 7 años, la culpa lo remuerde por haber hecho eso sin saber que era tan solo un niño, busca varias formas para enmendar su culpa... Mientras tanto Hal tala un arbol de su patio y el vecindario se pone furioso por eso, ya que ese arbol cubría su casa...</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5ecbd5adaf2f57e95819a69c146da516?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a6ad77352a7e6660231996d62002cf06?w=400" />
   </programme>
   <programme start="20261228123000 -0300" stop="20261228130000 -0300" channel="ent.cuarentatv">
     <title lang="es">El Zorro</title>
-    <sub-title lang="es">El Príncipe de China</sub-title>
-    <desc lang="es">En una carreta llega un joven oriental de China al que nadie logra entender por su idioma. Pero un marino afirma que es un asesino y pretende llevárselo. Don Diego tendrá que buscar la forma de traducir el mensaje que dejó antes de que sea demasiado tarde.</desc>
+    <sub-title lang="es">Tesoro para el rey</sub-title>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/09d1e6777a694fa015a8133bc77239c9?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cec6bd61b485c0720c938eb14448d0af?w=400" />
   </programme>
   <programme start="20261228130000 -0300" stop="20261228133100 -0300" channel="ent.cuarentatv">
     <title lang="es">Tacaños extremos</title>
-    <sub-title lang="es">Episodio 2</sub-title>
+    <sub-title lang="es">Episodio 5</sub-title>
+    <desc lang="es">Extreme Cheapskate Jeff travels by bike to save on gas, crashes on his friends' couch, and repays their kindness by serving a cringe-worthy meal.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/96211d7069cc2f491f827785df21552e?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ae635a88e96c4ceae3c59b12981ddb64?w=400" />
   </programme>
-  <programme start="20261228133100 -0300" stop="20261228135700 -0300" channel="ent.cuarentatv">
+  <programme start="20261228133100 -0300" stop="20261228135800 -0300" channel="ent.cuarentatv">
     <title lang="es">Los Simpson</title>
-    <sub-title lang="es">La depresión de Lisa</sub-title>
-    <desc lang="es">Lisa entra en depresión y conoce a Encías Sangrantes Murphy, un jazzista callejero. Mientras tanto, Homero, cansado de perder una y otra vez contra Bart en un videojuego de boxeo, recibe unas valiosas lecciones.</desc>
+    <sub-title lang="es">Bart es un genio</sub-title>
+    <desc lang="es">Bart hace trampa en su prueba de inteligencia y es tomado por un genio. A fin de ofrecerle más estímulos, Marge y Homero lo inscriben en un colegio para niños talentosos, en donde de a poco, su mentira empieza a salir a la luz cuando no consigue adaptarse al nivel de sus compa...</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/33917e7d83526c194fa765dab7ccf572?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4be6e84b91b9d8e13a736e2588767230?w=400" />
   </programme>
-  <programme start="20261228135700 -0300" stop="20261228155200 -0300" channel="ent.cuarentatv">
-    <title lang="es">Defending Your Life: El Cielo... próximamente</title>
-    <desc lang="es">El día de su cumpleaños, cuando acaba de estrenar un magnífico coche, Daniel muere en el acto al chocar contra otro vehículo. Instantes después, se encuentra en La Ciudad del Juicio, rodeado de personas que también esperan la decisión de un tribunal que puede decidir enviarlos...</desc>
-    <category lang="es">Romance</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/39c011f214f75ed4d8f3e9f7f27ba884?w=400" />
+  <programme start="20261228135800 -0300" stop="20261228165800 -0300" channel="ent.cuarentatv">
+    <title lang="es">¿Conoces a Joe Black?</title>
+    <desc lang="es">William Parrish, es un poderoso y meticuloso magnate cuya vida se ve alterada por la llegada de un enigmático joven llamado Joe Black que se enamora de su hija. Se trata, en realidad, de la personificación de la muerte, con una misión que cumplir en dicho hogar...</desc>
+    <category lang="es">Fantasía</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5cbf8667470ff10110d0752a5b50a7cf?w=400" />
   </programme>
-  <programme start="20261228155200 -0300" stop="20261228180500 -0300" channel="ent.cuarentatv">
-    <title lang="es">Piratas del Caribe 4: Navegando Aguas Misteriosas</title>
-    <desc lang="es">Cuando Jack se cruza con una mujer de su pasado, no está seguro de si es amor... o si se trata de una estafadora despiadada que lo está utilizando para encontrar la legendaria Fuente de la Juventud.</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0dff2774bb0674893bbd987b50fb5db5?w=400" />
+  <programme start="20261228165800 -0300" stop="20261228185200 -0300" channel="ent.cuarentatv">
+    <title lang="es">Cars</title>
+    <desc lang="es">El aspirante campeón de carreras, Rayo McQueen, parece que está a punto de conseguir el éxito, la fama y todo lo que había soñado. Sin embargo, Rayo cometió el error de desviar su destino y terminó llegando a un pequeño pueblo olvidado de la Ruta 66.</desc>
+    <category lang="es">Animación</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/bc9f75bc83e6ffb82dbbc3b5fd3b8fe0?w=400" />
   </programme>
-  <programme start="20261228180500 -0300" stop="20261228201100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Thor: Ragnarok</title>
-    <desc lang="es">Encarcelado en el planeta Sakaar, Thor debe correr contra el tiempo para volver a Asgard y detener a Ragnarök, la destrucción de su mundo, a manos del poderoso y despiadado villano Hela.</desc>
+  <programme start="20261228185200 -0300" stop="20261228205100 -0300" channel="ent.cuarentatv">
+    <title lang="es">Tornados de hielo</title>
+    <desc lang="es">Charlie Price, a former scientist turned science fiction author, starts living one of his novels when the Federal Science Foundation's weather experiments escape control and turn disastrous.</desc>
     <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2640674efa815d44c8e51d6f46f2273a?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/54141db6bfcaa19ad65b98f0fb4a92a8?w=400" />
   </programme>
-  <programme start="20261228201100 -0300" stop="20261228213700 -0300" channel="ent.cuarentatv">
+  <programme start="20261228205100 -0300" stop="20261228223000 -0300" channel="ent.cuarentatv">
+    <title lang="es">La Tierra Perdida</title>
+    <desc lang="es">En su última expedición, el Dr. Rick Marshall es absorbido por un vórtice de espacio-tiempo junto a su asistente de investigación y un superviviente sureño. En este universo alternativo, el trío se hace amigo de un primate llamado Chaka, su único aliado en un mundo lleno de di...</desc>
+    <category lang="es">Aventura</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7edf9b536de7b8d3870095e7207182df?w=400" />
+  </programme>
+  <programme start="20261228223000 -0300" stop="20261229000100 -0300" channel="ent.cuarentatv">
     <title lang="es">Gato con Botas</title>
     <desc lang="es">"Gato con botas" se sitúa en el tiempo como la precuela de Shrek 2. Mucho tiempo antes de conocer a Shrek, el Gato con Botas emprendió un viaje aliándose con el ingenioso Humpty Dumpty y con la avispada Kitty Softpaws para robar el famoso ganso de los huevos de oro.</desc>
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7c35a1ba92da7e06d3744c4ba2e03a43?w=400" />
   </programme>
-  <programme start="20261228213700 -0300" stop="20261229000000 -0300" channel="ent.cuarentatv">
-    <title lang="es">Transformers Uno</title>
-    <desc lang="es">La esperada historia del origen de cómo los personajes más icónicos del universo Transformers, Orion Pax y D-16, pasaron de ser hermanos de armas a convertirse en los enemigos jurados Optimus Prime y Megatron.</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6d2ccef8463d9a9de8f19e6d32c67995?w=400" />
-  </programme>
-  <programme start="20261229000000 -0300" stop="20261229003000 -0300" channel="ent.cuarentatv">
+  <programme start="20261229000100 -0300" stop="20261229003000 -0300" channel="ent.cuarentatv">
     <title lang="es">Los Simpson</title>
-    <sub-title lang="es">El Héroe Sin Cabeza</sub-title>
-    <desc lang="es">Bart trata de impresionar a Jimbo, Dolph y Kearney, robando la cabeza de la estatua de Jeremías Springfield, que se encuentra en la plaza principal. Los habitantes de la ciudad se encuentran agobiados por este acto de vandalismo y Bart al no saber qué hacer, recurre a la ayuda...</desc>
+    <sub-title lang="es">Una familia modelo</sub-title>
+    <desc lang="es">Después de una experiencia vergonzosa en el día de campo de su empresa, Homero empieza a preguntarse si su familia no es demasiado disfuncional. Homero, Marge, Bart, Lisa y Maggie reciben sesiones de terapia familiar con el Doctor Marvin Monroe, un psicoterapeuta poco ortodoxo...</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a749d1344cae5437f6faa747a1af43bd?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a43fa069161e7730b885d9ae2dae294f?w=400" />
   </programme>
-  <programme start="20261229003000 -0300" stop="20261229013100 -0300" channel="ent.cuarentatv">
+  <programme start="20261229003000 -0300" stop="20261229021300 -0300" channel="ent.cuarentatv">
     <title lang="es">El Eternauta</title>
-    <sub-title lang="es">Noche de truco</sub-title>
-    <desc lang="es">Una nevada insólita interrumpe la noche de truco de Juan y sus amigos. Entre la incertidumbre y las tensiones, improvisan un traje para que él enfrente la nieve y busque a su hija.</desc>
+    <sub-title lang="es">El magnetismo</sub-title>
+    <desc lang="es">En busca de pistas en el colegio de Clara, Juan y Elena conocen a Pablo, un alumno angustiado. El Tano intenta comunicarse por radio, y las visiones de Juan se intensifican.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/10d7cb7214f9815e80f218e158cf1c0a?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e9966f90c37cff4256d5061743dd3fb5?w=400" />
   </programme>
-  <programme start="20261229013100 -0300" stop="20261229022000 -0300" channel="ent.cuarentatv">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">Cáncer</sub-title>
-    <desc lang="es">Al ser forzado a contar la verdad acerca de su enfermedad, Walt enfrenta el problema de cómo pagar una serie de caros tratamientos contra el cáncer.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4378f3e34f7bcb896af9e1ba1a48262d?w=400" />
-  </programme>
-  <programme start="20261229022000 -0300" stop="20261229035600 -0300" channel="ent.cuarentatv">
-    <title lang="es">Londres bajo fuego</title>
-    <desc lang="es">En un mundo gobernado por la injusticia y el caos, aparece la figura del Presidente de los Estados Unidos que junto a su portavoz Trumbull, liderarán una lucha interna por las libertades de todos los americanos. Sin embargo, se producirá un intento de derrocamiento por parte d...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7496f0d4541ee85a02f207693d64a130?w=400" />
-  </programme>
-  <programme start="20261229035600 -0300" stop="20261229060100 -0300" channel="ent.cuarentatv">
-    <title lang="es">El Cabo del Miedo</title>
-    <desc lang="es">Sam Bowden es un abogado corporativo de un pueblo pequeño. Max Cady es un violador psicótico tatuado, fumador de cigarros, que cita la Biblia. ¿Qué tienen en común? Hace catorce años, Sam era un defensor público asignado al juicio por violación de Max Cady, y cometió un grave...</desc>
+  <programme start="20261229021300 -0300" stop="20261229040700 -0300" channel="ent.cuarentatv">
+    <title lang="es">Los espíritus de la isla</title>
+    <desc lang="es">Ambientada en una isla remota frente a la costa oeste de Irlanda, ‘Almas en pena de Inisherin’ cuenta la historia de dos amigos de toda la vida, Pádraic y Colm, quienes se encuentran en un callejón sin salida cuando Colm pone fin a su amistad de un modo abrupto. Un Pádraic ató...</desc>
     <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/311508a55fdd68eed7e6525a036685a8?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2d4ddb531bd417c11e25761d434628ee?w=400" />
   </programme>
-  <programme start="20261229060100 -0300" stop="20261229073100 -0300" channel="ent.cuarentatv">
+  <programme start="20261229040700 -0300" stop="20261229055900 -0300" channel="ent.cuarentatv">
+    <title lang="es">Mi vida como hijo</title>
+    <desc lang="es">En 1957, un hijo y una madre huyen del Este y un novio abusivo para encontrar una nueva vida, y terminan en Seattle, donde la madre conoce a un cortés mecánico de garaje. El niño continuamente se mete en problemas saliendo con la multitud equivocada. La madre se casa con el me...</desc>
+    <category lang="es">Drama</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0fef8c833e0bda54703ce47e1ba3648e?w=400" />
+  </programme>
+  <programme start="20261229055900 -0300" stop="20261229073000 -0300" channel="ent.cuarentatv">
     <title lang="es">Bendita TV</title>
-    <sub-title lang="es">Martes lleno de bolonquis ¦ #Bendita Completo 01⁄12 - El nueve</sub-title>
+    <sub-title lang="es">Horacio enojado por River campeón ¦ #Bendita Completo 14⁄12 - El nueve</sub-title>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/84dc8d0b677a55a39f2f0e29c42daa89?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6578bb55d92aeecd7bfd85533730c0c5?w=400" />
   </programme>
-  <programme start="20261229073100 -0300" stop="20261229092100 -0300" channel="ent.cuarentatv">
+  <programme start="20261229073000 -0300" stop="20261229080100 -0300" channel="ent.cuarentatv">
     <title lang="es">Alejo y Valentina</title>
-    <sub-title lang="es">Episodio 5</sub-title>
+    <sub-title lang="es">Episodio 2</sub-title>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f2f61322cd5bd1ba6e69e0047c39d7b2?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7b98e60061cef3f6745f2aa540c86a70?w=400" />
   </programme>
-  <programme start="20261229093200 -0300" stop="20261229094700 -0300" channel="ent.cuarentatv">
+  <programme start="20261229080100 -0300" stop="20261229090000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Mini Totalmusic</title>
+    <desc lang="es">16 videoclips</desc>
+    <category lang="es">Música</category>
+  </programme>
+  <programme start="20261229090000 -0300" stop="20261229091600 -0300" channel="ent.cuarentatv">
+    <title lang="es">Floopaloo, Dónde estás</title>
+    <sub-title lang="es">Floopaloo ¿Dónde estás¿ Capítulo _Gracias por el regalo_</sub-title>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8fbb7731323a2d418c72daa0291056ab?w=400" />
+  </programme>
+  <programme start="20261229091600 -0300" stop="20261229093100 -0300" channel="ent.cuarentatv">
     <title lang="es">Hostal Morrison</title>
-    <sub-title lang="es">Día de limpieza</sub-title>
-    <desc lang="es">A raíz de las quejas de algunos huéspedes y con la esperanza de que una mejor limpieza del hostal atraiga más humanos, Celeste organiza un día de limpieza. Sin embargo, sus planes se ven frustrados cuando un pollo mutante llega al hostal. A raíz de las quejas de algunos huéspe...</desc>
+    <sub-title lang="es">La huelga</sub-title>
+    <desc lang="es">Debido a las numerosas críticas y quejas de los huéspedes humanos, Celeste confronta a los demás monstruos del hostal, quienes deciden botarse a huelga. Ante la falta de personal será ella quien se hará cargo de todo el trabajo. ¿Cómo resultarán las cosas? Debido a las numeros...</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4a7ae41ccf4519a729c03591c2def42a?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/975e1b8ee44c89a84c3523d80973b26a?w=400" />
   </programme>
-  <programme start="20261229094700 -0300" stop="20261229101100 -0300" channel="ent.cuarentatv">
+  <programme start="20261229093100 -0300" stop="20261229100000 -0300" channel="ent.cuarentatv">
     <title lang="es">Jake y los piratas del País de Nunca Jamás</title>
     <sub-title lang="es">¡Esconder el escondite! / El viejo juego de las conchas</sub-title>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d0e37047955eb7ae0c60865189a8dd19?w=400" />
   </programme>
-  <programme start="20261229101100 -0300" stop="20261229103400 -0300" channel="ent.cuarentatv">
+  <programme start="20261229100000 -0300" stop="20261229103100 -0300" channel="ent.cuarentatv">
     <title lang="es">El Principito</title>
-    <sub-title lang="es">El Principito T1 El Planeta De Los Ojos</sub-title>
+    <sub-title lang="es">El Principito T1 El Planeta del Tiempo</sub-title>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3e61f1218cddb1b5e10318e56c60c8b7?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1bc9dd19d5b24638646bd38d65abdd0d?w=400" />
   </programme>
-  <programme start="20261229103400 -0300" stop="20261229110100 -0300" channel="ent.cuarentatv">
+  <programme start="20261229103100 -0300" stop="20261229110100 -0300" channel="ent.cuarentatv">
     <title lang="es">Star vs las fuerzas del mal</title>
     <sub-title lang="es">Star llega a la Tierra</sub-title>
     <desc lang="es">Star Butterfly es enviada a la Tierra por sus padres desde Mewni para entrenarse al recibir la varita mágica real de la familia. Una vez ahí conoce a Marco Díaz, quien es asignado para cuidarla, noticia que no tomará muy bien, en especial al descubrir los poderes de Star.</desc>
@@ -90102,613 +90132,512 @@
   </programme>
   <programme start="20261229110100 -0300" stop="20261229111300 -0300" channel="ent.cuarentatv">
     <title lang="es">Un show más: Las cintas perdidas</title>
-    <sub-title lang="es">Cuentos de Terror del Parque VII - Parte 1 y 2</sub-title>
-    <desc lang="es">¡Nuevas historias de Halloween!</desc>
+    <sub-title lang="es">Boba o Nada</sub-title>
+    <desc lang="es">Mordecai y Rigby tienen que descargar mucho té de boba.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/633045e6f783047e73b8fdc448dd3a5e?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0c64cbf99d060e71bb5834648a941db2?w=400" />
   </programme>
-  <programme start="20261229111300 -0300" stop="20261229113100 -0300" channel="ent.cuarentatv">
+  <programme start="20261229111300 -0300" stop="20261229113000 -0300" channel="ent.cuarentatv">
     <title lang="es">Un show más: Las cintas perdidas</title>
-    <sub-title lang="es">Alarma de Humo en el Agua</sub-title>
-    <desc lang="es">Mordecai no puede dormir por el pitido.</desc>
+    <sub-title lang="es">Flor Cadáver</sub-title>
+    <desc lang="es">Algunas flores huelen verdaderamente mal.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d6207295afc2e98f94873d81a6430dc0?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c92684858fd042e6ab0b430c8c17b112?w=400" />
   </programme>
-  <programme start="20261229113100 -0300" stop="20261229120100 -0300" channel="ent.cuarentatv">
+  <programme start="20261229113000 -0300" stop="20261229120100 -0300" channel="ent.cuarentatv">
     <title lang="es">Hi Hi Puffy AmiYumi</title>
-    <sub-title lang="es">Dulce Trabajo</sub-title>
-    <desc lang="es">Kaz les dice a las chicas que deben pagar alquiler.</desc>
+    <sub-title lang="es">Los Chupa Talentos</sub-title>
+    <desc lang="es">Ami y Yumi conocen a unos grupis góticos demasiado entusiastas que resultan ser vampiros.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f4d5dbb878d7d28498ead3c471ff9303?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3f0b4f9b6af735ffdd72e102e9021103?w=400" />
   </programme>
   <programme start="20261229120100 -0300" stop="20261229123000 -0300" channel="ent.cuarentatv">
     <title lang="es">Malcolm el de en Medio</title>
-    <sub-title lang="es">Lois contra el mal</sub-title>
-    <desc lang="es">Lois es despedida de su trabajo en la tienda de abarrotes después que Dewey se robara una botella de licor de $150 dolares, esto lleva a la familia a una crisis económica... Por esta razón los niños de la escuela creen que la familia de Malcolm es pobre y les dan comida enlata...</desc>
+    <sub-title lang="es">Malcolm niñera</sub-title>
+    <desc lang="es">Malcolm necesita dinero para comprar un juego de robotica por lo que recurre a trabajar de niñera para una familia rica; esto lo lleva a pensar muchas cosas acerca de su familia. Mientras su casa está infestada de termitas y por ello la familia entera tiene que vivir en un rem...</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/74fe645c89c272d06d31e12b550515e0?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/26d76718936f4a89374a4b0c0f64cec6?w=400" />
   </programme>
-  <programme start="20261229123000 -0300" stop="20261229130100 -0300" channel="ent.cuarentatv">
-    <title lang="es">El Zorro</title>
-    <sub-title lang="es">Dulce rostro del peligro</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/20438342de455ffce3adb0f357e5e6e6?w=400" />
-  </programme>
-  <programme start="20261229130100 -0300" stop="20261229133100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Tacaños extremos</title>
-    <sub-title lang="es">Episodio 3</sub-title>
-    <desc lang="es">Although she's 8 months pregnant, Angel frequents local junkyards on a regular basis with her husband Orlando. Mark lives in Las Vegas and yet he manages to not spend a penny of his full time salary.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0802030a9e64df0242ad5fc7ad431735?w=400" />
-  </programme>
-  <programme start="20261229133100 -0300" stop="20261229135800 -0300" channel="ent.cuarentatv">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">La llamada de los Simpson</sub-title>
-    <desc lang="es">Homero compra una casa rodante y lleva a acampar a la familia. Pero la casa rodante es destruída, y la familia queda perdida en el bosque. Marge logra regresar a la civilización, pero Homero no, hasta que lo confunden con Pie Grande.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/481963d8ffc70f586df5c0261000cefe?w=400" />
-  </programme>
-  <programme start="20261229135800 -0300" stop="20261229155800 -0300" channel="ent.cuarentatv">
-    <title lang="es">Ángeles inesperados</title>
-    <desc lang="es">Inspirada en la historia real de una peluquera que, sin ayuda de nadie, intentó reunir a toda una comunidad para ayudar a un padre viudo a intentar salvar la vida de su pequeña hija gravemente enferma.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0f6bd7a3159fe3894db60c35f5902ae5?w=400" />
-  </programme>
-  <programme start="20261229155800 -0300" stop="20261229175700 -0300" channel="ent.cuarentatv">
-    <title lang="es">Agua para elefantes</title>
-    <desc lang="es">En la época de la Gran Depresión, un joven estudiante de veterinaria se ve obligado a dejar sus estudios tras la muerte de sus padres. Empieza entonces a trabajar para el circo de los hermanos Benzini como veterinario y encargado de los animales. El joven se enamora de Marlena...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/038ce60ab1d60f3b23fb4515784158d8?w=400" />
-  </programme>
-  <programme start="20261229175700 -0300" stop="20261229193800 -0300" channel="ent.cuarentatv">
-    <title lang="es">Toy Story 5</title>
-    <desc lang="es">Cuando Woody logra regresar con Buzz, Jessie y el resto de la pandilla, descubren una nueva amenaza: la tecnología. Un nuevo tiempo de juego para los niños.</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/63af42834ba20ddda264e21fc305f105?w=400" />
-  </programme>
-  <programme start="20261229193800 -0300" stop="20261229213500 -0300" channel="ent.cuarentatv">
-    <title lang="es">Operación Valquiria</title>
-    <desc lang="es">Herido en África durante la Segunda Guerra Mundial, el nazi Cnel Claus von Stauffenberg vuelve a su Alemania natal y se afilia a la Resistencia en un plan audaz de crear a un gobierno de la oposición y matar a Adolf Hitler. Cuando los acontecimientos se despliegan de modo que...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4527784966030d56c71f41e932700569?w=400" />
-  </programme>
-  <programme start="20261229213500 -0300" stop="20261230000200 -0300" channel="ent.cuarentatv">
-    <title lang="es">Misión Imposible 6: Repercusión</title>
-    <desc lang="es">Ethan Hunt y su equipo del FMI, junto con algunos aliados conocidos, corren contrarreloj tras una misión que salió mal.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f05c0d69c87766a36c65fea00f2bc857?w=400" />
-  </programme>
-  <programme start="20261230000200 -0300" stop="20261230003000 -0300" channel="ent.cuarentatv">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">Un Momento De Decision</sub-title>
-    <desc lang="es">Homero compra a Marge una bola de boliche para su cumpleaños, a pesar de que ella nunca ha jugado al bowling. Enfadada con el regalo de Homero, decide tomar clases de bolos con un encantador instructor francés, llamado Jacques. Al mejorar su juego, Marge y Jacques se van acerc...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/caa4472d9b9956f0eb561a9a9a58cc5d?w=400" />
-  </programme>
-  <programme start="20261230003000 -0300" stop="20261230013000 -0300" channel="ent.cuarentatv">
-    <title lang="es">El Eternauta</title>
-    <sub-title lang="es">Salgan al sol</sub-title>
-    <desc lang="es">Luego de atravesar una asolada ciudad de Buenos Aires para llegar al departamento de Elena y Clara, Juan descubre que el instinto humano puede ser tan letal como la nieve tóxica.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/17d9db6557655ff72873e138f7022311?w=400" />
-  </programme>
-  <programme start="20261230013000 -0300" stop="20261230021800 -0300" channel="ent.cuarentatv">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">Materia gris</sub-title>
-    <desc lang="es">Skyler organiza una intervención para convencer a Walt de que acepte la generosa oferta de su excompañero de investigaciones de pagar el tratamiento contra el cáncer.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6b2ac33eb134b5b0be1424eb555a3bdf?w=400" />
-  </programme>
-  <programme start="20261230021800 -0300" stop="20261230040500 -0300" channel="ent.cuarentatv">
-    <title lang="es">Ted</title>
-    <desc lang="es">Cuando John Bennett (Mark Wahlberg) era pequeño, deseaba que su osito de peluche Ted fuera un oso de verdad y, por desgracia, su sueño se hizo realidad. Más de veinte años después, Ted sigue con John y saca de quicio a su novia Lori, que empieza a perder la paciencia. Para col...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/bddd8ae26f12a2d1d5383c530be2e7a7?w=400" />
-  </programme>
-  <programme start="20261230040500 -0300" stop="20261230060200 -0300" channel="ent.cuarentatv">
-    <title lang="es">Cálculo Mortal</title>
-    <desc lang="es">El romance de «Tillie» Gardner con Niko, un conductor local de taxis, la ayuda a superar la trágica pérdida de sus padres en un accidente de avión. Sin embargo, Tillie desconoce que Niko es el hermano del terrorista que saboteó el vuelo, y quien también está planeando realizar...</desc>
-    <category lang="es">Suspense</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9f08ebecdcaba0c45a323647875ac40b?w=400" />
-  </programme>
-  <programme start="20261230060200 -0300" stop="20261230073100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Bendita TV</title>
-    <sub-title lang="es">Nadie</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2ae9c8996bae59eda110b650831163ee?w=400" />
-  </programme>
-  <programme start="20261230073100 -0300" stop="20261230092800 -0300" channel="ent.cuarentatv">
-    <title lang="es">Alejo y Valentina</title>
-    <sub-title lang="es">Episodio 6</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/01c83e55a52b88efd11eae9e3a961c95?w=400" />
-  </programme>
-  <programme start="20261230093900 -0300" stop="20261230095300 -0300" channel="ent.cuarentatv">
-    <title lang="es">Hostal Morrison</title>
-    <sub-title lang="es">Ladrones del miedo</sub-title>
-    <desc lang="es">Los dos reos más temidos de la prisión escapan y se esconden por unos días en el hostal. Encantados con los nuevos huéspedes, Celeste y los demás miembros de la familia, organizan diversas actividades para entretenerlos. Los dos reos más temidos de la prisión escapan y se esco...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4161f40d265847ee231a6d0d9c1552fd?w=400" />
-  </programme>
-  <programme start="20261230095300 -0300" stop="20261230101800 -0300" channel="ent.cuarentatv">
-    <title lang="es">Jake y los piratas del País de Nunca Jamás</title>
-    <sub-title lang="es">¡Esconder el escondite! / El viejo juego de las conchas</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d0e37047955eb7ae0c60865189a8dd19?w=400" />
-  </programme>
-  <programme start="20261230101800 -0300" stop="20261230104000 -0300" channel="ent.cuarentatv">
-    <title lang="es">El Principito</title>
-    <sub-title lang="es">El Principito T1 El Planeta De Los Vientos</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1f3e38a892ba8896a1b998d1cbfbdd5f?w=400" />
-  </programme>
-  <programme start="20261230104000 -0300" stop="20261230110300 -0300" channel="ent.cuarentatv">
-    <title lang="es">Star vs las fuerzas del mal</title>
-    <sub-title lang="es">Star llega a la Tierra</sub-title>
-    <desc lang="es">Star Butterfly es enviada a la Tierra por sus padres desde Mewni para entrenarse al recibir la varita mágica real de la familia. Una vez ahí conoce a Marco Díaz, quien es asignado para cuidarla, noticia que no tomará muy bien, en especial al descubrir los poderes de Star.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3c00581dd33f832d9ab90e1a0c4f8e22?w=400" />
-  </programme>
-  <programme start="20261230110300 -0300" stop="20261230111400 -0300" channel="ent.cuarentatv">
-    <title lang="es">Un show más: Las cintas perdidas</title>
-    <sub-title lang="es">Caballo Fiestero 4: La Tercera Es la Vencida</sub-title>
-    <desc lang="es">Los chicos llaman a un viejo amigo para que empiece la fiesta.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/09ed4dc623426772ce1837d1ce46d2e6?w=400" />
-  </programme>
-  <programme start="20261230111400 -0300" stop="20261230113100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Un show más: Las cintas perdidas</title>
-    <sub-title lang="es">Limpien el Recibidor</sub-title>
-    <desc lang="es">Hay que completar una misión de encubierto antes de limpiar la sala de estar.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a2597e67aa879d26100816038a7fec7b?w=400" />
-  </programme>
-  <programme start="20261230113100 -0300" stop="20261230120100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Hi Hi Puffy AmiYumi</title>
-    <sub-title lang="es">Baile a Go-Go</sub-title>
-    <desc lang="es">Ami convence a Yumi para que sea su compañera en un concurso de baile.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/415c65c4aa6499d67fe49a330b043d24?w=400" />
-  </programme>
-  <programme start="20261230120100 -0300" stop="20261230123000 -0300" channel="ent.cuarentatv">
-    <title lang="es">Malcolm el de en Medio</title>
-    <sub-title lang="es">Las carreras</sub-title>
-    <desc lang="es">Hal lleva a los niños a ver carreras de coches en un día de escuela. Mientras que Lois busca su cheque de pago al mismo tiempo que limpia la casa y encuentra suficientes pruebas para tener a los muchachos castigados de por vida. Por otro lado Francis extravía una serpiente en...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d3b49dc3eb89e62c4afc086dbcd22725?w=400" />
-  </programme>
-  <programme start="20261230123000 -0300" stop="20261230130000 -0300" channel="ent.cuarentatv">
-    <title lang="es">El Zorro</title>
-    <sub-title lang="es">Tesoro para el rey</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cec6bd61b485c0720c938eb14448d0af?w=400" />
-  </programme>
-  <programme start="20261230130000 -0300" stop="20261230133100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Tacaños extremos</title>
-    <sub-title lang="es">Episodio 4</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/38dd863f50f78120322a2a7cfa43d709?w=400" />
-  </programme>
-  <programme start="20261230133100 -0300" stop="20261230135900 -0300" channel="ent.cuarentatv">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">El Héroe Sin Cabeza</sub-title>
-    <desc lang="es">Bart trata de impresionar a Jimbo, Dolph y Kearney, robando la cabeza de la estatua de Jeremías Springfield, que se encuentra en la plaza principal. Los habitantes de la ciudad se encuentran agobiados por este acto de vandalismo y Bart al no saber qué hacer, recurre a la ayuda...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a749d1344cae5437f6faa747a1af43bd?w=400" />
-  </programme>
-  <programme start="20261230135900 -0300" stop="20261230160700 -0300" channel="ent.cuarentatv">
-    <title lang="es">Top Gun: Maverick</title>
-    <desc lang="es">Después de más de treinta años de servicio como uno de los mejores aviadores de la Armada, Pete "Maverick" Mitchell está en donde pertenece, sobresaliendo como un valiente piloto de pruebas y evitando subir de rango en la armada, que evitaría que pudiera seguir volando. Cuando...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b300d85f6b2b2b775abb8035e21fdd15?w=400" />
-  </programme>
-  <programme start="20261230160700 -0300" stop="20261230174400 -0300" channel="ent.cuarentatv">
-    <title lang="es">Hombres de negro</title>
-    <desc lang="es">Durante muchos años los extraterrestres han vivido en la Tierra, mezclados con los humanos, sin que nadie lo supiese. Los Hombres de Negro (Men in Black) son unos agentes, pertenecientes a una asociación altamente secreta del gobierno, encargados de controlar a los alienígenas...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/17921f85bb00c0cf7ecd911076ada88b?w=400" />
-  </programme>
-  <programme start="20261230174400 -0300" stop="20261230194100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Red Social</title>
-    <desc lang="es">Durante una noche de otoño de 2003, el genio de la programación de computación de la Universidad de Harvard, Mark Zuckerberg, se sienta en su computadora y comienza a trabajar en una nueva idea: una red social global. A sólo seis años y 500 millones de amigos más tarde, Mark e...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/156658f682adee51f9c75887373817b9?w=400" />
-  </programme>
-  <programme start="20261230194100 -0300" stop="20261230212600 -0300" channel="ent.cuarentatv">
-    <title lang="es">Corazón de Tinta</title>
-    <desc lang="es">Meggie es una niña cuyo padre posee el don de hacer reales los personajes de los cuentos que le lee en voz alta. Una noche, desafortunadamente, da vida a un villano que lo secuestra con la ayuda de sus secuaces. Entonces Meggie, acompañada de un grupo de amigos reales y de fic...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/77986fe158351aa248a2775adf36ed73?w=400" />
-  </programme>
-  <programme start="20261230212600 -0300" stop="20261231000000 -0300" channel="ent.cuarentatv">
-    <title lang="es">Pantera Negra: Wakanda por siempre</title>
-    <desc lang="es">La reina Ramonda, Shuri, M'Baku, Okoye y las Dora Milaje luchan por proteger a su nación de las potencias mundiales que intervienen tras la muerte del Rey T'Challa. Mientras los habitantes de Wakanda se esfuerzan por embarcarse en un nuevo capítulo, los héroes deben unirse con...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/53a941430dc05a7bc6e11ee8d9b6e207?w=400" />
-  </programme>
-  <programme start="20261231000000 -0300" stop="20261231003000 -0300" channel="ent.cuarentatv">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">La Correria De Homero</sub-title>
-    <desc lang="es">Utilizando su cámara de juguete para espías, Bart captura a Homero, ebrio y coqueteando con una bailarina llamada la 'Princesa Cachemira'. Cuando revela la fotografía, ésta es fotocopiada y distribuida por toda la ciudad, arruinando la reputación de Homero.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1e5a61370cae495f7dd93e145ca1fb2b?w=400" />
-  </programme>
-  <programme start="20261231003000 -0300" stop="20261231013100 -0300" channel="ent.cuarentatv">
-    <title lang="es">El Eternauta</title>
-    <sub-title lang="es">El magnetismo</sub-title>
-    <desc lang="es">En busca de pistas en el colegio de Clara, Juan y Elena conocen a Pablo, un alumno angustiado. El Tano intenta comunicarse por radio, y las visiones de Juan se intensifican.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e9966f90c37cff4256d5061743dd3fb5?w=400" />
-  </programme>
-  <programme start="20261231013100 -0300" stop="20261231021900 -0300" channel="ent.cuarentatv">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">Un loco puñado de nada</sub-title>
-    <desc lang="es">Los efectos secundarios y el costo del tratamiento crecen, y Walt exige que Jesse encuentre un revendedor para sus drogas; Jesse termina en problemas con un exconvicto.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/565a016078b37ea410368c63c33ef52b?w=400" />
-  </programme>
-  <programme start="20261231021900 -0300" stop="20261231042600 -0300" channel="ent.cuarentatv">
-    <title lang="es">Lluvia Negra</title>
-    <desc lang="es">Dos policías de Nueva York se involucran en una guerra de pandillas entre miembros de la Yakuza, la mafia japonesa. Arrestan a uno de sus asesinos y se les ordena escoltarlo de regreso a Japón. Sin embargo, en Japón se las arregla para escapar, y cuando intentan rastrearlo, se...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e2f0452f65f2326da534a3f1a89424a1?w=400" />
-  </programme>
-  <programme start="20261231042600 -0300" stop="20261231060100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Fargo: Secuestro Voluntario</title>
-    <desc lang="es">Un hombre apocado y tímido, casado con la hija de un millonario que le impide disfrutar de su fortuna, decide contratar a dos delincuentes para que secuestren a su mujer con el fin de montar un negocio propio con el dinero del rescate. Pero, por una serie de azarosas circunsta...</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1405076588e77a0ff546fc9f2f67a3da?w=400" />
-  </programme>
-  <programme start="20261231060100 -0300" stop="20261231073100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Bendita TV</title>
-    <sub-title lang="es">Pergolini llamó a Andy ¦ #Bendita Completo 04⁄12 - El nueve</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/83c3bf6834f1a3438e3b478c6f5cf9db?w=400" />
-  </programme>
-  <programme start="20261231073100 -0300" stop="20261231073400 -0300" channel="ent.cuarentatv">
-    <title lang="es">Alejo y Valentina</title>
-    <sub-title lang="es">Alejo y Valentina - El Angel De La Guarda Que Viene el 132</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1fe7e76c0e1fe616363ff85d7d89d2b5?w=400" />
-  </programme>
-  <programme start="20261231073400 -0300" stop="20261231080000 -0300" channel="ent.cuarentatv">
-    <title lang="es">Alejo y Valentina</title>
-    <sub-title lang="es">Alejo y Valentina - _El cumpleaños del Viejo_</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7b2eb1f84ea4379ed4a1095134a7a58e?w=400" />
-  </programme>
-  <programme start="20261231080000 -0300" stop="20261231090000 -0300" channel="ent.cuarentatv">
-    <title lang="es">Mini Totalmusic</title>
-    <desc lang="es">17 videoclips</desc>
-    <category lang="es">Música</category>
-  </programme>
-  <programme start="20261231090000 -0300" stop="20261231091500 -0300" channel="ent.cuarentatv">
-    <title lang="es">Floopaloo, Dónde estás</title>
-    <sub-title lang="es">Floopaloo ¿Dónde estás¿ Capítulo_ _Alergia desaparecedora_</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/57e1c393f006c87c73f39f41daee3098?w=400" />
-  </programme>
-  <programme start="20261231091500 -0300" stop="20261231093000 -0300" channel="ent.cuarentatv">
-    <title lang="es">Hostal Morrison</title>
-    <sub-title lang="es">Ahhh</sub-title>
-    <desc lang="es">Nadie puede dormir debido a los constantes gritos de susto de los huéspedes del Hostal, lo que empeora cuando Celeste acepta la llegada de un grupo de huéspedes de la "Liga de los hombres que gritan". Nadie puede dormir debido a los constantes gritos de susto de los huéspedes...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3bb9da79e95ed2dda28aea12f4067d53?w=400" />
-  </programme>
-  <programme start="20261231093000 -0300" stop="20261231100100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Jake y los piratas del País de Nunca Jamás</title>
-    <sub-title lang="es">¡Esconder el escondite! / El viejo juego de las conchas</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d0e37047955eb7ae0c60865189a8dd19?w=400" />
-  </programme>
-  <programme start="20261231100100 -0300" stop="20261231103100 -0300" channel="ent.cuarentatv">
-    <title lang="es">El Principito</title>
-    <sub-title lang="es">El Principito T1 El Planeta del Tiempo</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1bc9dd19d5b24638646bd38d65abdd0d?w=400" />
-  </programme>
-  <programme start="20261231103100 -0300" stop="20261231110000 -0300" channel="ent.cuarentatv">
-    <title lang="es">Star vs las fuerzas del mal</title>
-    <sub-title lang="es">Star llega a la Tierra</sub-title>
-    <desc lang="es">Star Butterfly es enviada a la Tierra por sus padres desde Mewni para entrenarse al recibir la varita mágica real de la familia. Una vez ahí conoce a Marco Díaz, quien es asignado para cuidarla, noticia que no tomará muy bien, en especial al descubrir los poderes de Star.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3c00581dd33f832d9ab90e1a0c4f8e22?w=400" />
-  </programme>
-  <programme start="20261231110000 -0300" stop="20261231111100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Un show más: Las cintas perdidas</title>
-    <sub-title lang="es">Bloqueo de Artista</sub-title>
-    <desc lang="es">A Mordecai lo asusta alguien a quien solía cuidar como niñero.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/62e4d66ccd075462c928679917de8441?w=400" />
-  </programme>
-  <programme start="20261231111100 -0300" stop="20261231113100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Un show más: Las cintas perdidas</title>
-    <sub-title lang="es">Es Gracioso</sub-title>
-    <desc lang="es">Descubren que la risa de Margaret es fingida.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a4c2477b5d92d0cd61fa319baf56fc13?w=400" />
-  </programme>
-  <programme start="20261231113100 -0300" stop="20261231120100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Hi Hi Puffy AmiYumi</title>
-    <sub-title lang="es">Ami Se Vuelve Mala</sub-title>
-    <desc lang="es">Ami compra las baquetas de batería de su baterista favorito, el chico-malo CrazyStixx y comienzan a ocurrir cosas extrañas.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e5e5efb89d89da802d5e146edc901146?w=400" />
-  </programme>
-  <programme start="20261231120100 -0300" stop="20261231123100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Malcolm el de en Medio</title>
-    <sub-title lang="es">El funeral</sub-title>
-    <desc lang="es">Malcolm trata de evitar ir al funeral de la tía Helen para poder asistir a un concierto con Julie Houlerman, por lo que se le ocurre varios intentos para logra su objetivo mientras que Reese intenta dejar en el ataud de su tía un muñeco roto que se supone que iba ser un regalo...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3e5959b43bf628966010a95b8bc0f1ac?w=400" />
-  </programme>
-  <programme start="20261231123100 -0300" stop="20261231130100 -0300" channel="ent.cuarentatv">
+  <programme start="20261229123000 -0300" stop="20261229130000 -0300" channel="ent.cuarentatv">
     <title lang="es">El Zorro</title>
     <sub-title lang="es">El sargento se enfurece</sub-title>
     <desc lang="es">Una epidemia de sarampión azota a Los Ángeles dejando a muchas personas en cuarentena. Cuando un precioso cáliz llega al pueblo, el ayudante del cura intentará robarlo.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c750f127f922ff0bafa380cf3ccf5d1c?w=400" />
   </programme>
-  <programme start="20261231130100 -0300" stop="20261231132900 -0300" channel="ent.cuarentatv">
+  <programme start="20261229130000 -0300" stop="20261229132900 -0300" channel="ent.cuarentatv">
     <title lang="es">Tacaños extremos</title>
-    <sub-title lang="es">Episodio 5</sub-title>
+    <sub-title lang="es">Episodio 6</sub-title>
+    <desc lang="es">Extreme Cheapskates Ben and Roy show off their frugal lifestyles. Ben throws a party on a $4 dollar budget and Roy shows how he freezes his assets.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b4c14f57a70178633d4b75fb4100e48d?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3590f8520e797bc65c798ad3894fd5c0?w=400" />
   </programme>
-  <programme start="20261231132900 -0300" stop="20261231135800 -0300" channel="ent.cuarentatv">
+  <programme start="20261229132900 -0300" stop="20261229135900 -0300" channel="ent.cuarentatv">
     <title lang="es">Los Simpson</title>
-    <sub-title lang="es">Un Momento De Decision</sub-title>
-    <desc lang="es">Homero compra a Marge una bola de boliche para su cumpleaños, a pesar de que ella nunca ha jugado al bowling. Enfadada con el regalo de Homero, decide tomar clases de bolos con un encantador instructor francés, llamado Jacques. Al mejorar su juego, Marge y Jacques se van acerc...</desc>
+    <sub-title lang="es">La odisea de Homero</sub-title>
+    <desc lang="es">Después de ser despedido de la planta de energía nuclear de Springfield por causar un accidente, Homero intenta suicidarse, pero cambia de opinión y se convierte en defensor de la seguridad pública.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/caa4472d9b9956f0eb561a9a9a58cc5d?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7ff654969571507dc7bff8b18e561bec?w=400" />
   </programme>
-  <programme start="20261231135800 -0300" stop="20261231163600 -0300" channel="ent.cuarentatv">
-    <title lang="es">Elvis</title>
-    <desc lang="es">La película explora la vida y la música de Elvis Presley a través del prisma de su relación con el coronel Tom Parker, su enigmático manager. La historia profundiza en la compleja dinámica que existía entre Presley y Parker que abarca más de 20 años, desde el ascenso de Presle...</desc>
-    <category lang="es">Música</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7a54c90d7110d86cfe94a2d8c9fc82e4?w=400" />
-  </programme>
-  <programme start="20261231163600 -0300" stop="20261231183900 -0300" channel="ent.cuarentatv">
-    <title lang="es">Iron Man 2</title>
-    <desc lang="es">El mundo ya sabe que el multimillonario Tony Stark (Robert Downey Jr.) es Iron Man, el superhéroe enmascarado. A pesar de las presiones del gobierno, la prensa y la opinión pública para que comparta su tecnología con el ejército, Tony es reacio a desvelar los secretos de la ar...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9919a32f89af4e62ecede17c69a21c3d?w=400" />
-  </programme>
-  <programme start="20261231183900 -0300" stop="20261231204800 -0300" channel="ent.cuarentatv">
-    <title lang="es">X-Men: Días del futuro pasado</title>
-    <desc lang="es">Los X-Men originales unen fuerzas y envían a Wolverine al pasado en un intento desesperado de cambiar la historia y prevenir un evento que desemboca en la perdición tanto para humanos como para mutantes.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/77167583c5ade32192fbc2f01fc30207?w=400" />
-  </programme>
-  <programme start="20261231204800 -0300" stop="20261231225000 -0300" channel="ent.cuarentatv">
-    <title lang="es">La Momia</title>
-    <desc lang="es">Un aventurero imprudente y un grupo de exploradores desentierran accidentalmente una antigua maldición egipcia. Ahora, deben luchar contra la resucitada momia del sacerdote Imhotep, que busca recuperar su poder y venganza sobre el mundo moderno.</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d158dafd0f61275048ba54776d7224f1?w=400" />
-  </programme>
-  <programme start="20261231225000 -0300" stop="20270101000000 -0300" channel="ent.cuarentatv">
-    <title lang="es">Kim Possible: Todo un drama</title>
-    <desc lang="es">El Dr. Drakken tiene un nuevo y malvado plan para dominar el planeta, pro su éxito depende de encontrar el punto débil de Kim Posible. ¿Esta debilidad, tendrá algo que ver con un chico llamado Eric? Kim está totalmente distraída con la fiesta de fin de curso, mientras Ron está...</desc>
+  <programme start="20261229135900 -0300" stop="20261229162000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Transformers Uno</title>
+    <desc lang="es">La esperada historia del origen de cómo los personajes más icónicos del universo Transformers, Orion Pax y D-16, pasaron de ser hermanos de armas a convertirse en los enemigos jurados Optimus Prime y Megatron.</desc>
     <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3a74f9a5b9d740801400a21a5f6a79df?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6d2ccef8463d9a9de8f19e6d32c67995?w=400" />
   </programme>
-  <programme start="20270101000000 -0300" stop="20270101003000 -0300" channel="ent.cuarentatv">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">Intercambio Cultural</sub-title>
-    <desc lang="es">Bart es enviado a Francia, como estudiante de intercambio y es obligado a vivir con dos productores de vino francés. En su lugar, reciben a Adil, un estudiante de Albania, que en realidad es un espía que roba secretos de la planta de energía nuclear de Springfield.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/420f1f4e431a4386359b7bc720613b3f?w=400" />
+  <programme start="20261229162000 -0300" stop="20261229182100 -0300" channel="ent.cuarentatv">
+    <title lang="es">Agua para elefantes</title>
+    <desc lang="es">En la época de la Gran Depresión, un joven estudiante de veterinaria se ve obligado a dejar sus estudios tras la muerte de sus padres. Empieza entonces a trabajar para el circo de los hermanos Benzini como veterinario y encargado de los animales. El joven se enamora de Marlena...</desc>
+    <category lang="es">Drama</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/038ce60ab1d60f3b23fb4515784158d8?w=400" />
   </programme>
-  <programme start="20270101003000 -0300" stop="20270101013100 -0300" channel="ent.cuarentatv">
+  <programme start="20261229182100 -0300" stop="20261229200100 -0300" channel="ent.cuarentatv">
+    <title lang="es">Toy Story 5</title>
+    <desc lang="es">Cuando Woody logra regresar con Buzz, Jessie y el resto de la pandilla, descubren una nueva amenaza: la tecnología. Un nuevo tiempo de juego para los niños.</desc>
+    <category lang="es">Animación</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/63af42834ba20ddda264e21fc305f105?w=400" />
+  </programme>
+  <programme start="20261229200100 -0300" stop="20261229220900 -0300" channel="ent.cuarentatv">
+    <title lang="es">Top Gun: Maverick</title>
+    <desc lang="es">Después de más de treinta años de servicio como uno de los mejores aviadores de la Armada, Pete "Maverick" Mitchell está en donde pertenece, sobresaliendo como un valiente piloto de pruebas y evitando subir de rango en la armada, que evitaría que pudiera seguir volando. Cuando...</desc>
+    <category lang="es">Acción</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b300d85f6b2b2b775abb8035e21fdd15?w=400" />
+  </programme>
+  <programme start="20261229220900 -0300" stop="20261230000100 -0300" channel="ent.cuarentatv">
+    <title lang="es">Más Allá de los Sueños</title>
+    <desc lang="es">Tras la muerte de sus dos hijos, el doctor Chris Nielson y su esposa Annie continúan su vida a duras penas. Entonces Chris también muere en un accidente de coche y, cuando llega al cielo, conoce a Albert, que le muestra lo maravillosa que es la vida en el 'Más Allá'. Mientras...</desc>
+    <category lang="es">Drama</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/711f5ff08e318c965ff3cb656c219d99?w=400" />
+  </programme>
+  <programme start="20261230000100 -0300" stop="20261230012900 -0300" channel="ent.cuarentatv">
     <title lang="es">El Eternauta</title>
     <sub-title lang="es">Credo</sub-title>
     <desc lang="es">El Tano y Juan se dirigen al centro, donde encuentran una barricada y a las fuerzas militares. Después de toparse con una amenaza repulsiva, reciben ayuda de un grupo muy peculiar.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/08864ffa4ded84f203b847eaf8a60634?w=400" />
   </programme>
-  <programme start="20270101013100 -0300" stop="20270101021900 -0300" channel="ent.cuarentatv">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">Acuerdo no violento</sub-title>
-    <desc lang="es">Tras el encuentro cercano de Jesse con la muerte, Walt acepta producir más drogas para Tuco, mientras Skyler sospecha que su hermana robó un costoso regalo para bebés.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c7c49cba6ba420861bed47f9177c5b9a?w=400" />
-  </programme>
-  <programme start="20270101021900 -0300" stop="20270101042000 -0300" channel="ent.cuarentatv">
-    <title lang="es">Sicario: Tierra de nadie</title>
-    <desc lang="es">En México, SICARIO significa asesino a sueldo. En el área fronteriza y anárquica que se extiende entre los Estados Unidos y México, una agente idealista del FBI es reclutada por un funcionario gubernamental élite para ayudar en la creciente guerra contra las drogas. Dirigidos...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a6ae1624a4641c634746355e3d431cf7?w=400" />
-  </programme>
-  <programme start="20270101042000 -0300" stop="20270101060100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Hombres de negocios</title>
-    <desc lang="es">Tres ejecutivos de una empresa manufacturera ven cómo sus vidas dan un vuelco cuando pierden el empleo en una ola de despidos.</desc>
+  <programme start="20261230012900 -0300" stop="20261230033800 -0300" channel="ent.cuarentatv">
+    <title lang="es">Lluvia Negra</title>
+    <desc lang="es">Dos policías de Nueva York se involucran en una guerra de pandillas entre miembros de la Yakuza, la mafia japonesa. Arrestan a uno de sus asesinos y se les ordena escoltarlo de regreso a Japón. Sin embargo, en Japón se las arregla para escapar, y cuando intentan rastrearlo, se...</desc>
     <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cd5c93d60414fb164240168631487808?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e2f0452f65f2326da534a3f1a89424a1?w=400" />
   </programme>
-  <programme start="20270101060100 -0300" stop="20270101073100 -0300" channel="ent.cuarentatv">
+  <programme start="20261230033800 -0300" stop="20261230060100 -0300" channel="ent.cuarentatv">
+    <title lang="es">El Cabo del Miedo</title>
+    <desc lang="es">Sam Bowden es un abogado corporativo de un pueblo pequeño. Max Cady es un violador psicótico tatuado, fumador de cigarros, que cita la Biblia. ¿Qué tienen en común? Hace catorce años, Sam era un defensor público asignado al juicio por violación de Max Cady, y cometió un grave...</desc>
+    <category lang="es">Drama</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/311508a55fdd68eed7e6525a036685a8?w=400" />
+  </programme>
+  <programme start="20261230060100 -0300" stop="20261230073100 -0300" channel="ent.cuarentatv">
     <title lang="es">Bendita TV</title>
-    <sub-title lang="es">Robertito</sub-title>
+    <sub-title lang="es">La negra Vernacio</sub-title>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/222e46da0985f41458cf771610595fcf?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2398c01b47731e022c9c81bd0916296e?w=400" />
   </programme>
-  <programme start="20270101073100 -0300" stop="20270101074900 -0300" channel="ent.cuarentatv">
+  <programme start="20261230073100 -0300" stop="20261230073900 -0300" channel="ent.cuarentatv">
     <title lang="es">Alejo y Valentina</title>
-    <sub-title lang="es">Alejo y Valentina con Gabino Silva, Gaspi y Marito Baracus _Especial Callejero</sub-title>
+    <sub-title lang="es">Episodio 2</sub-title>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/85ec6dcef7033ebd92ad558746de3586?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/89103d435b3a3ba914bd9e125f931589?w=400" />
   </programme>
-  <programme start="20270101074900 -0300" stop="20270101075000 -0300" channel="ent.cuarentatv">
+  <programme start="20261230073900 -0300" stop="20261230080100 -0300" channel="ent.cuarentatv">
     <title lang="es">Alejo y Valentina</title>
-    <sub-title lang="es">Alejo y Valentina - Trailer del Episodio 18</sub-title>
+    <sub-title lang="es">Episodio 2</sub-title>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7e4a3a6ea4c054a4271aef93b43050fd?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c417c2d95c7a213427ade65287243761?w=400" />
   </programme>
-  <programme start="20270101075000 -0300" stop="20270101080100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Alejo y Valentina</title>
-    <sub-title lang="es">Alejo y Valentina - Episodio 18 _Vuelven de la luna_</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1710381282aaabf6c4f175e7eee6f431?w=400" />
-  </programme>
-  <programme start="20270101080100 -0300" stop="20270101090100 -0300" channel="ent.cuarentatv">
+  <programme start="20261230080100 -0300" stop="20261230090000 -0300" channel="ent.cuarentatv">
     <title lang="es">Mini Totalmusic</title>
-    <desc lang="es">17 videoclips</desc>
+    <desc lang="es">16 videoclips</desc>
     <category lang="es">Música</category>
   </programme>
-  <programme start="20270101090100 -0300" stop="20270101091600 -0300" channel="ent.cuarentatv">
+  <programme start="20261230090000 -0300" stop="20261230091500 -0300" channel="ent.cuarentatv">
     <title lang="es">Floopaloo, Dónde estás</title>
-    <sub-title lang="es">Floopaloo ¿Dónde estás¿ Capítulo_ _Ardilla por un día_</sub-title>
+    <sub-title lang="es">Floopaloo ¿Dónde estás¿ Capítulo _La manzana del amor_</sub-title>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/80383c4689db38142a22f2c809372482?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3a79ad434aa6e4725612b14ef3e8807a?w=400" />
   </programme>
-  <programme start="20270101091600 -0300" stop="20270101093100 -0300" channel="ent.cuarentatv">
+  <programme start="20261230091500 -0300" stop="20261230093000 -0300" channel="ent.cuarentatv">
     <title lang="es">Hostal Morrison</title>
-    <sub-title lang="es">El Chuparropa</sub-title>
-    <desc lang="es">En su afán por deshacerse de los Morrison, Boris idea un maléfico plan: darles a probar de su propia medicina, importando un terrible monstruo para que los espante. En su afán por deshacerse de los Morrison, Boris idea un maléfico plan: darles a probar de su propia medicina, i...</desc>
+    <sub-title lang="es">Cumpleaños del terror</sub-title>
+    <desc lang="es">Celeste está de cumpleaños y los demás monstruos de la casa se esmeran en celebrarla con regalos horripilantes y asquerosos. Celeste está de cumpleaños y los demás monstruos de la casa se esmeran en celebrarla con regalos horripilantes y asquerosos. Abelardo le regala un tiern...</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c1aae55d7e6b7b2af0ef19042d67304e?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/605232a083d372aa7aa4fe4db917d9c7?w=400" />
   </programme>
-  <programme start="20270101093100 -0300" stop="20270101100000 -0300" channel="ent.cuarentatv">
+  <programme start="20261230093000 -0300" stop="20261230095900 -0300" channel="ent.cuarentatv">
     <title lang="es">Jake y los piratas del País de Nunca Jamás</title>
     <sub-title lang="es">¡Esconder el escondite! / El viejo juego de las conchas</sub-title>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d0e37047955eb7ae0c60865189a8dd19?w=400" />
   </programme>
-  <programme start="20270101100000 -0300" stop="20270101102900 -0300" channel="ent.cuarentatv">
+  <programme start="20261230095900 -0300" stop="20261230103100 -0300" channel="ent.cuarentatv">
     <title lang="es">El Principito</title>
     <sub-title lang="es">El Principito T1 El Planeta De Los Ojos</sub-title>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3e61f1218cddb1b5e10318e56c60c8b7?w=400" />
   </programme>
-  <programme start="20270101102900 -0300" stop="20270101110100 -0300" channel="ent.cuarentatv">
+  <programme start="20261230103100 -0300" stop="20261230110100 -0300" channel="ent.cuarentatv">
     <title lang="es">Star vs las fuerzas del mal</title>
     <sub-title lang="es">Star llega a la Tierra</sub-title>
     <desc lang="es">Star Butterfly es enviada a la Tierra por sus padres desde Mewni para entrenarse al recibir la varita mágica real de la familia. Una vez ahí conoce a Marco Díaz, quien es asignado para cuidarla, noticia que no tomará muy bien, en especial al descubrir los poderes de Star.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3c00581dd33f832d9ab90e1a0c4f8e22?w=400" />
   </programme>
-  <programme start="20270101110100 -0300" stop="20270101113100 -0300" channel="ent.cuarentatv">
+  <programme start="20261230110100 -0300" stop="20261230111300 -0300" channel="ent.cuarentatv">
     <title lang="es">Un show más: Las cintas perdidas</title>
-    <sub-title lang="es">Arregla la Cinta</sub-title>
-    <desc lang="es">Una cinta VHS rota necesita que la reparen.</desc>
+    <sub-title lang="es">El Inicio de Benson</sub-title>
+    <desc lang="es">Expulsan a Benson de Heredero al Trono.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0051bd50134221812787c57982751b46?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ef24da5adbb8ed4848d8c3a5eb8902aa?w=400" />
   </programme>
-  <programme start="20270101113100 -0300" stop="20270101120100 -0300" channel="ent.cuarentatv">
+  <programme start="20261230111300 -0300" stop="20261230113100 -0300" channel="ent.cuarentatv">
+    <title lang="es">Un show más: Las cintas perdidas</title>
+    <sub-title lang="es">Mitch El Rematador</sub-title>
+    <desc lang="es">Musculoso revela su pasado secreto.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/607011dfdfbf7ad8b6b96a6adf4d1f9d?w=400" />
+  </programme>
+  <programme start="20261230113100 -0300" stop="20261230120100 -0300" channel="ent.cuarentatv">
     <title lang="es">Hi Hi Puffy AmiYumi</title>
-    <sub-title lang="es">Las Robots</sub-title>
-    <desc lang="es">Kaz le muestra a las chicas su nuevo invento.</desc>
+    <sub-title lang="es">Ole</sub-title>
+    <desc lang="es">Ami y Yumi, por descuido, derrotan a un toro durante una corrida en Latinoamérica.</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/648dbfe7f9174a5db3e0932dfd1f8ea8?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/84f2eddeba2125da860f67c7961dc2c1?w=400" />
   </programme>
-  <programme start="20270101120100 -0300" stop="20270101123100 -0300" channel="ent.cuarentatv">
+  <programme start="20261230120100 -0300" stop="20261230123000 -0300" channel="ent.cuarentatv">
     <title lang="es">Malcolm el de en Medio</title>
-    <sub-title lang="es">El animador</sub-title>
-    <desc lang="es">Reese se une a la escuadra de porristas para impresionar a una chica.</desc>
+    <sub-title lang="es">Pijamada</sub-title>
+    <desc lang="es">Los Kenarban hacen una pijamada de la noche a la mañana en casa de Stevie, Malcolm tiene que sufrir la vigilancia de los padres hasta que ambos se escapan a jugar videojuegos justo donde roban la silla de Stevie por lo que Malcolm lo tiene que llevar en varias cosas para poder...</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/55fa0e1e693a8acc8a6ee5d5087b489a?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0685e972f2c86dd7cbf71518f50c1caa?w=400" />
   </programme>
-  <programme start="20270101123100 -0300" stop="20270101130100 -0300" channel="ent.cuarentatv">
+  <programme start="20261230123000 -0300" stop="20261230130100 -0300" channel="ent.cuarentatv">
     <title lang="es">El Zorro</title>
     <sub-title lang="es">Invitación a la muerte</sub-title>
     <desc lang="es">El Gobernador sufre un accidente y es llevado a la hacienda De La Vega para su reposo. Sin embargo todos creen que fue un atentado perpetrado por los rebeldes.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c81539a7a068c086448dc72d6ba99328?w=400" />
   </programme>
-  <programme start="20270101130100 -0300" stop="20270101132900 -0300" channel="ent.cuarentatv">
+  <programme start="20261230130100 -0300" stop="20261230133100 -0300" channel="ent.cuarentatv">
     <title lang="es">Tacaños extremos</title>
-    <sub-title lang="es">Los O'Brien</sub-title>
-    <desc lang="es">Los O'Brien se niegan a comprar cosas nuevas y encuentran formas ingeniosas para reparar sus pertenencias rotas. El patrimonio neto total de Aimee es 5.3 millones de dólares, pero ella se niega a gastar más de $1000 al mes.</desc>
+    <sub-title lang="es">Episodio 1</sub-title>
+    <desc lang="es">Karissa and her husband Rick have been competing to be cheaper than the other since their wedding five years ago. By sharing everything from their shower to a single toothbrush, this cheapskate couple has no limit to their cost cu...</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/34b95746d07ca2986303a8611dfb82e4?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d614d2fd7b054d2f13bf6e04965b592c?w=400" />
   </programme>
-  <programme start="20270101132900 -0300" stop="20270101135900 -0300" channel="ent.cuarentatv">
+  <programme start="20261230133100 -0300" stop="20261230135700 -0300" channel="ent.cuarentatv">
     <title lang="es">Los Simpson</title>
-    <sub-title lang="es">La Correria De Homero</sub-title>
-    <desc lang="es">Utilizando su cámara de juguete para espías, Bart captura a Homero, ebrio y coqueteando con una bailarina llamada la 'Princesa Cachemira'. Cuando revela la fotografía, ésta es fotocopiada y distribuida por toda la ciudad, arruinando la reputación de Homero.</desc>
+    <sub-title lang="es">Una familia modelo</sub-title>
+    <desc lang="es">Después de una experiencia vergonzosa en el día de campo de su empresa, Homero empieza a preguntarse si su familia no es demasiado disfuncional. Homero, Marge, Bart, Lisa y Maggie reciben sesiones de terapia familiar con el Doctor Marvin Monroe, un psicoterapeuta poco ortodoxo...</desc>
     <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1e5a61370cae495f7dd93e145ca1fb2b?w=400" />
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a43fa069161e7730b885d9ae2dae294f?w=400" />
   </programme>
-  <programme start="20270101135900 -0300" stop="20270101155200 -0300" channel="ent.cuarentatv">
+  <programme start="20261230135700 -0300" stop="20261230153400 -0300" channel="ent.cuarentatv">
+    <title lang="es">Hombres de negro</title>
+    <desc lang="es">Durante muchos años los extraterrestres han vivido en la Tierra, mezclados con los humanos, sin que nadie lo supiese. Los Hombres de Negro (Men in Black) son unos agentes, pertenecientes a una asociación altamente secreta del gobierno, encargados de controlar a los alienígenas...</desc>
+    <category lang="es">Acción</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/17921f85bb00c0cf7ecd911076ada88b?w=400" />
+  </programme>
+  <programme start="20261230153400 -0300" stop="20261230173000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Red Social</title>
+    <desc lang="es">Durante una noche de otoño de 2003, el genio de la programación de computación de la Universidad de Harvard, Mark Zuckerberg, se sienta en su computadora y comienza a trabajar en una nueva idea: una red social global. A sólo seis años y 500 millones de amigos más tarde, Mark e...</desc>
+    <category lang="es">Drama</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/156658f682adee51f9c75887373817b9?w=400" />
+  </programme>
+  <programme start="20261230173000 -0300" stop="20261230200500 -0300" channel="ent.cuarentatv">
+    <title lang="es">Pantera Negra: Wakanda por siempre</title>
+    <desc lang="es">La reina Ramonda, Shuri, M'Baku, Okoye y las Dora Milaje luchan por proteger a su nación de las potencias mundiales que intervienen tras la muerte del Rey T'Challa. Mientras los habitantes de Wakanda se esfuerzan por embarcarse en un nuevo capítulo, los héroes deben unirse con...</desc>
+    <category lang="es">Acción</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/53a941430dc05a7bc6e11ee8d9b6e207?w=400" />
+  </programme>
+  <programme start="20261230200500 -0300" stop="20261230220200 -0300" channel="ent.cuarentatv">
+    <title lang="es">Operación Valquiria</title>
+    <desc lang="es">Herido en África durante la Segunda Guerra Mundial, el nazi Cnel Claus von Stauffenberg vuelve a su Alemania natal y se afilia a la Resistencia en un plan audaz de crear a un gobierno de la oposición y matar a Adolf Hitler. Cuando los acontecimientos se despliegan de modo que...</desc>
+    <category lang="es">Drama</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4527784966030d56c71f41e932700569?w=400" />
+  </programme>
+  <programme start="20261230220200 -0300" stop="20261231000100 -0300" channel="ent.cuarentatv">
+    <title lang="es">Los Descendientes</title>
+    <desc lang="es">Un reino idílico actual donde el benévolo hijo adolescente del Rey Adán y la Reina Belle ofrece una oportunidad de redención para los vástagos problemáticos de los villanos clásicos de Disney: Cruella De Vil (Carlos), Maléfica (Mal), la Reina Malvada (Evvie) y Jafar (Jay).</desc>
+    <category lang="es">Familia</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/92df1e451163d3c65763a14c60167d9b?w=400" />
+  </programme>
+  <programme start="20261231000100 -0300" stop="20261231012700 -0300" channel="ent.cuarentatv">
+    <title lang="es">El Eternauta</title>
+    <sub-title lang="es">Paisaje</sub-title>
+    <desc lang="es">Con la isla como destino, el Tano tiene que tomar una decisión difícil para conseguir transporte. En el camino, descubren un campo de refugiados adentro de un shopping.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/79e9615a164fcc572f0f210d085f986a?w=400" />
+  </programme>
+  <programme start="20261231012700 -0300" stop="20261231031800 -0300" channel="ent.cuarentatv">
+    <title lang="es">City Hall: La Sombra de la Corrupción</title>
+    <desc lang="es">The accidental shooting of a boy in New York leads to an investigation by the Deputy Mayor, and unexpectedly far-reaching consequences.</desc>
+    <category lang="es">Drama</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5e788d4632613d39f21e5592e1448322?w=400" />
+  </programme>
+  <programme start="20261231031800 -0300" stop="20261231060200 -0300" channel="ent.cuarentatv">
+    <title lang="es">John Wick 4</title>
+    <desc lang="es">John Wick descubre un camino para derrotar a La Mesa. Pero antes de poder ganar su libertad, Wick deberá enfrentarse a un nuevo enemigo con poderosas alianzas en todo el mundo; y contra las fuerzas que convierten a viejos amigos en enemigos.</desc>
+    <category lang="es">Acción</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8d334b3deb4ab82e758c9cda259da129?w=400" />
+  </programme>
+  <programme start="20261231060200 -0300" stop="20261231073100 -0300" channel="ent.cuarentatv">
+    <title lang="es">Bendita TV</title>
+    <sub-title lang="es">Las fiestas y el test de alcoholemia ¦ #Bendita Completo 08⁄12 - El nueve</sub-title>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e3072a64d49e9e0a3e942d79e29f3da2?w=400" />
+  </programme>
+  <programme start="20261231073100 -0300" stop="20261231092100 -0300" channel="ent.cuarentatv">
+    <title lang="es">Alejo y Valentina</title>
+    <sub-title lang="es">Episodio 5</sub-title>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/803bd86698240868c8e8a1fb5c4bc24d?w=400" />
+  </programme>
+  <programme start="20261231093200 -0300" stop="20261231094600 -0300" channel="ent.cuarentatv">
+    <title lang="es">Hostal Morrison</title>
+    <sub-title lang="es">Duende</sub-title>
+    <desc lang="es">Socorro sueña con encontrar el amor de su vida y consulta a la guía de monstruos, escogiendo uno (un duende o gnomo) que promete cumplir sus sueños. En este episodio, Socorro sueña con encontrar el amor de su vida y consulta a la guía de monstruos, escogiendo uno (un duende o...</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/062cc95673c9b18c3cddc3ba007c84e7?w=400" />
+  </programme>
+  <programme start="20261231094600 -0300" stop="20261231101100 -0300" channel="ent.cuarentatv">
+    <title lang="es">Jake y los piratas del País de Nunca Jamás</title>
+    <sub-title lang="es">¡Esconder el escondite! / El viejo juego de las conchas</sub-title>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d0e37047955eb7ae0c60865189a8dd19?w=400" />
+  </programme>
+  <programme start="20261231101100 -0300" stop="20261231103400 -0300" channel="ent.cuarentatv">
+    <title lang="es">El Principito</title>
+    <sub-title lang="es">El Principito T1 El Planeta De Los Vientos</sub-title>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1f3e38a892ba8896a1b998d1cbfbdd5f?w=400" />
+  </programme>
+  <programme start="20261231103400 -0300" stop="20261231110100 -0300" channel="ent.cuarentatv">
+    <title lang="es">Star vs las fuerzas del mal</title>
+    <sub-title lang="es">Star llega a la Tierra</sub-title>
+    <desc lang="es">Star Butterfly es enviada a la Tierra por sus padres desde Mewni para entrenarse al recibir la varita mágica real de la familia. Una vez ahí conoce a Marco Díaz, quien es asignado para cuidarla, noticia que no tomará muy bien, en especial al descubrir los poderes de Star.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3c00581dd33f832d9ab90e1a0c4f8e22?w=400" />
+  </programme>
+  <programme start="20261231110100 -0300" stop="20261231111300 -0300" channel="ent.cuarentatv">
+    <title lang="es">Un show más: Las cintas perdidas</title>
+    <sub-title lang="es">Los Zancos</sub-title>
+    <desc lang="es">Rigby quiere que alguien tome esta foto, de verdad.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8d7cea95ccd8f27f5ed2df8a1f0e25df?w=400" />
+  </programme>
+  <programme start="20261231111300 -0300" stop="20261231113000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Un show más: Las cintas perdidas</title>
+    <sub-title lang="es">Más Picante</sub-title>
+    <desc lang="es">Toda buena fiesta de alitas de pollo necesita una salsa picante.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/416783bd8c31b01ceea7700e4da4af4d?w=400" />
+  </programme>
+  <programme start="20261231113000 -0300" stop="20261231120100 -0300" channel="ent.cuarentatv">
+    <title lang="es">Hi Hi Puffy AmiYumi</title>
+    <sub-title lang="es">Mini Puffs</sub-title>
+    <desc lang="es">Kaz crea una nueva banda llamada Las Mini-Puffs.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/172eae529f04899c7c357e490f4d646d?w=400" />
+  </programme>
+  <programme start="20261231120100 -0300" stop="20261231123000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Malcolm el de en Medio</title>
+    <sub-title lang="es">Francis se escapa</sub-title>
+    <desc lang="es">Francis escapa de la militarizada para poder ver a su novia Bibi. Accidentalmente, Malcolm se lo dice a su mamá.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/89648ac2475198ebbd9d64780b89465f?w=400" />
+  </programme>
+  <programme start="20261231123000 -0300" stop="20261231130000 -0300" channel="ent.cuarentatv">
+    <title lang="es">El Zorro</title>
+    <sub-title lang="es">La adivina</sub-title>
+    <desc lang="es">El Sargento García recibe una suma de dinero de 1.500 pesos para cuidarla. Sin embargo la tarotista del pueblo intenta confundirlo para robarle el dinero.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3f9ded42b30aed971b004a56ad3acf71?w=400" />
+  </programme>
+  <programme start="20261231130000 -0300" stop="20261231133100 -0300" channel="ent.cuarentatv">
+    <title lang="es">Tacaños extremos</title>
+    <sub-title lang="es">Episodio 2</sub-title>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/96211d7069cc2f491f827785df21552e?w=400" />
+  </programme>
+  <programme start="20261231133100 -0300" stop="20261231135800 -0300" channel="ent.cuarentatv">
+    <title lang="es">Los Simpson</title>
+    <sub-title lang="es">El General Bart</sub-title>
+    <desc lang="es">Después de años de ser acosados por Nelson, Bart decide defenderse. Con la ayuda del abuelo y otros estudiantes de la Escuela Primaria de Springfield, arma un ejército para atacar a Nelson con globos de agua.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/380086d13e7eacec81bbde56a04618cc?w=400" />
+  </programme>
+  <programme start="20261231135800 -0300" stop="20261231163700 -0300" channel="ent.cuarentatv">
+    <title lang="es">Elvis</title>
+    <desc lang="es">La película explora la vida y la música de Elvis Presley a través del prisma de su relación con el coronel Tom Parker, su enigmático manager. La historia profundiza en la compleja dinámica que existía entre Presley y Parker que abarca más de 20 años, desde el ascenso de Presle...</desc>
+    <category lang="es">Música</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7a54c90d7110d86cfe94a2d8c9fc82e4?w=400" />
+  </programme>
+  <programme start="20261231163700 -0300" stop="20261231175000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Kim Possible: Todo un drama</title>
+    <desc lang="es">El Dr. Drakken tiene un nuevo y malvado plan para dominar el planeta, pro su éxito depende de encontrar el punto débil de Kim Posible. ¿Esta debilidad, tendrá algo que ver con un chico llamado Eric? Kim está totalmente distraída con la fiesta de fin de curso, mientras Ron está...</desc>
+    <category lang="es">Animación</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3a74f9a5b9d740801400a21a5f6a79df?w=400" />
+  </programme>
+  <programme start="20261231175000 -0300" stop="20261231201600 -0300" channel="ent.cuarentatv">
+    <title lang="es">Misión Imposible 6: Repercusión</title>
+    <desc lang="es">Ethan Hunt y su equipo del FMI, junto con algunos aliados conocidos, corren contrarreloj tras una misión que salió mal.</desc>
+    <category lang="es">Acción</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f05c0d69c87766a36c65fea00f2bc857?w=400" />
+  </programme>
+  <programme start="20261231201600 -0300" stop="20261231215000 -0300" channel="ent.cuarentatv">
+    <title lang="es">IntensaMente 2</title>
+    <desc lang="es">Riley, ahora adolescente, enfrenta una reforma en la Central de sus emociones. Alegría, Tristeza, Ira, Miedo y Asco deben adaptarse a la llegada de nuevas emociones: Ansiedad, Vergüenza, Envidia y Ennui.</desc>
+    <category lang="es">Animación</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0e055a17b0220d06df4c6cbe507dfaef?w=400" />
+  </programme>
+  <programme start="20261231215000 -0300" stop="20270101000000 -0300" channel="ent.cuarentatv">
+    <title lang="es">X-Men: Días del futuro pasado</title>
+    <desc lang="es">Los X-Men originales unen fuerzas y envían a Wolverine al pasado en un intento desesperado de cambiar la historia y prevenir un evento que desemboca en la perdición tanto para humanos como para mutantes.</desc>
+    <category lang="es">Acción</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/77167583c5ade32192fbc2f01fc30207?w=400" />
+  </programme>
+  <programme start="20270101000000 -0300" stop="20270101003000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Los Simpson</title>
+    <sub-title lang="es">La llamada de los Simpson</sub-title>
+    <desc lang="es">Homero compra una casa rodante y lleva a acampar a la familia. Pero la casa rodante es destruída, y la familia queda perdida en el bosque. Marge logra regresar a la civilización, pero Homero no, hasta que lo confunden con Pie Grande.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/481963d8ffc70f586df5c0261000cefe?w=400" />
+  </programme>
+  <programme start="20270101003000 -0300" stop="20270101013800 -0300" channel="ent.cuarentatv">
+    <title lang="es">El Eternauta</title>
+    <sub-title lang="es">Jugo de tomate frío</sub-title>
+    <desc lang="es">Después de una arriesgada misión en tren para volver a la ciudad, una misteriosa luz brillante atrae a Juan y lo conduce a un descubrimiento inimaginable.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0f400e58ab86f5e7194c48f8945f414f?w=400" />
+  </programme>
+  <programme start="20270101013800 -0300" stop="20270101033900 -0300" channel="ent.cuarentatv">
+    <title lang="es">Sicario: Tierra de nadie</title>
+    <desc lang="es">En México, SICARIO significa asesino a sueldo. En el área fronteriza y anárquica que se extiende entre los Estados Unidos y México, una agente idealista del FBI es reclutada por un funcionario gubernamental élite para ayudar en la creciente guerra contra las drogas. Dirigidos...</desc>
+    <category lang="es">Acción</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a6ae1624a4641c634746355e3d431cf7?w=400" />
+  </programme>
+  <programme start="20270101033900 -0300" stop="20270101060300 -0300" channel="ent.cuarentatv">
+    <title lang="es">El Pianista</title>
+    <desc lang="es">Un músico judío polaco lucha por sobrevivir a la destrucción del gueto de Varsovia de la Segunda Guerra Mundial.</desc>
+    <category lang="es">Drama</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e1851bf785498dc6d92f89e185c1f632?w=400" />
+  </programme>
+  <programme start="20270101060300 -0300" stop="20270101073000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Bendita TV</title>
+    <sub-title lang="es">Los mediáticos</sub-title>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b0c20085aa8f1da99de945a8255b6bb1?w=400" />
+  </programme>
+  <programme start="20270101073000 -0300" stop="20270101092000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Alejo y Valentina</title>
+    <sub-title lang="es">Episodio 5</sub-title>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f2f61322cd5bd1ba6e69e0047c39d7b2?w=400" />
+  </programme>
+  <programme start="20270101093200 -0300" stop="20270101094600 -0300" channel="ent.cuarentatv">
+    <title lang="es">Hostal Morrison</title>
+    <sub-title lang="es">Día de limpieza</sub-title>
+    <desc lang="es">A raíz de las quejas de algunos huéspedes y con la esperanza de que una mejor limpieza del hostal atraiga más humanos, Celeste organiza un día de limpieza. Sin embargo, sus planes se ven frustrados cuando un pollo mutante llega al hostal. A raíz de las quejas de algunos huéspe...</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4a7ae41ccf4519a729c03591c2def42a?w=400" />
+  </programme>
+  <programme start="20270101094600 -0300" stop="20270101101000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Jake y los piratas del País de Nunca Jamás</title>
+    <sub-title lang="es">¡Esconder el escondite! / El viejo juego de las conchas</sub-title>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d0e37047955eb7ae0c60865189a8dd19?w=400" />
+  </programme>
+  <programme start="20270101101000 -0300" stop="20270101103200 -0300" channel="ent.cuarentatv">
+    <title lang="es">El Principito</title>
+    <sub-title lang="es">El Principito T1 El Planeta del Tiempo</sub-title>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1bc9dd19d5b24638646bd38d65abdd0d?w=400" />
+  </programme>
+  <programme start="20270101103200 -0300" stop="20270101110000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Star vs las fuerzas del mal</title>
+    <sub-title lang="es">Star llega a la Tierra</sub-title>
+    <desc lang="es">Star Butterfly es enviada a la Tierra por sus padres desde Mewni para entrenarse al recibir la varita mágica real de la familia. Una vez ahí conoce a Marco Díaz, quien es asignado para cuidarla, noticia que no tomará muy bien, en especial al descubrir los poderes de Star.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3c00581dd33f832d9ab90e1a0c4f8e22?w=400" />
+  </programme>
+  <programme start="20270101110000 -0300" stop="20270101113100 -0300" channel="ent.cuarentatv">
+    <title lang="es">Un show más: Las cintas perdidas</title>
+    <sub-title lang="es">Plato Secreto del Menú</sub-title>
+    <desc lang="es">¿A quién no le encanta un ingrediente secreto en un menú?</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/47a0e0927a6cf238ddbcd8834ff8a01c?w=400" />
+  </programme>
+  <programme start="20270101113100 -0300" stop="20270101120000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Hi Hi Puffy AmiYumi</title>
+    <sub-title lang="es">El Secreto de Ami</sub-title>
+    <desc lang="es">Ami comienza a actuar extraño y Yumi y Kaz deducen que está emprendiendo una carrera de solista en secreto.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7ecd05a7d056f16aeed7efe790510e3f?w=400" />
+  </programme>
+  <programme start="20270101120000 -0300" stop="20270101123000 -0300" channel="ent.cuarentatv">
+    <title lang="es">Malcolm el de en Medio</title>
+    <sub-title lang="es">El día de campo</sub-title>
+    <desc lang="es">La escuela de Malcolm ha preparado un día de campo, todos los alumnos de la clase de avanzados han preparado proyectos para la feria de ciencias y Malcolm tambien está incluido, solo que le molesta tener que hacerlo... Malcolm tratará de sabotear el dia de campo para no tener...</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5ecbd5adaf2f57e95819a69c146da516?w=400" />
+  </programme>
+  <programme start="20270101123000 -0300" stop="20270101130000 -0300" channel="ent.cuarentatv">
+    <title lang="es">El Zorro</title>
+    <sub-title lang="es">El Príncipe de China</sub-title>
+    <desc lang="es">En una carreta llega un joven oriental de China al que nadie logra entender por su idioma. Pero un marino afirma que es un asesino y pretende llevárselo. Don Diego tendrá que buscar la forma de traducir el mensaje que dejó antes de que sea demasiado tarde.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/09d1e6777a694fa015a8133bc77239c9?w=400" />
+  </programme>
+  <programme start="20270101130000 -0300" stop="20270101133100 -0300" channel="ent.cuarentatv">
+    <title lang="es">Tacaños extremos</title>
+    <sub-title lang="es">Episodio 3</sub-title>
+    <desc lang="es">Although she's 8 months pregnant, Angel frequents local junkyards on a regular basis with her husband Orlando. Mark lives in Las Vegas and yet he manages to not spend a penny of his full time salary.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0802030a9e64df0242ad5fc7ad431735?w=400" />
+  </programme>
+  <programme start="20270101133100 -0300" stop="20270101135800 -0300" channel="ent.cuarentatv">
+    <title lang="es">Los Simpson</title>
+    <sub-title lang="es">La depresión de Lisa</sub-title>
+    <desc lang="es">Lisa entra en depresión y conoce a Encías Sangrantes Murphy, un jazzista callejero. Mientras tanto, Homero, cansado de perder una y otra vez contra Bart en un videojuego de boxeo, recibe unas valiosas lecciones.</desc>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/33917e7d83526c194fa765dab7ccf572?w=400" />
+  </programme>
+  <programme start="20270101135800 -0300" stop="20270101154900 -0300" channel="ent.cuarentatv">
     <title lang="es">Mujer Maravilla</title>
     <desc lang="es">Cuando un piloto se estrella y habla de un conflicto en el mundo exterior, Diana, una guerrera amazónica en entrenamiento, sale de su casa para luchar en una guerra, descubriendo sus plenos poderes y su verdadero destino.</desc>
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b049eec949718fc67824d328473e09da?w=400" />
   </programme>
-  <programme start="20270101155200 -0300" stop="20270101173200 -0300" channel="ent.cuarentatv">
+  <programme start="20270101154900 -0300" stop="20270101173100 -0300" channel="ent.cuarentatv">
     <title lang="es">GOAT: La cabra que cambió el juego</title>
     <desc lang="es">Will, un pequeño cabrito con grandes sueños, tiene la oportunidad única de unirse a los profesionales y jugar al roarball, un deporte de contacto intenso y mixto, dominado por los animales más rápidos y feroces del mundo. A sus nuevos compañeros no les entusiasma tener un pequ...</desc>
     <category lang="es">Animación</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ec4ce05ba130f7a50b57194be18700b2?w=400" />
   </programme>
-  <programme start="20270101173200 -0300" stop="20270101190900 -0300" channel="ent.cuarentatv">
+  <programme start="20270101173100 -0300" stop="20270101190700 -0300" channel="ent.cuarentatv">
     <title lang="es">Somnia: Antes de despertar</title>
     <desc lang="es">Jessie y Mark deciden adoptar a Cody, un niño a quien le aterroriza dormir. Inicialmente creen que el origen de dicha fobia está en el traumático pasado del chico. Pero pronto se dan cuenta de la verdad: los sueños de Cody se proyectan en la realidad, y muchas veces lo que se...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3d00533226895d32d9ff841579b219f6?w=400" />
   </programme>
-  <programme start="20270101190900 -0300" stop="20270101203000 -0300" channel="ent.cuarentatv">
+  <programme start="20270101190700 -0300" stop="20270101202800 -0300" channel="ent.cuarentatv">
     <title lang="es">La era de hielo</title>
     <desc lang="es">La historia gira en torno a unos héroes bajo cero: un mamut lanudo, un tigre de dientes de sable, un perezoso y una combinación prehistórica de ardilla y rata, conocida como Scrat.</desc>
     <category lang="es">Animación</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ffda62e1f99cbc2202343828afa21809?w=400" />
   </programme>
-  <programme start="20270101203000 -0300" stop="20270101220200 -0300" channel="ent.cuarentatv">
+  <programme start="20270101202800 -0300" stop="20270101220000 -0300" channel="ent.cuarentatv">
     <title lang="es">Un gran dinosaurio</title>
     <desc lang="es">El joven y tímido Apatosaurus, Arlo, emprende un peligroso viaje, junto con su pequeño amigo humano, para regresar a su hogar.</desc>
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/487721303d969b24c75cbe83a08b124e?w=400" />
   </programme>
-  <programme start="20270101220200 -0300" stop="20270102000000 -0300" channel="ent.cuarentatv">
+  <programme start="20270101220000 -0300" stop="20270102000100 -0300" channel="ent.cuarentatv">
     <title lang="es">Patch Adams</title>
     <desc lang="es">Basada en una historia real, la película es la biografía del médico Patch Adams, que revolucionó a la comunidad médica oficial aplicando singulares terapias consistentes en hacer reír y proporcionar afecto a los pacientes enfermos de cáncer.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/37c2ec4be6092fb9ef90dcdfceab377a?w=400" />
-  </programme>
-  <programme start="20261226000000 -0300" stop="20261226001200 -0300" channel="ent.channel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">El episodio de Glep</sub-title>
-    <desc lang="es">Por fin conocemos a Glep, el personaje verde que se sienta en el puf y escupe al suelo y cosas por el estilo. *Te gruñe*</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7aebcfb6f52cf6f0a8113d9872f82344?w=400" />
-  </programme>
-  <programme start="20261226001200 -0300" stop="20261226003000 -0300" channel="ent.channel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">El gran día de Desmond</sub-title>
-    <desc lang="es">Una pequeña empresa dedicada a llevar la felicidad a todas partes recibe la llamada de una madre pidiendo que ayuden a su hijo a sonreír de nuevo. Pero será más complicado de lo que parece.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1303512e5950b6e873fae3c1624f567e?w=400" />
-  </programme>
-  <programme start="20261226003000 -0300" stop="20261226010400 -0300" channel="ent.channel">
-    <title lang="es">El asombroso circo digital</title>
-    <sub-title lang="es">Les dimos armas</sub-title>
-    <desc lang="es">Caine prepara al grupo para un juego brutal, en el que deben trabajar en parejas para buscar armas y sobrevivir a tres «muertes» para ganar.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/984abb51c65c0197569232d4c6146991?w=400" />
-  </programme>
-  <programme start="20261226010400 -0300" stop="20261226015200 -0300" channel="ent.channel">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">Atardecer</sub-title>
-    <desc lang="es">Walt vuelve al narcotráfico en el laboratorio de Gus, pero el descubrimiento de su vieja casa rodante lo fuerza a él y a Jesse a actuar para que Hank no los descubra.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5b8c0d0d8013bc2451ebc2bc8144b5b1?w=400" />
-  </programme>
-  <programme start="20261226015200 -0300" stop="20261226033500 -0300" channel="ent.channel">
-    <title lang="es">Gladiador: El desafío comienza</title>
-    <desc lang="es">Un chico de clase media se traslada a la dura zona sur de Chicago, donde se meterá como luchador en el mundo ilegal de las peleas de boxeo no autorizadas.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f5020045d3ed68989f31fcf56ae37ae8?w=400" />
-  </programme>
-  <programme start="20261226033500 -0300" stop="20261226052400 -0300" channel="ent.channel">
-    <title lang="es">Asesino: Misión venganza</title>
-    <desc lang="es">Tras la muerte de su prometida en un ataque terrorista, Mitch Rapp es reclutado por los Black Ops y entrena bajo la dirección de Stan Hurley, un agente de la CIA. Rapp y Hurley tendrán que llevar a cabo una misión para detener una operación que podría desatar el caos a nivel i...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3dd0c74576d7ebfb23a98ed5b0344ef3?w=400" />
-  </programme>
-  <programme start="20261226052400 -0300" stop="20261226070100 -0300" channel="ent.channel">
-    <title lang="es">El Redentor</title>
-    <desc lang="es">Joey Jones es un ex soldado de las Fuerzas Especiales, vagabundo y atormentado por un trágico pasado. Harto de las injusticias que ve constantemente a su alrededor, los acontecimientos le llevan a convertirle en un “ángel vengador”. Pronto verá como su pasado se mezcla con su...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e716c01e80a02ab8e0590ae04d10792b?w=400" />
   </programme>
   <programme start="20261226070100 -0300" stop="20261226083900 -0300" channel="ent.channel">
     <title lang="es">Austin Powers 2: El Espía Seductor</title>
@@ -91378,30 +91307,6 @@
     <desc lang="es">Homero quiere entradas para el partido de los Átomos, el equipo de fútbol americano de Springfield, pero no puede conseguir ninguna. Ned Flanders gana dos en un programa de radio e invita a Homero, quien acepta a ir con él a regañadientes. Homero y Ned se lo pasan tan bien, qu...</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d8dee2ded9831181065600c0e4fb0da7?w=400" />
-  </programme>
-  <programme start="20261226000200 -0300" stop="20261226013500 -0300" channel="ent.family">
-    <title lang="es">Bichos: Una Aventura en Miniatura</title>
-    <desc lang="es">Un viaje al diminuto mundo de los bichos, pero en dimensión de tamaño natural y aventuras que se encuentran en cada hoja de árbol. Flik, una hormiga muy ingeniosa que lucha por la libertad de los bichos del mundo, contrata a bichos guerreros para defender su colonia de un grup...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/20e3808a24cf35ef32407e135c0ca22c?w=400" />
-  </programme>
-  <programme start="20261226013500 -0300" stop="20261226030200 -0300" channel="ent.family">
-    <title lang="es">Gato con Botas</title>
-    <desc lang="es">"Gato con botas" se sitúa en el tiempo como la precuela de Shrek 2. Mucho tiempo antes de conocer a Shrek, el Gato con Botas emprendió un viaje aliándose con el ingenioso Humpty Dumpty y con la avispada Kitty Softpaws para robar el famoso ganso de los huevos de oro.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7c35a1ba92da7e06d3744c4ba2e03a43?w=400" />
-  </programme>
-  <programme start="20261226030200 -0300" stop="20261226043900 -0300" channel="ent.family">
-    <title lang="es">Elementos</title>
-    <desc lang="es">En una ciudad en la que conviven el fuego, el agua, la tierra y el aire, una joven llena de fuego y un tipo que fluye descubrirán lo mucho que tienen en común.</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3eff7a4106b8dcf0295d31de827d0f64?w=400" />
-  </programme>
-  <programme start="20261226043900 -0300" stop="20261226060400 -0300" channel="ent.family">
-    <title lang="es">Hotel Transylvania 2</title>
-    <desc lang="es">Una vez que Mavis y Johnny están fuera del hotel, Drácula y sus amigos tratan de sacar al monstruo interior en su nieto Dennis, mitad humano, mitad vampiro.</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/94d0c39607322f2113a10e5b73506f8d?w=400" />
   </programme>
   <programme start="20261226060400 -0300" stop="20261226081100 -0300" channel="ent.family">
     <title lang="es">Top Gun: Maverick</title>
@@ -92227,18 +92132,6 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8a3a30916cba812bdc25648956d759b1?w=400" />
   </programme>
-  <programme start="20261226005900 -0300" stop="20261226030200 -0300" channel="ent.extreme">
-    <title lang="es">Avión Presidencial</title>
-    <desc lang="es">El Presidente de los EE.UU., James Marshall, regresa de un viaje oficial a Rusia a bordo del Boing 747 Presidencial, el famoso Air Force One. Un grupo terrorista ruso se apodera del avión y toma como rehenes a la familia y a los miembros del equipo presidencial.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b9ee0012f437f66a1b61aa9def51f516?w=400" />
-  </programme>
-  <programme start="20261226030200 -0300" stop="20261226055900 -0300" channel="ent.extreme">
-    <title lang="es">El resplandor</title>
-    <desc lang="es">Una familia se dirige a un hotel aislado durante el invierno donde una presencia siniestra influye en la violencia del padre, mientras que su hijo psíquico ve horribles presentimientos tanto del pasado como del futuro.</desc>
-    <category lang="es">Terror</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ef4de40d9afa9907acc359b178b3f9db?w=400" />
-  </programme>
   <programme start="20261226055900 -0300" stop="20261226074100 -0300" channel="ent.extreme">
     <title lang="es">Rocky Balboa</title>
     <desc lang="es">Cuando pierde un partido de boxeo virtual muy publicitado con el ex campeón Rocky Balboa, actual campeón de los pesos pesados, Mason Dixon toma represalias al desafiar a Rocky a una pelea televisiva de 10 asaltos televisada a nivel nacional. Para sorpresa de su hijo y amigos,...</desc>
@@ -92694,24 +92587,6 @@
     <desc lang="es">Steven Kovacs es un joven que acaba de romper con su novia y que pretende instalar en su casa un servicio de televisión por cable de forma gratuita. Pero Kovacs se encuentra con un instalador un tanto peculiar, que busca incansablemente un amigo con el que compartir su vida. D...</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/987a16a200d55cf01e14840db89ff9d0?w=400" />
-  </programme>
-  <programme start="20261225235900 -0300" stop="20261226014200 -0300" channel="ent.movies">
-    <title lang="es">Los sospechosos de siempre</title>
-    <desc lang="es">Retenidos en una sala de interrogatorios de Los Ángeles, Verbal Kint intenta convencer a los federales de que un señor del crimen mítico, Keyser Soze, no solo existe, sino que también fue responsable de atraer a él y a sus cuatro socios a un robo de varios millones de dólares...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/36522756b6d3a10693079eec05f04064?w=400" />
-  </programme>
-  <programme start="20261226014200 -0300" stop="20261226034000 -0300" channel="ent.movies">
-    <title lang="es">Ted 2</title>
-    <desc lang="es">Se trata de una secuela de la exitosa comedia escrita y dirigida por el cómico Seth MacFarlane. Recién casados Ted y Tami-Lynn deciden tener un bebé. John se ofrece en donar su esperma para que su mejor amigo pueda cumplir su sueño de tener un hijo, pero inesperadamente recibe...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/43a203fd1bdcc728b92665e1ca50bb5f?w=400" />
-  </programme>
-  <programme start="20261226034000 -0300" stop="20261226055900 -0300" channel="ent.movies">
-    <title lang="es">Logan: Wolverine</title>
-    <desc lang="es">Sin sus poderes, por primera vez, Wolverine es verdaderamente vulnerable. Después de una vida de dolor y angustia, sin rumbo y perdido en el mundo donde los X-Men son leyenda, su mentor Charles Xavier lo convence de asumir una última misión: proteger a una joven que será la ún...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/743d9edb37863a709348b64ff7febd64?w=400" />
   </programme>
   <programme start="20261226055900 -0300" stop="20261226075900 -0300" channel="ent.movies">
     <title lang="es">Insomnia</title>
@@ -93210,24 +93085,6 @@
     <desc lang="es">Comedia de enredos y aventuras juveniles que cuenta la historia de una chica que planeaba pasar una velada especial cuando su novio la cancela. Entonces accede a hacer de niñera de dos hermanos, un adolescente y la pequeña Sara, pero cuando parece que va a pasar una noche tran...</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e49ec2ea03193c66d4083301d3c1ade6?w=400" />
-  </programme>
-  <programme start="20261225235900 -0300" stop="20261226013400 -0300" channel="ent.comedy">
-    <title lang="es">La cruda verdad</title>
-    <desc lang="es">Abby Ritcher es una joven productora de un programa matutino de TV de Sacramento que tiene problemas para el amor. Su búsqueda de "el hombre perfecto" le ha dejado soltera y sin esperanzas, y está llegando a pensar que está incapacitada para el romance. A Abby le espera una bu...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f0754c09962e5a8e40e945182fbe5e55?w=400" />
-  </programme>
-  <programme start="20261226013400 -0300" stop="20261226033500 -0300" channel="ent.comedy">
-    <title lang="es">La Guerra de los Roses</title>
-    <desc lang="es">La desintegración de un matrimonio perfecto, tan modélico que resultan insultantes sus vidas tan cómodas como vacías, se produce cuando la esposa, madre y ama de casa perfecta, con una eficaz y oronda sirvienta alemana que completa el cuadro familiar, cae en la cuenta de que d...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3a3c3af3e6736cf2a2788b484d886087?w=400" />
-  </programme>
-  <programme start="20261226033500 -0300" stop="20261226055900 -0300" channel="ent.comedy">
-    <title lang="es">Deadpool &amp; Wolverine</title>
-    <desc lang="es">Un Wade Wilson apático se esfuerza en la vida civil. Sus días como el mercenario moralmente flexible Deadpool quedaron atrás. Cuando su mundo natal se enfrenta a una amenaza existencial, Wade debe, a regañadientes, volver a la acción junto a un reacio Wolverine.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f03ba5fa9ec815e1fc3129f9f4ff9bb4?w=400" />
   </programme>
   <programme start="20261226055900 -0300" stop="20261226090100 -0300" channel="ent.comedy">
     <title lang="es">A él no le gustas tanto</title>
@@ -94077,47 +93934,6 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/75cdde500b64ff096226c9ef9ac8dfc4?w=400" />
   </programme>
-  <programme start="20261226000200 -0300" stop="20261226020000 -0300" channel="ent.drama">
-    <title lang="es">Fallout</title>
-    <sub-title lang="es">El pasado</sub-title>
-    <desc lang="es">Todos quieren salvar al mundo...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/effc2e66f0e4fe4ab625542754a5ef82?w=400" />
-  </programme>
-  <programme start="20261226020000 -0300" stop="20261226030000 -0300" channel="ent.drama">
-    <title lang="es">Call of the Night</title>
-    <sub-title lang="es">3.ª noche: Estás sangrando mucho</sub-title>
-    <desc lang="es">Ko se reencuentra con Akira, una vieja amiga de la infancia quien le expresa su preocupación por no verlo en la escuela últimamente.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1bc7f7ec0a8e58aab8f705e49eefa7e2?w=400" />
-  </programme>
-  <programme start="20261226030000 -0300" stop="20261226033000 -0300" channel="ent.drama">
-    <title lang="es">Barry</title>
-    <sub-title lang="es">Episodio 3</sub-title>
-    <desc lang="es">As part of a class project, Gene tasks Barry with revisiting his past, and Sally reflects on her own history. Barry offers to provide training to NoHo Hank's men. Fuches finds Barry in an unexpected location.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ea1595afffb8bcd1220e07f53dc62ad9?w=400" />
-  </programme>
-  <programme start="20261226033000 -0300" stop="20261226043100 -0300" channel="ent.drama">
-    <title lang="es">American Crime Story</title>
-    <sub-title lang="es">Episodio 9</sub-title>
-    <desc lang="es">Johnnie Cochran and F. Lee Bailey go across the country to acquire the Mark Fuhrman tapes.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6fbc85060b94593509748f0e1fee6996?w=400" />
-  </programme>
-  <programme start="20261226043100 -0300" stop="20261226052100 -0300" channel="ent.drama">
-    <title lang="es">Goliat: Poder y debilidad</title>
-    <sub-title lang="es">Episodio 1</sub-title>
-    <desc lang="es">Billy McBride is reluctantly pulled back into criminal defense when his friend's 16- year-old son is arrested for a double murder.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/64a996b1854bfaaa428cbaf9778e0063?w=400" />
-  </programme>
-  <programme start="20261226052100 -0300" stop="20261226065700 -0300" channel="ent.drama">
-    <title lang="es">Soy Leyenda</title>
-    <desc lang="es">Año 2012. Robert Neville es el último hombre vivo que hay sobre la Tierra, pero no está solo. Los demás seres humanos se han convertido en unos mutantes nocturnos llamados “Darkseekers” y todos ansían beber su sangre. Durante el día vive en estado de alerta, como un cazador, y...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/edbe92e22c67a1536c3a15272483b263?w=400" />
-  </programme>
   <programme start="20261226065700 -0300" stop="20261226092400 -0300" channel="ent.drama">
     <title lang="es">Lincoln</title>
     <desc lang="es">En 1865, mientras la Guerra Civil Americana se acerca a su fin, el presidente Abraham Lincoln propone una enmienda que prohíba la esclavitud en los Estados Unidos. Sin embargo esto plantea un gran dilema: si la paz llega antes de que se apruebe la enmienda, el Sur tendrá poder...</desc>
@@ -94743,30 +94559,6 @@
     <desc lang="es">Nelson es un hombre dedicado a su carrera publicitaria en San Francisco. Un día, tomando un examen de conducir en el DMV, encuentra a Sara. Es muy diferente de las otras mujeres en su vida. Nelson hace que ella deje pasar la toma de la prueba y más tarde ese día le detecta. Un...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b1260f48ee48eff4b3c9ec658afef348?w=400" />
-  </programme>
-  <programme start="20261226000200 -0300" stop="20261226014500 -0300" channel="ent.classic">
-    <title lang="es">Mi vida es mi vida</title>
-    <desc lang="es">Robert Dupea spends his days doing various odd jobs, drinking and womanizing until an encounter with his sister makes him revisit his past.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/80304f913ee887c887de1d81d12d0eb1?w=400" />
-  </programme>
-  <programme start="20261226014500 -0300" stop="20261226035900 -0300" channel="ent.classic">
-    <title lang="es">En el nombre del padre</title>
-    <desc lang="es">La confesión forzada de un hombre sobre un atentado del I.R.A. que no cometió también resulta en el encarcelamiento de su padre. Un abogado inglés lucha para liberarlos.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3d0b4709e99732e941b1e37393ae7541?w=400" />
-  </programme>
-  <programme start="20261226035900 -0300" stop="20261226055800 -0300" channel="ent.classic">
-    <title lang="es">Lluvia de fuego</title>
-    <desc lang="es">En Boston se produce una explosión tan terrorífica que conmociona tanto a la población como a los agentes más curtidos de la brigada antiexplosivos de la ciudad. Todas las pistas apuntan al terrorista más temible y más hábil al que se han enfrentado nunca. Jimmy Dove, un veter...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2514941699a88c831381e47f2966fb19?w=400" />
-  </programme>
-  <programme start="20261226055800 -0300" stop="20261226073200 -0300" channel="ent.classic">
-    <title lang="es">Rocky IV</title>
-    <desc lang="es">Nuevas aventuras tanto personales como deportivas del boxeador Rocky Balboa, que en esta ocasión debe enfrentarse a un duro y frío boxeador soviético, llamado Ivan Drago.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/74420c7497da60347ed78268846b8e92?w=400" />
   </programme>
   <programme start="20261226073200 -0300" stop="20261226090000 -0300" channel="ent.classic">
     <title lang="es">El rey león</title>
@@ -95483,24 +95275,6 @@
     <desc lang="es">A Chicago cop must balance loyalty to his controlling mother and a relationship with a shy funeral home worker.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/21831a93d38f763ce5684599c5ab8042?w=400" />
-  </programme>
-  <programme start="20261226000200 -0300" stop="20261226020300 -0300" channel="ent.life">
-    <title lang="es">Los Intocables</title>
-    <desc lang="es">Chicago, años 30. Época de la Ley Seca. El idealista agente federal Eliot Ness persigue implacablemente al gángster Al Capone, amo absoluto del crimen organizado en la ciudad. La falta de pruebas le impide acusarlo de asesinato, extorsión y comercio ilegal de alcohol, pero Nes...</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/18af11166e205dd9f6bfbef73767ba04?w=400" />
-  </programme>
-  <programme start="20261226020300 -0300" stop="20261226040000 -0300" channel="ent.life">
-    <title lang="es">Tres anuncios por un crimen</title>
-    <desc lang="es">Mildred Hayes , una mujer de 50 años cuya hija adolescente ha sido violada y asesinada, decide iniciar por su cuenta una guerra contra la Policía de su pueblo, Ebbing, al considerar que no hacen lo suficiente para resolver el caso y que se haga justicia. Su primer paso será co...</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/92669a62cfcea767f147f9567407e52e?w=400" />
-  </programme>
-  <programme start="20261226040000 -0300" stop="20261226060000 -0300" channel="ent.life">
-    <title lang="es">3:10 Misión peligrosa</title>
-    <desc lang="es">Arizona. Con la esperanza de conseguir una recompensa que le permita evitar la ruina de su rancho, Dan Evans decide colaborar en el traslado del peligroso forajido Ben Wade hasta un pueblo, donde deberán coger el tren de las 3:10 para llegar a la prisión de Yuma. Remake del fi...</desc>
-    <category lang="es">Western</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0089ecf898fb4b9d80bcefb1bc7795c6?w=400" />
   </programme>
   <programme start="20261226060000 -0300" stop="20261226075900 -0300" channel="ent.life">
     <title lang="es">Agua para elefantes</title>
