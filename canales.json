@@ -26,6 +26,32 @@
     ]
   },
   {
+    "id": "rocco.cl",
+    "nombre": "Rocco TV",
+    "programas": [
+      [
+        "00:30",
+        "00:30",
+        "Rocco TV",
+        "Señal televisiva regional con sede en Coyhaique que transmite para la Región de Aysén y el sur de Chile desde 1998. Su programación incluye noticieros centrales como Enfoque Informativo, espacios de conversación y análisis (Puntos de Vista, Reunión de Pauta), reportajes sociales y contenido cultural dedicado a difundir la realidad y el desarrollo de la Patagonia.",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "osornotv.cl",
+    "nombre": "Osorno TV",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Osorno TV",
+        "Señal televisiva municipal de Osorno orientada al servicio público, la información local y la promoción cultural en la Región de Los Lagos. Su programación incluye los noticieros Osorno al Día (edición matinal y central), transmisiones en vivo del Concejo Municipal, además de espacios dedicados al deporte, eventos comunitarios y la identidad local.",
+        2
+      ]
+    ]
+  },
+  {
     "id": "chikitoonz.pe",
     "nombre": "Chikitoonz",
     "programas": [
