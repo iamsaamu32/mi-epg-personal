@@ -286,6 +286,19 @@
     ]
   },
   {
+    "id": "santamaria.cl",
+    "nombre": "Santa Maria",
+    "programas": [
+      [
+        "00:00",
+        "24:00",
+        "Santa María TV",
+        "Canal regional de Coyhaique, Región de Aysén. Transmite noticias locales, programas matinales, cultura e información comunitaria enfocada en el desarrollo social y la identidad de la Patagonia chilena.",
+        2
+      ]
+    ]
+  },
+  {
     "id": "kninotv.cl",
     "nombre": "KNino",
     "programas": [
