@@ -96362,26 +96362,6 @@
     <title lang="es">Dragon Ball Super - El Despertar del Ultra Instinto</title>
     <desc lang="es">Entra en la era de los Dioses de la Destrucción y los doce universos las 24 horas: sigue a Goku y Vegeta en su camino por dominar el ki divino, desde el Super Saiyajin Dios y Blue hasta el legendario Ultra Instinto y Mega Instinto, enfrentando amenazas cósmicas como Bills, Freezer Dorado, Zamasu y los guerreros más poderosos de toda la existencia en el Torneo del Poder.</desc>
   </programme>
-  <programme start="20261229000000 -0300" stop="20261229002900 -0300" channel="ent.cuarentatv">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">Una familia modelo</sub-title>
-    <desc lang="es">Después de una experiencia vergonzosa en el día de campo de su empresa, Homero empieza a preguntarse si su familia no es demasiado disfuncional. Homero, Marge, Bart, Lisa y Maggie reciben sesiones de terapia familiar con el Doctor Marvin Monroe, un psicoterapeuta poco ortodoxo...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a43fa069161e7730b885d9ae2dae294f?w=400" />
-  </programme>
-  <programme start="20261229002900 -0300" stop="20261229021300 -0300" channel="ent.cuarentatv">
-    <title lang="es">El Eternauta</title>
-    <sub-title lang="es">El magnetismo</sub-title>
-    <desc lang="es">En busca de pistas en el colegio de Clara, Juan y Elena conocen a Pablo, un alumno angustiado. El Tano intenta comunicarse por radio, y las visiones de Juan se intensifican.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e9966f90c37cff4256d5061743dd3fb5?w=400" />
-  </programme>
-  <programme start="20261229021300 -0300" stop="20261229040700 -0300" channel="ent.cuarentatv">
-    <title lang="es">Los espíritus de la isla</title>
-    <desc lang="es">Ambientada en una isla remota frente a la costa oeste de Irlanda, ‘Almas en pena de Inisherin’ cuenta la historia de dos amigos de toda la vida, Pádraic y Colm, quienes se encuentran en un callejón sin salida cuando Colm pone fin a su amistad de un modo abrupto. Un Pádraic ató...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2d4ddb531bd417c11e25761d434628ee?w=400" />
-  </programme>
   <programme start="20261229040700 -0300" stop="20261229060100 -0300" channel="ent.cuarentatv">
     <title lang="es">Esperando a los Bárbaros</title>
     <desc lang="es">Un magistrado británico en una pequeña ciudad colonial comienza a cuestionar su lealtad al Imperio mientras intenta ignorar una guerra inevitable contra los llamados “bárbaros”.</desc>
@@ -96411,33 +96391,26 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8fbb7731323a2d418c72daa0291056ab?w=400" />
   </programme>
-  <programme start="20261229091600 -0300" stop="20261229093100 -0300" channel="ent.cuarentatv">
+  <programme start="20261229091600 -0300" stop="20261229093000 -0300" channel="ent.cuarentatv">
     <title lang="es">Hostal Morrison</title>
     <sub-title lang="es">La huelga</sub-title>
     <desc lang="es">Debido a las numerosas críticas y quejas de los huéspedes humanos, Celeste confronta a los demás monstruos del hostal, quienes deciden botarse a huelga. Ante la falta de personal será ella quien se hará cargo de todo el trabajo. ¿Cómo resultarán las cosas? Debido a las numeros...</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/975e1b8ee44c89a84c3523d80973b26a?w=400" />
   </programme>
-  <programme start="20261229093100 -0300" stop="20261229100100 -0300" channel="ent.cuarentatv">
+  <programme start="20261229093000 -0300" stop="20261229100000 -0300" channel="ent.cuarentatv">
     <title lang="es">Jake y los piratas del País de Nunca Jamás</title>
     <sub-title lang="es">¡Esconder el escondite! / El viejo juego de las conchas</sub-title>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d0e37047955eb7ae0c60865189a8dd19?w=400" />
   </programme>
-  <programme start="20261229100100 -0300" stop="20261229103100 -0300" channel="ent.cuarentatv">
+  <programme start="20261229100000 -0300" stop="20261229103100 -0300" channel="ent.cuarentatv">
     <title lang="es">El Principito</title>
     <sub-title lang="es">El Principito T1 El Planeta del Tiempo</sub-title>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1bc9dd19d5b24638646bd38d65abdd0d?w=400" />
   </programme>
-  <programme start="20261229103100 -0300" stop="20261229110100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Star vs las fuerzas del mal</title>
-    <sub-title lang="es">Star llega a la Tierra</sub-title>
-    <desc lang="es">Star Butterfly es enviada a la Tierra por sus padres desde Mewni para entrenarse al recibir la varita mágica real de la familia. Una vez ahí conoce a Marco Díaz, quien es asignado para cuidarla, noticia que no tomará muy bien, en especial al descubrir los poderes de Star.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3c00581dd33f832d9ab90e1a0c4f8e22?w=400" />
-  </programme>
-  <programme start="20261229110100 -0300" stop="20261229111200 -0300" channel="ent.cuarentatv">
+  <programme start="20261229105300 -0300" stop="20261229111200 -0300" channel="ent.cuarentatv">
     <title lang="es">Un show más: Las cintas perdidas</title>
     <sub-title lang="es">Boba o Nada</sub-title>
     <desc lang="es">Mordecai y Rigby tienen que descargar mucho té de boba.</desc>
@@ -97403,40 +97376,6 @@
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7cecf2d7c07d7d9642faae23093f8285?w=400" />
   </programme>
-  <programme start="20261229000000 -0300" stop="20261229001100 -0300" channel="ent.channel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">Mr. Frog</sub-title>
-    <desc lang="es">Pim y Charlie deben ayudar a una rana que se ha metido en problemas mientras Glep vive una loca aventura actoral.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9d30c9dddcd4c975f5642b0ac1ff6915?w=400" />
-  </programme>
-  <programme start="20261229001100 -0300" stop="20261229003000 -0300" channel="ent.channel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">La odisea de Camarón</sub-title>
-    <desc lang="es">Un camarón acude a los Smiling Friends cuando su novia lo deja, pero Pim y Charlie tienen ideas diferentes sobre cómo manejar la situación.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/477e94f4dfe59080f885b04a1f4a990c?w=400" />
-  </programme>
-  <programme start="20261229003000 -0300" stop="20261229010300 -0300" channel="ent.channel">
-    <title lang="es">El asombroso circo digital</title>
-    <sub-title lang="es">Episodio de Playa</sub-title>
-    <desc lang="es">La pandilla va a la playa para disfrutar del sol, pero unas inquietantes revelaciones comienzan a revelar grietas en el circo de Caine.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/dcf027aa1aef81e7fab53b5a4cd06166?w=400" />
-  </programme>
-  <programme start="20261229010300 -0300" stop="20261229015100 -0300" channel="ent.channel">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">Un minuto</sub-title>
-    <desc lang="es">Hank, enojado, arriesga su carrera al atacar a Jesse; Walt, preocupado de que Jesse hable, le da un lugar en su laboratorio.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b93b52c4642d43e39bcd96d77c6156fd?w=400" />
-  </programme>
-  <programme start="20261229015100 -0300" stop="20261229040600 -0300" channel="ent.channel">
-    <title lang="es">No miren arriba</title>
-    <desc lang="es">Dos astrónomos realizan una gira mediática para advertirle a la humanidad de un cometa mortal que está en rumbo de colisión con la Tierra. La respuesta del mundo: ¿Y?</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/404a8863f4f3403908a6f5bdb414ed07?w=400" />
-  </programme>
   <programme start="20261229040600 -0300" stop="20261229065900 -0300" channel="ent.channel">
     <title lang="es">Batman</title>
     <desc lang="es">Cuando un asesino se dirige a la élite de Gotham con una serie de maquinaciones sádicas, un rastro de pistas crípticas envía Batman a una investigación en los bajos fondos. A medida que las pruebas comienzan a acercarse a su casa y se hace evidente la magnitud de los planes de...</desc>
@@ -98118,18 +98057,6 @@
     <desc lang="es">Bart gana un concurso de la radio y puede elegir entre dos premios: 10.000 dólares o un elefante. Evidentemente el segundo premio era de broma, pero sin embargo, Bart elige el elefante y Bill y Marty se ven obligados a darle un elefante si no quieren ser despedidos. Stampy, el...</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8b39bc50366bca84c9e0b868197a7a2b?w=400" />
-  </programme>
-  <programme start="20261229000300 -0300" stop="20261229013400 -0300" channel="ent.family">
-    <title lang="es">Aladdin</title>
-    <desc lang="es">Un niño de la calle de buen corazón y un Gran Visir hambriento de poder compiten por una lámpara mágica que tiene el poder de hacer realidad sus deseos más profundos.</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c203b8d18ef1135b2eb181e94acd5f8d?w=400" />
-  </programme>
-  <programme start="20261229013400 -0300" stop="20261229032400 -0300" channel="ent.family">
-    <title lang="es">Una noche en el museo</title>
-    <desc lang="es">Un guardia de seguridad nocturno recién reclutado en el Museo de Historia Natural descubre que una antigua maldición hace que los animales y las exhibiciones cobren vida y causen estragos.</desc>
-    <category lang="es">Fantasía</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e8a1f731467e0f9d812020918f2d0317?w=400" />
   </programme>
   <programme start="20261229032400 -0300" stop="20261229071000 -0300" channel="ent.family">
     <title lang="es">Lo que el viento se llevó</title>
@@ -98954,12 +98881,6 @@
     <category lang="es">Animación</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6d2ccef8463d9a9de8f19e6d32c67995?w=400" />
   </programme>
-  <programme start="20261229005900 -0300" stop="20261229030100 -0300" channel="ent.extreme">
-    <title lang="es">Sin lugar para los débiles</title>
-    <desc lang="es">Un cazador de tesoros se encuentra en una espiral de violencia después de tropezar con una bolsa de dinero en medio del desierto texano. Perseguido por un despiadado asesino, se desencadena una serie de eventos mortales que ponen a prueba su astucia y su supervivencia en un ju...</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/da3be5b2068942332ddd68794efda3a3?w=400" />
-  </programme>
   <programme start="20261229030100 -0300" stop="20261229055800 -0300" channel="ent.extreme">
     <title lang="es">La Isla Siniestra</title>
     <desc lang="es">En el verano de 1954, los agentes judiciales Teddy Daniels (DiCaprio) y Chuck Aule (Ruffalo) son destinados a una remota isla del puerto de Boston para investigar la desaparición de una peligrosa asesina (Mortimer) que estaba recluida en el hospital psiquiátrico Ashecliffe, un...</desc>
@@ -99445,18 +99366,6 @@
     <desc lang="es">El doctor Malcom Crowe es un conocido psicólogo infantil de Philadelphia que vive obsesionado por el doloroso recuerdo de un joven paciente desequilibrado al que fue incapaz de ayudar. Cuando conoce a Cole Sear, un aterrorizado y confuso niño de ocho años que necesita tratamie...</desc>
     <category lang="es">Misterio</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/fc4d4c68a15cd70374b791e9bee3054a?w=400" />
-  </programme>
-  <programme start="20261228235700 -0300" stop="20261229013800 -0300" channel="ent.movies">
-    <title lang="es">El Cuervo</title>
-    <desc lang="es">En Detroit, Míchigan, el músico de rock Eric Draven, es brutalmente asesinado al ser arrojado por una ventana de su departamento y su novia, Shelly Webster, que tras ser violada por varios hombres es llevada al hospital donde, unas horas después, muere también. El doble crimen...</desc>
-    <category lang="es">Fantasía</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6e0769cf54bddbb222e89ad8388eebb9?w=400" />
-  </programme>
-  <programme start="20261229013800 -0300" stop="20261229033100 -0300" channel="ent.movies">
-    <title lang="es">Alerta extrema</title>
-    <desc lang="es">En la noche de fin de año, el piloto experto Brodie Torrance (Gerard Butler) realiza un arriesgado aterrizaje cuando su avión, repleto de pasajeros, es alcanzado por un rayo. Perdidos en medio de una isla devastada por la guerra, Torrance se dará cuenta que sobrevivir al vuelo...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/101f5b2856aa7c7022607d903597a9d5?w=400" />
   </programme>
   <programme start="20261229033100 -0300" stop="20261229055900 -0300" channel="ent.movies">
     <title lang="es">El Último Samurái</title>
@@ -99949,18 +99858,6 @@
     <desc lang="es">Mientras Steve Rogers lucha por asumir su papel en el mundo moderno, se une a un compañero Vengador y agente de S.H.I.E.L.D., Viuda Negra, para luchar contra una nueva amenaza de la historia: un asesino conocido como el Soldado de Invierno.</desc>
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1c9a198ca030d86af75da5d9d25d18ae?w=400" />
-  </programme>
-  <programme start="20261228235900 -0300" stop="20261229013700 -0300" channel="ent.comedy">
-    <title lang="es">¿Qué Pasó Ayer? Parte III</title>
-    <desc lang="es">Tras la inesperada muerte de su padre, Alan es llevado por sus amigos Phil, Stu y Doug a un centro especializado para que mejore. Esta vez no hay boda ni fiesta de despedida, pues que cuando estos chicos salen a la carretera, y sobre todo cuando aparece Chow… la suerte está ec...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8cbc7bbbe3738172e3e49345b5bc2bce?w=400" />
-  </programme>
-  <programme start="20261229013700 -0300" stop="20261229032700 -0300" channel="ent.comedy">
-    <title lang="es">Snatch: Cerdos y diamantes</title>
-    <desc lang="es">Franky es un ladrón de diamantes que tiene que entregar un valioso ejemplar a su jefe Avi, pero, antes de hacerlo, se deja convencer por un tal Boris para apostar en un combate ilegal de boxeo. En realidad, se trata de una trampa para arrebatarle el diamante. Cuando Avi se ent...</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7f93ae92ea459d6b4197c4ed15b88936?w=400" />
   </programme>
   <programme start="20261229032700 -0300" stop="20261229055900 -0300" channel="ent.comedy">
     <title lang="es">Tiempos Violentos</title>
@@ -100840,48 +100737,6 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/221e2cd91b30494f4b454605f9204612?w=400" />
   </programme>
-  <programme start="20261229000100 -0300" stop="20261229010000 -0300" channel="ent.drama">
-    <title lang="es">Fargo</title>
-    <sub-title lang="es">La casa del propósito especial</sub-title>
-    <desc lang="es">Stella intercepta una entrega para Emmit. Varga intensifica sus tácticas de intimidación. Gloria y Winnie investigan una nueva pista.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7ef8da141fb214708e33a1a5dd52351e?w=400" />
-  </programme>
-  <programme start="20261229010000 -0300" stop="20261229020100 -0300" channel="ent.drama">
-    <title lang="es">Fargo</title>
-    <sub-title lang="es">El Señor sin piedad</sub-title>
-    <desc lang="es">Mientras que Gloria y Winnie empiezan a atar cabos, Varga conduce su propia investigación. Nikki y Ray intentan mantener un perfil bajo.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c04cefc2fa071a01ad92446d65562949?w=400" />
-  </programme>
-  <programme start="20261229020100 -0300" stop="20261229025100 -0300" channel="ent.drama">
-    <title lang="es">Reacher</title>
-    <sub-title lang="es">Sin disculpas</sub-title>
-    <desc lang="es">Mientras el misterio crece, Reacher hace equipo con una antigua colega y Finlay hace un descubrimiento estremecedor.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/33d0ac7adbf06b728aa4b6928d85c4a5?w=400" />
-  </programme>
-  <programme start="20261229025100 -0300" stop="20261229031700 -0300" channel="ent.drama">
-    <title lang="es">After Life: Más allá de mi mujer</title>
-    <sub-title lang="es">Episodio 1</sub-title>
-    <desc lang="es">Tony, que sigue manteniendo la distancia con Emma, acepta a regañadientes ir a casa de Matt con ella a tomar un par de copas. Brian se topa con una cara conocida.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ceaaad90ab3e8210782567392e03124f?w=400" />
-  </programme>
-  <programme start="20261229031700 -0300" stop="20261229040000 -0300" channel="ent.drama">
-    <title lang="es">Justified: La ley de Raylan</title>
-    <sub-title lang="es">Episodio 10</sub-title>
-    <desc lang="es">Mientras busca una manera de devolver a Boyd a prisión, a Raylan se le asigna proteger a un juez federal que ha sufrido una serie de intentos de asesinato. Ahora Raylan necesita encontrar al responsable.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1c50ad300ae3a6817601244a714b72a1?w=400" />
-  </programme>
-  <programme start="20261229040000 -0300" stop="20261229044300 -0300" channel="ent.drama">
-    <title lang="es">Maniac</title>
-    <sub-title lang="es">Ceci n'est pas un taladro</sub-title>
-    <desc lang="es">Owen y Annie se toman la pastilla C. Ya no tienen ninguna relación: él pertenece a una familia de la mafia y ella es una guía medieval contratada por una princesa elfina.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/39ae058590322f550f561499acde4e12?w=400" />
-  </programme>
   <programme start="20261229044300 -0300" stop="20261229064100 -0300" channel="ent.drama">
     <title lang="es">Romeo + Julieta de William Shakespeare</title>
     <desc lang="es">Baz Luhrmann ayudó a adaptar esta tragedia romántica clásica de Shakespeare para el cine, actualizándola en la ciudad posmoderna de Verona Beach. Los Capuleto y los Montesco son dos bandas rivales. Julieta asiste a un baile de disfraces organizado por sus padres. Su papá, Fulg...</desc>
@@ -101503,18 +101358,6 @@
     <desc lang="es">El Apolo 13 inicia su viaje a la luna en abril de 1970. Cuando la tripulación está a punto de llegar a su destino, una explosión en el espacio les hace perder oxígeno, energía y el curso de la nave... Todo se convierte en una situación desesperada para los tres hombres tripula...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5fd400790bfd74d9ce2ade2a2970ebed?w=400" />
-  </programme>
-  <programme start="20261229000300 -0300" stop="20261229014500 -0300" channel="ent.classic">
-    <title lang="es">Alerta Máxima 2</title>
-    <desc lang="es">Un tren de pasajeros ha sido robado por un experto de electrónica y se ha convertido un centro de la orden no detectable de un satélite de armas. Ha planeado explotar Washington DC y sólo un hombre le puede parar, antiguo SEAL Naval Casey Ryback.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8acc55fdcf40eb2270fca7522a3ca16c?w=400" />
-  </programme>
-  <programme start="20261229014500 -0300" stop="20261229041000 -0300" channel="ent.classic">
-    <title lang="es">Brasil</title>
-    <desc lang="es">En un extraño y deprimente universo futurista donde reinan las máquinas, una mosca cae dentro de un ordenador y cambia el apellido del guerrillero Harry Tuttle (Robert de Niro) por el del tranquilo padre de familia Harry Buttle, que es detenido y asesinado por el aparato repre...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4634474e7509cd29dd471bbb9cd1a7af?w=400" />
   </programme>
   <programme start="20261229041000 -0300" stop="20261229060100 -0300" channel="ent.classic">
     <title lang="es">El vengador del futuro</title>
@@ -102236,18 +102079,6 @@
     <desc lang="es">Max es un taxista que emprende un viaje que cambiará todo cuando Vincent le ofrece una suma considerable en efectivo a cambio de hacer varias paradas a lo largo del trayecto. Pero lo que comienza como una velada auspiciosa pronto se convierte en una noche desesperada cuando Ma...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f95adee594fa1f9308f7755288251de1?w=400" />
-  </programme>
-  <programme start="20261228235900 -0300" stop="20261229012900 -0300" channel="ent.life">
-    <title lang="es">El día del juicio final</title>
-    <desc lang="es">Thriller psicológico que gira en torno al interrogatorio, por parte de un agente del FBI, a un sospechoso de terrorismo para que confiese la ubicación de tres bombas nucleares preparadas para detonar en los E.E.U.U.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/bd6c0527d08df82171108a0a350ea77a?w=400" />
-  </programme>
-  <programme start="20261229012900 -0300" stop="20261229033100 -0300" channel="ent.life">
-    <title lang="es">Pánico y locura en Las Vegas</title>
-    <desc lang="es">Raoul Duke y su abogado, el Dr. Gonzo, conducen un descapotable rojo a través del desierto de Mojave hasta Las Vegas con una maleta llena de drogas para cubrir una carrera de motos. A medida que su consumo de drogas aumenta a un ritmo alarmante, el dúo drogado destroza su habi...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2170309dd2f7a62cf5e1810c204f7763?w=400" />
   </programme>
   <programme start="20261229033100 -0300" stop="20261229055900 -0300" channel="ent.life">
     <title lang="es">El Último Duelo</title>
