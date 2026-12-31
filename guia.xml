@@ -96362,26 +96362,6 @@
     <title lang="es">Dragon Ball Super - El Despertar del Ultra Instinto</title>
     <desc lang="es">Entra en la era de los Dioses de la Destrucción y los doce universos las 24 horas: sigue a Goku y Vegeta en su camino por dominar el ki divino, desde el Super Saiyajin Dios y Blue hasta el legendario Ultra Instinto y Mega Instinto, enfrentando amenazas cósmicas como Bills, Freezer Dorado, Zamasu y los guerreros más poderosos de toda la existencia en el Torneo del Poder.</desc>
   </programme>
-  <programme start="20261231000100 -0300" stop="20261231003100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">La depresión de Lisa</sub-title>
-    <desc lang="es">Lisa entra en depresión y conoce a Encías Sangrantes Murphy, un jazzista callejero. Mientras tanto, Homero, cansado de perder una y otra vez contra Bart en un videojuego de boxeo, recibe unas valiosas lecciones.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/33917e7d83526c194fa765dab7ccf572?w=400" />
-  </programme>
-  <programme start="20261231003100 -0300" stop="20261231012900 -0300" channel="ent.cuarentatv">
-    <title lang="es">El Eternauta</title>
-    <sub-title lang="es">Paisaje</sub-title>
-    <desc lang="es">Con la isla como destino, el Tano tiene que tomar una decisión difícil para conseguir transporte. En el camino, descubren un campo de refugiados adentro de un shopping.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/79e9615a164fcc572f0f210d085f986a?w=400" />
-  </programme>
-  <programme start="20261231012900 -0300" stop="20261231034100 -0300" channel="ent.cuarentatv">
-    <title lang="es">Los imperdonables</title>
-    <desc lang="es">William Munny es un pistolero retirado, viudo y padre de familia, que tiene dificultades económicas para sacar adelante a su hijos. Su única salida es hacer un último trabajo. En compañía de un viejo colega y de un joven inexperto, Munny tendrá que matar a dos hombres que cort...</desc>
-    <category lang="es">Western</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d74a01889ada07c8fa60fbb6042e5926?w=400" />
-  </programme>
   <programme start="20261231034100 -0300" stop="20261231060000 -0300" channel="ent.cuarentatv">
     <title lang="es">El Mundo Según Garp</title>
     <desc lang="es">A struggling young writer finds his life and work dominated by his unfaithful wife and his radical feminist mother, whose best-selling manifesto turns her into a cultural icon.</desc>
@@ -96400,26 +96380,32 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/803bd86698240868c8e8a1fb5c4bc24d?w=400" />
   </programme>
-  <programme start="20261231093200 -0300" stop="20261231094600 -0300" channel="ent.cuarentatv">
+  <programme start="20261231092100 -0300" stop="20261231093300 -0300" channel="ent.cuarentatv">
+    <title lang="es">Floopaloo, Dónde estás</title>
+    <sub-title lang="es">Floopaloo ¿Dónde estás¿ Capítulo _Noche sin luna_</sub-title>
+    <category lang="es">Serie</category>
+    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a8bdf23f475ab9768da8906350db5b7e?w=400" />
+  </programme>
+  <programme start="20261231093300 -0300" stop="20261231094700 -0300" channel="ent.cuarentatv">
     <title lang="es">Hostal Morrison</title>
     <sub-title lang="es">Duende</sub-title>
     <desc lang="es">Socorro sueña con encontrar el amor de su vida y consulta a la guía de monstruos, escogiendo uno (un duende o gnomo) que promete cumplir sus sueños. En este episodio, Socorro sueña con encontrar el amor de su vida y consulta a la guía de monstruos, escogiendo uno (un duende o...</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/062cc95673c9b18c3cddc3ba007c84e7?w=400" />
   </programme>
-  <programme start="20261231094600 -0300" stop="20261231101100 -0300" channel="ent.cuarentatv">
+  <programme start="20261231094700 -0300" stop="20261231101200 -0300" channel="ent.cuarentatv">
     <title lang="es">Jake y los piratas del País de Nunca Jamás</title>
     <sub-title lang="es">¡Esconder el escondite! / El viejo juego de las conchas</sub-title>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d0e37047955eb7ae0c60865189a8dd19?w=400" />
   </programme>
-  <programme start="20261231101100 -0300" stop="20261231103400 -0300" channel="ent.cuarentatv">
+  <programme start="20261231101200 -0300" stop="20261231103500 -0300" channel="ent.cuarentatv">
     <title lang="es">El Principito</title>
     <sub-title lang="es">El Principito T1 El Planeta De Los Vientos</sub-title>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1f3e38a892ba8896a1b998d1cbfbdd5f?w=400" />
   </programme>
-  <programme start="20261231103400 -0300" stop="20261231110100 -0300" channel="ent.cuarentatv">
+  <programme start="20261231103500 -0300" stop="20261231110000 -0300" channel="ent.cuarentatv">
     <title lang="es">Star vs las fuerzas del mal</title>
     <sub-title lang="es">Star llega a la Tierra</sub-title>
     <desc lang="es">Star Butterfly es enviada a la Tierra por sus padres desde Mewni para entrenarse al recibir la varita mágica real de la familia. Una vez ahí conoce a Marco Díaz, quien es asignado para cuidarla, noticia que no tomará muy bien, en especial al descubrir los poderes de Star.</desc>
@@ -97408,34 +97394,6 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/92f01a902ad534af1eb98d145a9bf08c?w=400" />
   </programme>
-  <programme start="20261231000000 -0300" stop="20261231001100 -0300" channel="ent.channel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">El bosque encantado</sub-title>
-    <desc lang="es">Pim y Charlie se adentran en el misterioso Bosque Encantado para ayudar a una princesa y se topan con todo tipo de personajes locos.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/57a8a2e144c1c500f495a1051a2ab698?w=400" />
-  </programme>
-  <programme start="20261231001100 -0300" stop="20261231003100 -0300" channel="ent.channel">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">Amigos anti sonrisas</sub-title>
-    <desc lang="es">Para desgracia del jefe, una empresa rival se muda al otro lado de la calle. No hay nada más que agregar.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6ddf1f0f9eedddae68429abdd69532d7?w=400" />
-  </programme>
-  <programme start="20261231003100 -0300" stop="20261231013000 -0300" channel="ent.channel">
-    <title lang="es">El asombroso circo digital</title>
-    <sub-title lang="es">Recuerden</sub-title>
-    <desc lang="es">With Caine gone and the circus dark, the cast are left with only the mistakes and traumas of their pasts to keep them company. As the prospect of eternity closes in around them, they discover the truth about the Digital Circus.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6c7f8fed815ec823435c48e1a493d9be?w=400" />
-  </programme>
-  <programme start="20261231013000 -0300" stop="20261231021800 -0300" channel="ent.channel">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">Kafkiano</sub-title>
-    <desc lang="es">Al retomar la producción junto a Walt, Jesse piensa cómo aumentar las ganancias; la recuperación de Hank pone a Marie en una situación difícil con la compañía de seguros.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/92bd52a297e760b4369096e9a7f2d240?w=400" />
-  </programme>
   <programme start="20261231021800 -0300" stop="20261231044100 -0300" channel="ent.channel">
     <title lang="es">Brasil</title>
     <desc lang="es">En un extraño y deprimente universo futurista donde reinan las máquinas, una mosca cae dentro de un ordenador y cambia el apellido del guerrillero Harry Tuttle (Robert de Niro) por el del tranquilo padre de familia Harry Buttle, que es detenido y asesinado por el aparato repre...</desc>
@@ -98113,18 +98071,6 @@
     <desc lang="es">Bart se escapa de la escuela y termina en la fiesta de cumpleaños de Freddy Quimby, el sobrino del alcalde, en donde Freddy es acusado de agredir a un camarero. Sólo Bart sabe la verdad, pero no puede confesar porque así admitiría que se había escapado de la escuela.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/95267459af30f1a974cb400dabf941c7?w=400" />
-  </programme>
-  <programme start="20261231000100 -0300" stop="20261231013900 -0300" channel="ent.family">
-    <title lang="es">Hoppers: Operación castor</title>
-    <desc lang="es">Mabel, una amante de los animales, utiliza una nueva e inteligente tecnología diseñada para "transmitir" la conciencia humana a animales robóticos realistas en un intento de comunicarse con los castores, descubriendo misterios dentro del mundo animal más allá de lo que pudiera...</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/fa25043ae22db83eaacca50cb4e9b9e7?w=400" />
-  </programme>
-  <programme start="20261231013900 -0300" stop="20261231030600 -0300" channel="ent.family">
-    <title lang="es">Mulán</title>
-    <desc lang="es">Mulan, una joven china hija única de la familia Fa, en lugar de buscar novio, como sus amigas, trata por todos los medios de alistarse en el ejército imperial para evitar que su anciano padre sea llamado a filas para defender al Emperador del acoso de los Hunos. Cuando el emis...</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8465e9988ea13008c3a142b87d778b4a?w=400" />
   </programme>
   <programme start="20261231030600 -0300" stop="20261231044900 -0300" channel="ent.family">
     <title lang="es">Tienes que creer</title>
@@ -98967,12 +98913,6 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/57452dfe180db82007550190304e7d95?w=400" />
   </programme>
-  <programme start="20261231005900 -0300" stop="20261231030000 -0300" channel="ent.extreme">
-    <title lang="es">Cálculo Mortal</title>
-    <desc lang="es">El romance de «Tillie» Gardner con Niko, un conductor local de taxis, la ayuda a superar la trágica pérdida de sus padres en un accidente de avión. Sin embargo, Tillie desconoce que Niko es el hermano del terrorista que saboteó el vuelo, y quien también está planeando realizar...</desc>
-    <category lang="es">Suspense</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9f08ebecdcaba0c45a323647875ac40b?w=400" />
-  </programme>
   <programme start="20261231030000 -0300" stop="20261231055900 -0300" channel="ent.extreme">
     <title lang="es">La raíz del miedo</title>
     <desc lang="es">Martin Vail, un ambicioso abogado de Chicago, es capaz de aceptar cualquier caso con tal de salir en la prensa. Un día decide ocuparse de uno que parece imposible de ganar: la defensa de Aaron, un joven que es acusado del asesinato del arzobispo de Chicago, tras ser detenido m...</desc>
@@ -99458,18 +99398,6 @@
     <desc lang="es">Cuando sus deberes llevan a Carol Danvers, alias Capitana Marvel, a un agujero de gusano anómalo vinculado a un revolucionario Kree, sus poderes se enredan con los de Ms. Marvel y con los de Monica Rambeau, la distanciada sobrina de Carol y astronauta de S.A.B.E.R. Juntas, deb...</desc>
     <category lang="es">Ciencia ficción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cbad1cbeaa2793c5f8871827223b9c61?w=400" />
-  </programme>
-  <programme start="20261230235800 -0300" stop="20261231013700 -0300" channel="ent.movies">
-    <title lang="es">Snatch: Cerdos y diamantes</title>
-    <desc lang="es">Franky es un ladrón de diamantes que tiene que entregar un valioso ejemplar a su jefe Avi, pero, antes de hacerlo, se deja convencer por un tal Boris para apostar en un combate ilegal de boxeo. En realidad, se trata de una trampa para arrebatarle el diamante. Cuando Avi se ent...</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7f93ae92ea459d6b4197c4ed15b88936?w=400" />
-  </programme>
-  <programme start="20261231013700 -0300" stop="20261231032200 -0300" channel="ent.movies">
-    <title lang="es">Los indestructibles</title>
-    <desc lang="es">Barney Ross lidera una banda de mercenarios altamente capacitados, incluido el entusiasta de los cuchillos Lee Christmas, un experto en artes marciales, especialista en armas pesadas, demolicionista y un francotirador de cañón suelto. Cuando el misterioso Sr. Church encarga al...</desc>
-    <category lang="es">Suspense</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4b7994468ec02b7e342fdc4eaf9009f6?w=400" />
   </programme>
   <programme start="20261231032200 -0300" stop="20261231055900 -0300" channel="ent.movies">
     <title lang="es">El asesinato de Jesse James por el cobarde Robert Ford</title>
@@ -99968,18 +99896,6 @@
     <desc lang="es">El pececillo Nemo, que es hijo único, es muy querido y protegido por su padre. Pero después de ser capturado en un arrecife australiano va a parar a la pecera de la oficina de un dentista de Sidney, su tímido padre emprenderá una peligrosa aventura para rescatarlo.</desc>
     <category lang="es">Animación</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1e7c2770f0606a40d273c9208c16ae29?w=400" />
-  </programme>
-  <programme start="20261230235800 -0300" stop="20261231013400 -0300" channel="ent.comedy">
-    <title lang="es">¡Te atrapé!</title>
-    <desc lang="es">Un mes al año, cinco amigos de lo más competitivos ponen en marcha el juego del tag, al que han estado jugando desde el instituto, sin límite alguno, arriesgando en ellos sus relaciones y trabajos para lograr derrotar al resto. Este año, el juego coincide con la boda del único...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/14ea595658520cb24274836874dd62da?w=400" />
-  </programme>
-  <programme start="20261231013400 -0300" stop="20261231033300 -0300" channel="ent.comedy">
-    <title lang="es">Amigos Intocables</title>
-    <desc lang="es">Un hombre tetraplégico y millonario contrata como cuidador a domicilio a Driss, un inmigrante de un barrio marginal recién salido de la cárcel. Aunque no parece la persona más indicada, congenian hasta forjar una amistad tan sólida como inesperada.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6f4c037a55599df5a791661d097e21f5?w=400" />
   </programme>
   <programme start="20261231033300 -0300" stop="20261231055900 -0300" channel="ent.comedy">
     <title lang="es">Ted 2</title>
@@ -100853,27 +100769,6 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7aebcfb6f52cf6f0a8113d9872f82344?w=400" />
   </programme>
-  <programme start="20261231000200 -0300" stop="20261231005900 -0300" channel="ent.drama">
-    <title lang="es">Los Vigilantes</title>
-    <sub-title lang="es">Episodio 11</sub-title>
-    <desc lang="es">While Greggs' life hangs in the balance, the entire department attempts to hunt down Savino. When Wallace flips, willing to testify that Stringer, Wee-Bey and Bird killed Brandon, Daniels stashes him in his grandmother's house on ...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/581a729619baf2feb2f3b5c3ceec2bbe?w=400" />
-  </programme>
-  <programme start="20261231005900 -0300" stop="20261231030000 -0300" channel="ent.drama">
-    <title lang="es">Los Vigilantes</title>
-    <sub-title lang="es">Episodio 12</sub-title>
-    <desc lang="es">Kima slowly recovers in the hospital. Stringer changes operations in the pit and the towers, rendering the wiretaps and clones useless, and prompting Burrell to begin dismantling the detail. Avon and Stringer meet Levy to discuss ...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d8af6e27cb537971cac79f40c3cb9bc4?w=400" />
-  </programme>
-  <programme start="20261231030000 -0300" stop="20261231035900 -0300" channel="ent.drama">
-    <title lang="es">Banshee</title>
-    <sub-title lang="es">Episodio 10</sub-title>
-    <desc lang="es">Rabbit sends a hit squad after Lucas. He is saved by an unlikely ally. Lucas makes a decision that will have dramatic consequences on many people in Banshee. Job, Carrie, Sugar and the three deputies go after Lucas.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a22e5a3e29a7f04d783826056c81bdfc?w=400" />
-  </programme>
   <programme start="20261231035900 -0300" stop="20261231045900 -0300" channel="ent.drama">
     <title lang="es">El visitante</title>
     <sub-title lang="es">Cabeza de zorro</sub-title>
@@ -101524,18 +101419,6 @@
     <desc lang="es">Herido en África durante la Segunda Guerra Mundial, el nazi Cnel Claus von Stauffenberg vuelve a su Alemania natal y se afilia a la Resistencia en un plan audaz de crear a un gobierno de la oposición y matar a Adolf Hitler. Cuando los acontecimientos se despliegan de modo que...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4527784966030d56c71f41e932700569?w=400" />
-  </programme>
-  <programme start="20261231000400 -0300" stop="20261231014000 -0300" channel="ent.classic">
-    <title lang="es">Mad Max: Salvajes de Autopista</title>
-    <desc lang="es">En un futuro posnuclear, Max Rockatansky, un policía encargado de la vigilancia de una autopista, tendrá que vérselas con unos criminales que actúan como vándalos, sembrando el pánico por las carreteras. Cuando, durante una persecución, Max acaba con Nightrider, el líder del v...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/926e9c947c037e53d7c5381f16b8e31e?w=400" />
-  </programme>
-  <programme start="20261231014000 -0300" stop="20261231034600 -0300" channel="ent.classic">
-    <title lang="es">Wall Street</title>
-    <desc lang="es">Un corredor de bolsa joven e impaciente está dispuesto a hacer cualquier cosa para llegar a la cima, incluido el intercambio de información interna ilegal tomada a través de un asaltante corporativo despiadado y codicioso que toma al joven bajo su protección.</desc>
-    <category lang="es">Crimen</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/47b7a465c143204204c5e1fbad15d232?w=400" />
   </programme>
   <programme start="20261231034600 -0300" stop="20261231060000 -0300" channel="ent.classic">
     <title lang="es">Los Ángeles al desnudo</title>
@@ -102269,18 +102152,6 @@
     <desc lang="es">Cuando el cielo se está cayendo y la cordura ha volado del nido, Chicken Little debe urdir un plan para salvar al planeta de la invasión alienígena y demostrar que el héroe más grande del mundo es un pollito.</desc>
     <category lang="es">Animación</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b4b75f0337b7cf844723c619c8c3df3b?w=400" />
-  </programme>
-  <programme start="20261231000200 -0300" stop="20261231014300 -0300" channel="ent.life">
-    <title lang="es">Camino a la redención</title>
-    <desc lang="es">La vida de dos padres se cruza cuando uno de ellos se ve involucrado en un terrible atropello y se da a la fuga, dejando al hijo del otro muerto en la cuneta. Los dos hombres (Joaquin Phoenix y Mark Ruffalo) reaccionan de un modo inesperado.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7b2fea3e5baa5f8e6d9efac4c14b5692?w=400" />
-  </programme>
-  <programme start="20261231014300 -0300" stop="20261231035100 -0300" channel="ent.life">
-    <title lang="es">El Cabo del Miedo</title>
-    <desc lang="es">Sam Bowden es un abogado corporativo de un pueblo pequeño. Max Cady es un violador psicótico tatuado, fumador de cigarros, que cita la Biblia. ¿Qué tienen en común? Hace catorce años, Sam era un defensor público asignado al juicio por violación de Max Cady, y cometió un grave...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/311508a55fdd68eed7e6525a036685a8?w=400" />
   </programme>
   <programme start="20261231035100 -0300" stop="20261231055900 -0300" channel="ent.life">
     <title lang="es">Zona de miedo</title>
