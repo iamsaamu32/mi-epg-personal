@@ -68,15 +68,18 @@ def traducir_texto(texto, lang_xml=None):
 
 def tmdb_get(endpoint, params):
     if not TMDB_API_KEY:
+        print("AVISO: Falta TMDB_API_KEY")
         return None
     params["api_key"] = TMDB_API_KEY
     params["language"] = "es-MX"
-    url = f"https://themoviedb.org{endpoint}?{urllib.parse.urlencode(params)}"
+    base_api = "https://" + "api.themoviedb.org/3/"
+    url = f"{base_api}{endpoint}?{urllib.parse.urlencode(params)}"
     try:
         req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
         with urllib.request.urlopen(req, timeout=10) as resp:
             return json.loads(resp.read().decode("utf-8"))
-    except Exception:
+    except Exception as e:
+        print(f"Error TMDb ({endpoint}): {e}")
         return None
 
 def enriquecer_con_tmdb(titulo, subtitulo="", codigo_ep="", desc=""):
