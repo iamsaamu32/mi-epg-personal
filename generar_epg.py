@@ -66,20 +66,18 @@ def traducir_texto(texto, lang_xml=None):
         print(f"Aviso traducción omitida: {e}")
     return texto_limpio
 
-def tmdb_get(endpoint, params):
+def tmdb_get(endpoint, params, lang="es-MX"):
     if not TMDB_API_KEY:
-        print("AVISO: Falta TMDB_API_KEY")
         return None
     params["api_key"] = TMDB_API_KEY
-    params["language"] = "es-MX"
+    params["language"] = lang
     base_api = "https://" + "api.themoviedb.org/3/"
     url = f"{base_api}{endpoint}?{urllib.parse.urlencode(params)}"
     try:
         req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
         with urllib.request.urlopen(req, timeout=10) as resp:
             return json.loads(resp.read().decode("utf-8"))
-    except Exception as e:
-        print(f"Error TMDb ({endpoint}): {e}")
+    except Exception:
         return None
 
 def enriquecer_con_tmdb(titulo, subtitulo="", codigo_ep="", desc=""):
@@ -125,26 +123,38 @@ def enriquecer_con_tmdb(titulo, subtitulo="", codigo_ep="", desc=""):
                     if ep_data.get("overview"):
                         nueva_desc = ep_data["overview"]
 
-            # Caso B: Tenemos subtítulo pero NO código (ej. HBO2.mx) -> buscar qué episodio es
+            # Caso B: Tenemos subtítulo pero NO código (ej. HBO2.mx) -> buscar en es-MX y en-US
             elif subtitulo:
                 detalles = tmdb_get(f"tv/{serie_id}", {})
                 num_temps = detalles.get("number_of_seasons", 1) if detalles else 1
+                sub_buscado = subtitulo.strip().lower()
+                
                 for t_idx in range(1, min(num_temps + 1, 10)):
-                    temp_data = tmdb_get(f"tv/{serie_id}/season/{t_idx}", {})
-                    if not temp_data:
+                    temp_es = tmdb_get(f"tv/{serie_id}/season/{t_idx}", {}, lang="es-MX")
+                    temp_en = tmdb_get(f"tv/{serie_id}/season/{t_idx}", {}, lang="en-US")
+                    if not temp_es:
                         continue
+                        
+                    eps_es = temp_es.get("episodes", [])
+                    eps_en = {e["episode_number"]: (e.get("name") or "").strip().lower() for e in (temp_en.get("episodes", []) if temp_en else [])}
+                    
                     encontrado = False
-                    for ep_item in temp_data.get("episodes", []):
-                        ep_nombre = (ep_item.get("name") or "").strip().lower()
-                        if ep_nombre and (subtitulo.strip().lower() in ep_nombre or ep_nombre in subtitulo.strip().lower()):
+                    for ep_item in eps_es:
+                        ep_num = ep_item["episode_number"]
+                        nom_es = (ep_item.get("name") or "").strip().lower()
+                        nom_en = eps_en.get(ep_num, "")
+                        
+                        if (nom_es and (sub_buscado in nom_es or nom_es in sub_buscado)) or \
+                           (nom_en and (sub_buscado in nom_en or nom_en in sub_buscado)):
                             nuevo_sub = ep_item.get("name") or subtitulo
-                            nuevo_cod = f"T{t_idx:02d}E{ep_item['episode_number']:02d}"
+                            nuevo_cod = f"T{t_idx:02d}E{ep_num:02d}"
                             if ep_item.get("overview"):
                                 nueva_desc = ep_item["overview"]
                             encontrado = True
                             break
                     if encontrado:
                         break
+
     else:
         # Película
         data = tmdb_get("search/movie", {"query": titulo})
