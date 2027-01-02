@@ -1,35 +1,39 @@
 [
   {
     "nombre_fuente": "Open-EPG México",
-    "url": "https://www.open-epg.com/files/mexico.xml.gz",
+    "url": "https://open-epg.com",
     "tz_forzada": null,
     "canales": {
       "HBO.mx": {
         "nuevo_id": "HBO.mx",
         "nombre": "HBO (Norte)",
-        "traducir": false
+        "traducir": false,
+        "tmdb": true
       },
       "HBO2.mx": {
         "nuevo_id": "HBO2.mx",
         "nombre": "HBO 2 (Norte)",
-        "traducir": false
+        "traducir": false,
+        "tmdb": true
       }
     }
   },
   {
     "nombre_fuente": "Open-EPG Chile",
-    "url": "https://www.open-epg.com/files/chile.xml.gz",
+    "url": "https://open-epg.com",
     "tz_forzada": null,
     "canales": {
       "HBO.cl": {
         "nuevo_id": "HBO.cl",
         "nombre": "HBO (Sur)",
-        "traducir": false
+        "traducir": false,
+        "tmdb": true
       },
       "HBO2.cl": {
         "nuevo_id": "HBO2.cl",
         "nombre": "HBO 2 (Sur)",
-        "traducir": false
+        "traducir": false,
+        "tmdb": true
       }
     }
   }
