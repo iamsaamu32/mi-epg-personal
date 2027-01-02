@@ -15,6 +15,18 @@
         "nombre": "HBO 2 (Norte)",
         "traducir": false,
         "tmdb": true
+      },
+      "HBOMundi.mx": {
+        "nuevo_id": "HBOMundi.cl",
+        "nombre": "HBO Mundi",
+        "traducir": false,
+        "tmdb": true
+      },
+      "HBOXtreme.mx": {
+        "nuevo_id": "HBOXtreme.cl",
+        "nombre": "HBO Pop",
+        "traducir": false,
+        "tmdb": true
       }
     }
   },
@@ -34,6 +46,30 @@
         "nombre": "HBO 2 (Sur)",
         "traducir": false,
         "tmdb": true
+      },
+      "CanalHBOPlus.cl": {
+        "nuevo_id": "HBOPlus.cl",
+        "nombre": "HBO Plus",
+        "traducir": false,
+        "tmdb": true
+      },
+      "HBOFamily.cl": {
+        "nuevo_id": "HBOFamily.cl",
+        "nombre": "HBO Family",
+        "traducir": false,
+        "tmdb": true
+      },
+      "HBOSignature.cl": {
+        "nuevo_id": "HBOSignature.cl",
+        "nombre": "HBO Signature",
+        "traducir": false,
+        "tmdb": true
+      },
+      "HBOPop.cl": {
+        "nuevo_id": "HBOPop.cl",
+        "nombre": "HBO Pop",
+        "traducir": false,
+        "tmdb": true
       }
     }
   },
@@ -51,6 +87,36 @@
       "StarzEncoreFamily.us": {
         "nuevo_id": "StarzEncoreFamily.us",
         "nombre": "Starz Encore Family",
+        "traducir": true,
+        "tmdb": true
+      },
+      "HBOHits.us": {
+        "nuevo_id": "HBOHits.us",
+        "nombre": "HBO Hits",
+        "traducir": true,
+        "tmdb": true
+      },
+      "HBOComedy.us": {
+        "nuevo_id": "HBOComedy.us",
+        "nombre": "HBO Comedy",
+        "traducir": true,
+        "tmdb": true
+      },
+      "HBOMovies.us": {
+        "nuevo_id": "HBOMovies.us",
+        "nombre": "HBO Movies",
+        "traducir": true,
+        "tmdb": true
+      },
+      "HBODrama.us": {
+        "nuevo_id": "HBODrama.us",
+        "nombre": "HBO Drama",
+        "traducir": true,
+        "tmdb": true
+      },
+      "HBOLatino.us": {
+        "nuevo_id": "HBOLatino.us",
+        "nombre": "HBO Latino",
         "traducir": true,
         "tmdb": true
       }
