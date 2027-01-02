@@ -42,13 +42,13 @@
     "url": "https://www.open-epg.com/files/unitedstates.xml.gz",
     "tz_forzada": null,
     "canales": {
-      "HBO.mx": {
+      "StarzEncoreEspanol.us": {
         "nuevo_id": "StarzEncoreEspanol.us",
         "nombre": "Starz Encore Español",
         "traducir": true,
         "tmdb": true
       },
-      "HBO2.mx": {
+      "StarzEncoreFamily.us": {
         "nuevo_id": "StarzEncoreFamily.us",
         "nombre": "Starz Encore Family",
         "traducir": true,
