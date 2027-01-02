@@ -1,7 +1,7 @@
 [
   {
     "nombre_fuente": "Open-EPG México",
-    "url": "https://open-epg.com",
+    "url": "https://www.open-epg.com/files/mexico.xml.gz",
     "tz_forzada": null,
     "canales": {
       "HBO.mx": {
@@ -20,7 +20,7 @@
   },
   {
     "nombre_fuente": "Open-EPG Chile",
-    "url": "https://open-epg.com",
+    "url": "https://www.open-epg.com/files/chile.xml.gz",
     "tz_forzada": null,
     "canales": {
       "HBO.cl": {
