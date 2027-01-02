@@ -359,7 +359,7 @@ for ext in canales_externos:
     except Exception as e:
         print(f"Error descargando {ext['nombre']}: {e}")
 
-# 4. Descargar y procesar fuentes XML / XML.GZ externas (México, Chile, etc.)
+# 4. Descargar y procesar fuentes XML / XML.GZ externas (Optimizado para archivos pesados)
 for fuente in fuentes_xml:
     nombre_f = fuente.get("nombre_fuente", "Fuente XML")
     url = fuente["url"]
@@ -372,71 +372,67 @@ for fuente in fuentes_xml:
     try:
         headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
         req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req, timeout=45) as resp:
-            contenido_bytes = resp.read()
-            
-        if contenido_bytes[:2] == b'\x1f\x8b' or url.endswith(".gz"):
-            xml_bytes = gzip.decompress(contenido_bytes)
-        else:
-            xml_bytes = contenido_bytes
-            
-        root = ET.fromstring(xml_bytes)
-        contador = 0
         
-        for prog in root.findall("programme"):
-            orig_channel = prog.get("channel")
-            if orig_channel not in mapa_canales:
-                continue
+        with urllib.request.urlopen(req, timeout=120) as resp:
+            # Si es .gz, descomprime por flujo sin saturar la memoria RAM
+            if url.endswith(".gz"):
+                flujo = gzip.GzipFile(fileobj=resp)
+            else:
+                flujo = resp
                 
-            cfg_canal = mapa_canales[orig_channel]
-            nuevo_cid = saxutils.escape(cfg_canal["nuevo_id"])
-            debe_traducir = cfg_canal.get("traducir", False)
-            usar_tmdb = cfg_canal.get("tmdb", False)
-            
-            start_raw = prog.get("start")
-            stop_raw = prog.get("stop")
-            if not start_raw or not stop_raw:
-                continue
-                
-            str_inicio = convertir_fecha_xmltv(start_raw, tz_forzada)
-            str_fin = convertir_fecha_xmltv(stop_raw, tz_forzada)
-            
-            title_el = prog.find("title")
-            sub_el = prog.find("sub-title")
-            desc_el = prog.find("desc")
-            cat_el = prog.find("category")
-            
-            titulo_txt = (title_el.text or "Sin título") if title_el is not None else "Sin título"
-            sub_txt = (sub_el.text or "") if sub_el is not None else ""
-            desc_txt = (desc_el.text or "") if desc_el is not None else ""
-            cat_txt = (cat_el.text or "") if cat_el is not None else ""
-            codigo_ep = extraer_codigo_episodio(prog)
-            
-            # 1. Enriquecer con TMDb (si está activado en el canal)
-            if usar_tmdb:
-                titulo_txt, sub_txt, codigo_ep, desc_txt = enriquecer_con_tmdb(
-                    titulo_txt, sub_txt, codigo_ep, desc_txt
-                )
-            
-            # 2. Traducir solo si aún queda texto en inglés y está activado
-            if debe_traducir:
-                titulo_txt = traducir_texto(titulo_txt, title_el.get("lang") if title_el is not None else None)
-                sub_txt = traducir_texto(sub_txt, sub_el.get("lang") if sub_el is not None else None)
-                desc_txt = traducir_texto(desc_txt, desc_el.get("lang") if desc_el is not None else None)
-                
-            titulo_final = construir_titulo(titulo_txt, sub_txt, codigo_ep)
-            
-            lineas.append(f'  <programme start="{str_inicio}" stop="{str_fin}" channel="{nuevo_cid}">')
-            lineas.append(f'    <title lang="es">{saxutils.escape(titulo_final)}</title>')
-            
-            if desc_txt:
-                lineas.append(f'    <desc lang="es">{saxutils.escape(desc_txt)}</desc>')
-            if cat_txt:
-                lineas.append(f'    <category lang="es">{saxutils.escape(cat_txt)}</category>')
-                
-            lineas.append('  </programme>')
-            contador += 1
-            
+            contador = 0
+            for evento, elem in ET.iterparse(flujo, events=("end",)):
+                if elem.tag == "programme":
+                    orig_channel = elem.get("channel")
+                    if orig_channel in mapa_canales:
+                        cfg_canal = mapa_canales[orig_channel]
+                        nuevo_cid = saxutils.escape(cfg_canal["nuevo_id"])
+                        debe_traducir = cfg_canal.get("traducir", False)
+                        usar_tmdb = cfg_canal.get("tmdb", False)
+                        
+                        start_raw = elem.get("start")
+                        stop_raw = elem.get("stop")
+                        if start_raw and stop_raw:
+                            str_inicio = convertir_fecha_xmltv(start_raw, tz_forzada)
+                            str_fin = convertir_fecha_xmltv(stop_raw, tz_forzada)
+                            
+                            title_el = elem.find("title")
+                            sub_el = elem.find("sub-title")
+                            desc_el = elem.find("desc")
+                            cat_el = elem.find("category")
+                            
+                            titulo_txt = (title_el.text or "Sin título") if title_el is not None else "Sin título"
+                            sub_txt = (sub_el.text or "") if sub_el is not None else ""
+                            desc_txt = (desc_el.text or "") if desc_el is not None else ""
+                            cat_txt = (cat_el.text or "") if cat_el is not None else ""
+                            codigo_ep = extraer_codigo_episodio(elem)
+                            
+                            if usar_tmdb:
+                                titulo_txt, sub_txt, codigo_ep, desc_txt = enriquecer_con_tmdb(
+                                    titulo_txt, sub_txt, codigo_ep, desc_txt
+                                )
+                            
+                            if debe_traducir:
+                                titulo_txt = traducir_texto(titulo_txt, title_el.get("lang") if title_el is not None else None)
+                                sub_txt = traducir_texto(sub_txt, sub_el.get("lang") if sub_el is not None else None)
+                                desc_txt = traducir_texto(desc_txt, desc_el.get("lang") if desc_el is not None else None)
+                                
+                            titulo_final = construir_titulo(titulo_txt, sub_txt, codigo_ep)
+                            
+                            lineas.append(f'  <programme start="{str_inicio}" stop="{str_fin}" channel="{nuevo_cid}">')
+                            lineas.append(f'    <title lang="es">{saxutils.escape(titulo_final)}</title>')
+                            
+                            if desc_txt:
+                                lineas.append(f'    <desc lang="es">{saxutils.escape(desc_txt)}</desc>')
+                            if cat_txt:
+                                lineas.append(f'    <category lang="es">{saxutils.escape(cat_txt)}</category>')
+                                
+                            lineas.append('  </programme>')
+                            contador += 1
+                    
+                    # Libera de la memoria cada programa ya leído
+                    elem.clear()
+                    
         print(f"OK XML externo: {nombre_f} ({contador} programas agregados)")
     except Exception as e:
         print(f"Error procesando fuente XML {nombre_f}: {e}")
