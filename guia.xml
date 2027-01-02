@@ -210,6 +210,18 @@
   <channel id="totalmusic00s">
     <display-name lang="es">Totalmusic 2000s</display-name>
   </channel>
+  <channel id="HBO.mx">
+    <display-name lang="es">HBO (Norte)</display-name>
+  </channel>
+  <channel id="HBO2.mx">
+    <display-name lang="es">HBO 2 (Norte)</display-name>
+  </channel>
+  <channel id="HBO.cl">
+    <display-name lang="es">HBO (Sur)</display-name>
+  </channel>
+  <channel id="HBO2.cl">
+    <display-name lang="es">HBO 2 (Sur)</display-name>
+  </channel>
   <programme start="20270102000000 -0300" stop="20270102020000 -0300" channel="hiperconectadostv.cl">
     <title lang="es">Tecnología en Hiperconectados</title>
     <desc lang="es">Señal televisiva chilena dedicada las 24 horas a la tecnología, la ciencia, los videojuegos y el entretenimiento digital, con análisis de tendencias, gadgets, entrevistas e innovación.</desc>
@@ -103905,5 +103917,497 @@
     <desc lang="es">Videos musicales: 2000s.</desc>
     <category lang="es">Música</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/channels/totalmusic-00s/branding/fallback-f8cc82428240.png" />
+  </programme>
+  <programme start="20261230212600 -0300" stop="20261230231600 -0300" channel="HBO.mx">
+    <title lang="es">El protector</title>
+    <desc lang="es">La brutal campaña de venganza de un hombre adquiere dimensiones nacionales cuando se descubre que es un antiguo agente de una poderosa organización clandestina conocida como "Los apicultores".</desc>
+  </programme>
+  <programme start="20261230231600 -0300" stop="20261231005800 -0300" channel="HBO.mx">
+    <title lang="es">Super Mario Galaxy: la película</title>
+    <desc lang="es">Luego de vencer a Bowser y salvar Brooklyn, Mario y amigos enfrentan una nueva amenaza: Wario, con Bowser Jr., conspira para dominar el mundo. Deben aliarse con Yoshi para detener a este dúo malvado.</desc>
+  </programme>
+  <programme start="20261231005800 -0300" stop="20261231031100 -0300" channel="HBO.mx">
+    <title lang="es">Michael</title>
+    <desc lang="es">Conoce la vida de Michael Jackson más allá de la música, recorriendo su trayectoria desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta su transformación en el artista más famoso del mundo.</desc>
+  </programme>
+  <programme start="20261231031100 -0300" stop="20261231045200 -0300" channel="HBO.mx">
+    <title lang="es">Breeder</title>
+    <desc lang="es">Una excéntrica criadora de caniches atrae a un estudiante universitario sin dinero a su remoto rancho con la promesa de financiación para su investigación. Pero, como pronto descubre, hay una trampa.</desc>
+  </programme>
+  <programme start="20261231045200 -0300" stop="20261231055400 -0300" channel="HBO.mx">
+    <title lang="es">Harry Potter: The Boy Who Lived</title>
+    <desc lang="es">Tras descubrir un mundo de magia, amistad y aventura, Harry Potter debe demostrar su valía frente al mago más tenebroso de todos.</desc>
+  </programme>
+  <programme start="20261231055400 -0300" stop="20261231070200 -0300" channel="HBO.mx">
+    <title lang="es">Harry Potter: The Sorting Hat</title>
+    <desc lang="es">Tras descubrir un mundo de magia, amistad y aventura, Harry Potter debe demostrar su valía frente al mago más tenebroso de todos.</desc>
+  </programme>
+  <programme start="20261231070200 -0300" stop="20261231090000 -0300" channel="HBO.mx">
+    <title lang="es">La legión del águila</title>
+    <desc lang="es">Veinte años después de la desaparición de la Novena Legión en 120 d.C, Marcus Aquila llega de Roma para resolver un misterio e intenta honrar la memoria de su padre encontrando el emblema de oro.</desc>
+  </programme>
+  <programme start="20261231090000 -0300" stop="20261231093300 -0300" channel="HBO.mx">
+    <title lang="es">En busca de Harry: el arte detrás de la magia: Documental</title>
+    <desc lang="es">Han pasado 25 años desde que el público recorrió por primera vez los pasillos de Hogwarts. Ahora, descubre al interior de la magnificencia y el meticuloso trabajo que hay detrás de la nueva serie de Harry Potter.</desc>
+  </programme>
+  <programme start="20261231093300 -0300" stop="20261231114900 -0300" channel="HBO.mx">
+    <title lang="es">Escarabajo azul</title>
+    <desc lang="es">Mientras busca su lugar en el mundo, Jaime Reyes encuentra biotecnología antigua que le otorga poderes impredecibles, cambiando su destino al convertirse en el superhéroe Blue Beetle.</desc>
+  </programme>
+  <programme start="20261231114900 -0300" stop="20261231134000 -0300" channel="HBO.mx">
+    <title lang="es">Gato con botas: el último deseo</title>
+    <desc lang="es">El Gato con botas agotó ocho de sus nueve vidas, aunque perdió la cuenta por el camino. Para recuperar esas vidas deberá adentrarse en el Bosque Negro y encontrar la mítica Estrella de los deseos en su mayor travesía hasta ahora.</desc>
+  </programme>
+  <programme start="20261231134000 -0300" stop="20261231152600 -0300" channel="HBO.mx">
+    <title lang="es">Anaconda</title>
+    <desc lang="es">Un grupo de amigos que se enfrentan a la crisis de la mediana edad, se disponen a rehacer su película favorita de juventud, pero cuando se adentran en la selva, las cosas se ponen feas.</desc>
+  </programme>
+  <programme start="20261231152600 -0300" stop="20261231173000 -0300" channel="HBO.mx">
+    <title lang="es">Asesino por casualidad</title>
+    <desc lang="es">Gary Johnson es el asesino profesional más buscado de Nueva Orleans. Cuando rompe el protocolo para ayudar a una mujer que intenta huir de un marido abusivo, se enamora de la mujer y coquetea con convertirse en un criminal.</desc>
+  </programme>
+  <programme start="20261231173000 -0300" stop="20261231193700 -0300" channel="HBO.mx">
+    <title lang="es">Jumanji: Bienvenidos a la jungla</title>
+    <desc lang="es">Cuatro adolescentes son absorbidos por un videojuego, en el que se convierten en avatares de personajes arquetípicos. Allí vivirán diferentes aventuras, al tiempo que buscan cómo salir de allí para volver a su mundo.</desc>
+  </programme>
+  <programme start="20261231193700 -0300" stop="20261231215700 -0300" channel="HBO.mx">
+    <title lang="es">Juego de ladrones 2</title>
+    <desc lang="es">Big Nick está buscando en Europa a Donnie, quien está envuelto en el peligroso mundo de los ladrones de diamantes y la infame mafia Panther, mientras planean un atraco masivo al mayor intercambio de diamantes del mundo.</desc>
+  </programme>
+  <programme start="20261231215700 -0300" stop="20261231235400 -0300" channel="HBO.mx">
+    <title lang="es">Evil Dead: en llamas</title>
+    <desc lang="es">Tras la pérdida de su esposo, una mujer busca consuelo con sus suegros en su aislada casa familiar. A medida que uno a uno se transforman en Deadites, descubre que los votos que hizo en vida perduran incluso en la muerte.</desc>
+  </programme>
+  <programme start="20261231235400 -0300" stop="20270101005800 -0300" channel="HBO.mx">
+    <title lang="es">Harry Potter: El niño que sobrevivió</title>
+    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una revelación asombrosa.</desc>
+  </programme>
+  <programme start="20270101005800 -0300" stop="20270101020400 -0300" channel="HBO.mx">
+    <title lang="es">Harry Potter: El sombrero seleccionador</title>
+    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry rápidamente se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
+  </programme>
+  <programme start="20270101020400 -0300" stop="20270101042200 -0300" channel="HBO.mx">
+    <title lang="es">Jurassic World: El renacer</title>
+    <desc lang="es">Cinco años después de Jurassic World: Dominion, nos aventuramos en una expedición en remotas regiones ecuatoriales para extraer ADN de tres criaturas prehistóricas. El objetivo de lograr un avance médico revolucionario será un desafío.</desc>
+  </programme>
+  <programme start="20270101042200 -0300" stop="20270101064100 -0300" channel="HBO.mx">
+    <title lang="es">Cumbres borrascosas</title>
+    <desc lang="es">La intensa y romántica relación entre Heathcliff y Catherine Earnshaw en los páramos del condado inglés de Yorkshire. Tras ser criados juntos, su romance se ve pronto frustrado por las barreras sociales.</desc>
+  </programme>
+  <programme start="20270101064100 -0300" stop="20270101090000 -0300" channel="HBO.mx">
+    <title lang="es">Capitán Phillips</title>
+    <desc lang="es">En el año 2009, en aguas internacionales a 145 millas de la costa de Somalia, el buque carguero "Maersk Alabama" es abordado y retenido por piratas somalíes, siendo el primer barco norteamericano secuestrado en los últimos doscientos años.</desc>
+  </programme>
+  <programme start="20270101090000 -0300" stop="20270101103500 -0300" channel="HBO.mx">
+    <title lang="es">Un verano infernal</title>
+    <desc lang="es">El monitor Jason Hochberg, de 24 años, llega al campamento Pineway pensando que su mayor problema es que se siente desconectado de sus compañeros adolescentes. Lo que no sabe es que un asesino enmascarado está al acecho.</desc>
+  </programme>
+  <programme start="20270101103500 -0300" stop="20270101121200 -0300" channel="HBO.mx">
+    <title lang="es">Jurassic Park III</title>
+    <desc lang="es">El Dr. Alan Grant y tres personas más se quedan atrapados en la isla Sorna, la segunda adquirida por InGen, la compañía dedicada a la clonación de dinosaurios. El grupo deberá enfrentar muchas bestias mientras buscan a un niño perdido.</desc>
+  </programme>
+  <programme start="20270101121200 -0300" stop="20270101144000 -0300" channel="HBO.mx">
+    <title lang="es">Spider-Man: Un nuevo día</title>
+    <desc lang="es">Tras el Día del Juicio Final, Peter Parker intenta centrarse en la universidad y abandonar a Spider-Man. Cuando una nueva amenaza pone en peligro a sus amigos, debe romper su promesa y volver al traje.</desc>
+  </programme>
+  <programme start="20270101144000 -0300" stop="20270101163300 -0300" channel="HBO.mx">
+    <title lang="es">Supergirl</title>
+    <desc lang="es">Cuando un adversario inesperado y despiadado ataca demasiado cerca de casa, Kara Zor-El, también conocida como Supergirl, une fuerzas a regañadientes con un compañero improbable en un épico viaje interestelar de venganza y justicia.</desc>
+  </programme>
+  <programme start="20270101163300 -0300" stop="20270101183300 -0300" channel="HBO.mx">
+    <title lang="es">Mortal Kombat II</title>
+    <desc lang="es">Los campeones favoritos se enfrentan entre sí en la batalla definitiva para derrotar el oscuro reinado de Shao Kahn, que amenaza la existencia misma del Reino de la Tierra y sus defensores.</desc>
+  </programme>
+  <programme start="20270101183300 -0300" stop="20270101204800 -0300" channel="HBO.mx">
+    <title lang="es">Michael</title>
+    <desc lang="es">Conoce la vida de Michael Jackson más allá de la música, recorriendo su trayectoria desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta su transformación en el artista más famoso del mundo.</desc>
+  </programme>
+  <programme start="20270101204800 -0300" stop="20270101231800 -0300" channel="HBO.mx">
+    <title lang="es">Spider-Man: Un nuevo día</title>
+    <desc lang="es">Tras el Día del Juicio Final, Peter Parker intenta centrarse en la universidad y abandonar a Spider-Man. Cuando una nueva amenaza pone en peligro a sus amigos, debe romper su promesa y volver al traje.</desc>
+  </programme>
+  <programme start="20270101231800 -0300" stop="20270102010200 -0300" channel="HBO.mx">
+    <title lang="es">El final de la Calle Oak</title>
+    <desc lang="es">La familia Platt se une para desenvolverse en su nuevo entorno después de que un evento cósmico traslada su barrio residencial a un lugar desconocido.</desc>
+  </programme>
+  <programme start="20270102010200 -0300" stop="20270102024100 -0300" channel="HBO.mx">
+    <title lang="es">Resident Evil</title>
+    <desc lang="es">En una historia completamente nueva, Bryan, un mensajero médico, se ve atrapado sin querer en una frenética carrera por sobrevivir mientras una fatídica y espeluznante noche se hunde en el caos a su alrededor.</desc>
+  </programme>
+  <programme start="20270102024100 -0300" stop="20270102043100 -0300" channel="HBO.mx">
+    <title lang="es">Five Nights at Freddy's 2</title>
+    <desc lang="es">Tras una vida inestable, Jeremy Fitzgerald encuentra trabajo como guardia en la nueva pizzería Freddy's Fazbear, pero al entrar descubre que no todo es lo que parece.</desc>
+  </programme>
+  <programme start="20270102043100 -0300" stop="20270102065100 -0300" channel="HBO.mx">
+    <title lang="es">La posesión de la momia</title>
+    <desc lang="es">La hija de un periodista desaparece en el desierto sin dejar rastro. Ocho años después, la familia, destrozada, se queda consternada cuando la niña regresa con ellos: lo que debería ser un reencuentro feliz se convierte en una pesadilla.</desc>
+  </programme>
+  <programme start="20270102065100 -0300" stop="20270102090000 -0300" channel="HBO.mx">
+    <title lang="es">M3GAN 2.0</title>
+    <desc lang="es">Dos años después del incidente M3GAN, Gemma revive su muñeca AI para enfrentar a Amelia, un robot militar creado por contratistas que robaron y utilizaron indebidamente la tecnología de M3GAN.</desc>
+  </programme>
+  <programme start="20270102090000 -0300" stop="20270102105900 -0300" channel="HBO.mx">
+    <title lang="es">Bajo el mismo techo</title>
+    <desc lang="es">Holly y Eric se conocieron en una cita a ciegas por sus amigos, Pedro y Allison, que están casados. Después de que Peter y Allison mueren en un accidente, se enteran de que han sido nombrados como los guardianes de su hija Sophie.</desc>
+  </programme>
+  <programme start="20270102105900 -0300" stop="20270102132500 -0300" channel="HBO.mx">
+    <title lang="es">Mujer Maravilla</title>
+    <desc lang="es">Diana es la princesa del Amazonas y una gran guerrera. Cuando descubre un conflicto bélico que amenaza con destruirlo todo, decide abandonar su hogar para pelear junto a los hombres. Pronto conocerá sus verdaderos poderes.</desc>
+  </programme>
+  <programme start="20270102132500 -0300" stop="20270102135600 -0300" channel="HBO.mx">
+    <title lang="es">En busca de Harry: el arte detrás de la magia: Documental</title>
+    <desc lang="es">Han pasado 25 años desde que el público recorrió por primera vez los pasillos de Hogwarts. Ahora, descubre al interior de la magnificencia y el meticuloso trabajo que hay detrás de la nueva serie de Harry Potter.</desc>
+  </programme>
+  <programme start="20270102135600 -0300" stop="20270102145900 -0300" channel="HBO.mx">
+    <title lang="es">Harry Potter: El niño que sobrevivió</title>
+    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una revelación asombrosa.</desc>
+  </programme>
+  <programme start="20270102145900 -0300" stop="20270102160600 -0300" channel="HBO.mx">
+    <title lang="es">Harry Potter: El sombrero seleccionador</title>
+    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry rápidamente se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
+  </programme>
+  <programme start="20270102160600 -0300" stop="20270102174800 -0300" channel="HBO.mx">
+    <title lang="es">Super Mario Galaxy: la película</title>
+    <desc lang="es">Luego de vencer a Bowser y salvar Brooklyn, Mario y amigos enfrentan una nueva amenaza: Wario, con Bowser Jr., conspira para dominar el mundo. Deben aliarse con Yoshi para detener a este dúo malvado.</desc>
+  </programme>
+  <programme start="20270102174800 -0300" stop="20270102193600 -0300" channel="HBO.mx">
+    <title lang="es">El rascacielos</title>
+    <desc lang="es">Will, un ex rescatista de rehenes, se dedica a evaluar la seguridad de los rascacielos. Su osadía se verá puesta a prueba cuando deba infiltrarse en un edificio en llamas para salvar a su familia, retenida por un grupo de criminales.</desc>
+  </programme>
+  <programme start="20270102193600 -0300" stop="20270102212800 -0300" channel="HBO.mx">
+    <title lang="es">Noche del demonio: están entre nosotros</title>
+    <desc lang="es">Demonios de The Further descubren el poder de una madre y hacen de nuestro mundo su patio de juegos.</desc>
+  </programme>
+  <programme start="20270102212800 -0300" stop="20270102231200 -0300" channel="HBO.mx">
+    <title lang="es">Una película de Minecraft</title>
+    <desc lang="es">Cuatro inadaptados son absorbidos de repente por un misterioso portal hacia el Supramundo: un extraño y cúbico país de las maravillas que vive gracias a la imaginación.</desc>
+  </programme>
+  <programme start="20270102231200 -0300" stop="20270103005900 -0300" channel="HBO.mx">
+    <title lang="es">Super Mario Galaxy: la película</title>
+    <desc lang="es">Luego de vencer a Bowser y salvar Brooklyn, Mario y amigos enfrentan una nueva amenaza: Wario, con Bowser Jr., conspira para dominar el mundo. Deben aliarse con Yoshi para detener a este dúo malvado.</desc>
+  </programme>
+  <programme start="20270103005900 -0300" stop="20270103023500 -0300" channel="HBO.mx">
+    <title lang="es">Minions &amp; Monstruos</title>
+    <desc lang="es">Los Minions emprenden un viaje para encontrar criaturas aterradoras para que aparezcan en su película de monstruos.</desc>
+  </programme>
+  <programme start="20270103023500 -0300" stop="20270103044900 -0300" channel="HBO.mx">
+    <title lang="es">Cómo entrenar a tu dragón</title>
+    <desc lang="es">Un joven vikingo aspira a cazar dragones, pero se convierte inesperadamente en amigo de un joven dragón.</desc>
+  </programme>
+  <programme start="20270103044900 -0300" stop="20270103070700 -0300" channel="HBO.mx">
+    <title lang="es">Moonfall</title>
+    <desc lang="es">Tras ser golpeada por un asteroide, la Luna ha salido de su órbita y se dirige hacia la Tierra; hecho que podría provocar la posible desaparición del planeta.</desc>
+  </programme>
+  <programme start="20261230210200 -0300" stop="20261230224800 -0300" channel="HBO2.mx">
+    <title lang="es">El final de la Calle Oak</title>
+    <desc lang="es">La familia Platt se une para desenvolverse en su nuevo entorno después de que un evento cósmico traslada su barrio residencial a un lugar desconocido.</desc>
+  </programme>
+  <programme start="20261230224800 -0300" stop="20261231010000 -0300" channel="HBO2.mx">
+    <title lang="es">Cómo entrenar a tu dragón</title>
+    <desc lang="es">Un joven vikingo aspira a cazar dragones, pero se convierte inesperadamente en amigo de un joven dragón.</desc>
+  </programme>
+  <programme start="20261231010000 -0300" stop="20261231020400 -0300" channel="HBO2.mx">
+    <title lang="es">Harry Potter: The Boy Who Lived</title>
+    <desc lang="es">Tras descubrir un mundo de magia, amistad y aventura, Harry Potter debe demostrar su valía frente al mago más tenebroso de todos.</desc>
+  </programme>
+  <programme start="20261231020400 -0300" stop="20261231030900 -0300" channel="HBO2.mx">
+    <title lang="es">Harry Potter: The Sorting Hat</title>
+    <desc lang="es">Tras descubrir un mundo de magia, amistad y aventura, Harry Potter debe demostrar su valía frente al mago más tenebroso de todos.</desc>
+  </programme>
+  <programme start="20261231030900 -0300" stop="20261231044900 -0300" channel="HBO2.mx">
+    <title lang="es">Resident Evil</title>
+    <desc lang="es">En una historia completamente nueva, Bryan, un mensajero médico, se ve atrapado sin querer en una frenética carrera por sobrevivir mientras una fatídica y espeluznante noche se hunde en el caos a su alrededor.</desc>
+  </programme>
+  <programme start="20261231044900 -0300" stop="20261231064800 -0300" channel="HBO2.mx">
+    <title lang="es">RocknRolla</title>
+    <desc lang="es">Uri es un gángster ruso que llega a Londres en busca de Lenny, el jefe de la mafia local, para pedirle ayuda. Pero con tantos millones, toda la delincuencia londinense deseará participar para hacer su fortuna.</desc>
+  </programme>
+  <programme start="20261231064800 -0300" stop="20261231090000 -0300" channel="HBO2.mx">
+    <title lang="es">Pequeños detalles</title>
+    <desc lang="es">El alguacil Joe Deacon es enviado a Los Ángeles para lo que debería haber sido una tarea rápida de recopilación de pruebas. En cambio, se ve envuelto en la búsqueda de un asesino en serie que aterroriza a la ciudad.</desc>
+  </programme>
+  <programme start="20261231090000 -0300" stop="20261231103300 -0300" channel="HBO2.mx">
+    <title lang="es">Tierra de zombies</title>
+    <desc lang="es">En un mundo dominado por Zombies, dos hombres han encontrado la forma de sobrevivir. Columbus es un joven que se encuentra aterrorizado por la situación; pero cuando te juegas ser comido, el miedo puede mantenerte vivo.</desc>
+  </programme>
+  <programme start="20261231103300 -0300" stop="20261231130300 -0300" channel="HBO2.mx">
+    <title lang="es">Aquaman</title>
+    <desc lang="es">Cuenta la historia del origen de Arthur Curry, mitad humano y mitad atlante, quien emprende la aventura de su vida; una que lo obligará a enfrentarse a quien realmente es y también lo ayudará a descubrir si es merecedero del trono.</desc>
+  </programme>
+  <programme start="20261231130300 -0300" stop="20261231151300 -0300" channel="HBO2.mx">
+    <title lang="es">Aquaman y el reino perdido</title>
+    <desc lang="es">Black Manta busca vengarse de Aquaman por la muerte de su padre. Al ejercer el poder del Tridente Negro, se convierte en un enemigo formidable. Para defender la Atlántida, Aquaman forja una alianza con su hermano encarcelado.</desc>
+  </programme>
+  <programme start="20261231151300 -0300" stop="20261231165700 -0300" channel="HBO2.mx">
+    <title lang="es">Super Mario Galaxy: la película</title>
+    <desc lang="es">Luego de vencer a Bowser y salvar Brooklyn, Mario y amigos enfrentan una nueva amenaza: Wario, con Bowser Jr., conspira para dominar el mundo. Deben aliarse con Yoshi para detener a este dúo malvado.</desc>
+  </programme>
+  <programme start="20261231165700 -0300" stop="20261231180100 -0300" channel="HBO2.mx">
+    <title lang="es">Harry Potter: El niño que sobrevivió</title>
+    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una revelación asombrosa.</desc>
+  </programme>
+  <programme start="20261231180100 -0300" stop="20261231190600 -0300" channel="HBO2.mx">
+    <title lang="es">Harry Potter: El sombrero seleccionador</title>
+    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry rápidamente se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
+  </programme>
+  <programme start="20261231190600 -0300" stop="20261231205900 -0300" channel="HBO2.mx">
+    <title lang="es">Supergirl</title>
+    <desc lang="es">Cuando un adversario inesperado y despiadado ataca demasiado cerca de casa, Kara Zor-El, también conocida como Supergirl, une fuerzas a regañadientes con un compañero improbable en un épico viaje interestelar de venganza y justicia.</desc>
+  </programme>
+  <programme start="20261231205900 -0300" stop="20261231231400 -0300" channel="HBO2.mx">
+    <title lang="es">Hechizo de amor: La magia continúa</title>
+    <desc lang="es">Durante siglos, una familia de brujas lleva la condena de no tener amor. En su intento por romper el hechizo, las mujeres enfrentan oscuros secretos y ofrecen sacrificios unas por otras.</desc>
+  </programme>
+  <programme start="20261231231400 -0300" stop="20270101010000 -0300" channel="HBO2.mx">
+    <title lang="es">Una película de Minecraft</title>
+    <desc lang="es">Cuatro inadaptados son absorbidos de repente por un misterioso portal hacia el Supramundo: un extraño y cúbico país de las maravillas que vive gracias a la imaginación.</desc>
+  </programme>
+  <programme start="20270101010000 -0300" stop="20270101024600 -0300" channel="HBO2.mx">
+    <title lang="es">Super Mario Galaxy: la película</title>
+    <desc lang="es">Luego de vencer a Bowser y salvar Brooklyn, Mario y amigos enfrentan una nueva amenaza: Wario, con Bowser Jr., conspira para dominar el mundo. Deben aliarse con Yoshi para detener a este dúo malvado.</desc>
+  </programme>
+  <programme start="20270101024600 -0300" stop="20270101050600 -0300" channel="HBO2.mx">
+    <title lang="es">Expediente Warren: El último rito</title>
+    <desc lang="es">Dos investigadores paranormales intentan expulsar a un demonio de una casa, en un caso que pone a prueba su experiencia. La pareja se ve obligada a enfrentar sus mayores miedos en una batalla final contra aterradoras fuerzas malignas.</desc>
+  </programme>
+  <programme start="20270101050600 -0300" stop="20270101070000 -0300" channel="HBO2.mx">
+    <title lang="es">Rápido y furioso</title>
+    <desc lang="es">Para investigar una serie de robos, un policía de Los Angeles se introduce en el mundo de las carreras clandestinas de autos. Pero su vida peligra cuando su verdadera identidad es sospechada.</desc>
+  </programme>
+  <programme start="20270101070000 -0300" stop="20270101090000 -0300" channel="HBO2.mx">
+    <title lang="es">Terremoto: la falla de San Andrés</title>
+    <desc lang="es">La falla de San Andrés acaba cediendo ante las temibles fuerzas telúricas y desencadena un terremoto de magnitud nueve en California. Ray y su ex esposa Emma viajarán a San Francisco para salvar a su única hija, Blake.</desc>
+  </programme>
+  <programme start="20270101090000 -0300" stop="20270101105800 -0300" channel="HBO2.mx">
+    <title lang="es">Terremoto: la falla de San Andrés</title>
+    <desc lang="es">La falla de San Andrés acaba cediendo ante las temibles fuerzas telúricas y desencadena un terremoto de magnitud nueve en California. Ray y su ex esposa Emma viajarán a San Francisco para salvar a su única hija, Blake.</desc>
+  </programme>
+  <programme start="20270101105800 -0300" stop="20270101130800 -0300" channel="HBO2.mx">
+    <title lang="es">Cómo entrenar a tu dragón</title>
+    <desc lang="es">Un joven vikingo aspira a cazar dragones, pero se convierte inesperadamente en amigo de un joven dragón.</desc>
+  </programme>
+  <programme start="20270101130800 -0300" stop="20270101141200 -0300" channel="HBO2.mx">
+    <title lang="es">Harry Potter: El niño que sobrevivió</title>
+    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una revelación asombrosa.</desc>
+  </programme>
+  <programme start="20270101141200 -0300" stop="20270101151700 -0300" channel="HBO2.mx">
+    <title lang="es">Harry Potter: El sombrero seleccionador</title>
+    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry rápidamente se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
+  </programme>
+  <programme start="20270101151700 -0300" stop="20270101170200 -0300" channel="HBO2.mx">
+    <title lang="es">Cuando papá está a cargo</title>
+    <desc lang="es">Una supermamá consigue un lucrativo contrato laboral y cambia los papeles con su marido, que es el sostén de la familia. Él lucha por adaptarse como padre que se queda en casa con sus tres hijas.</desc>
+  </programme>
+  <programme start="20270101170200 -0300" stop="20270101191700 -0300" channel="HBO2.mx">
+    <title lang="es">Superman</title>
+    <desc lang="es">En un mundo cínico que ha perdido la fe en la bondad, Superman lucha por reconciliar su herencia kryptoniana con su crianza humana en Smallville como Clark Kent.</desc>
+  </programme>
+  <programme start="20270101191700 -0300" stop="20270101211300 -0300" channel="HBO2.mx">
+    <title lang="es">Destino final: Lazos de sangre</title>
+    <desc lang="es">Una adolescente tiene pesadillas sobre el derrumbe de una torre en la década de 1960. Descubre que estas pesadillas son una premonición que heredó de su abuela. Esta predijo el derrumbe del edificio y salvó a un grupo de personas.</desc>
+  </programme>
+  <programme start="20270101211300 -0300" stop="20270101230700 -0300" channel="HBO2.mx">
+    <title lang="es">Noche del demonio: están entre nosotros</title>
+    <desc lang="es">Demonios de The Further descubren el poder de una madre y hacen de nuestro mundo su patio de juegos.</desc>
+  </programme>
+  <programme start="20270101230700 -0300" stop="20270102010000 -0300" channel="HBO2.mx">
+    <title lang="es">El protector</title>
+    <desc lang="es">La brutal campaña de venganza de un hombre adquiere dimensiones nacionales cuando se descubre que es un antiguo agente de una poderosa organización clandestina conocida como "Los apicultores".</desc>
+  </programme>
+  <programme start="20270102010000 -0300" stop="20270102031500 -0300" channel="HBO2.mx">
+    <title lang="es">Superman</title>
+    <desc lang="es">En un mundo cínico que ha perdido la fe en la bondad, Superman lucha por reconciliar su herencia kryptoniana con su crianza humana en Smallville como Clark Kent.</desc>
+  </programme>
+  <programme start="20270102031500 -0300" stop="20270102041900 -0300" channel="HBO2.mx">
+    <title lang="es">Harry Potter: El niño que sobrevivió</title>
+    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una revelación asombrosa.</desc>
+  </programme>
+  <programme start="20270102041900 -0300" stop="20270102052300 -0300" channel="HBO2.mx">
+    <title lang="es">Harry Potter: El sombrero seleccionador</title>
+    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry rápidamente se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
+  </programme>
+  <programme start="20270102052300 -0300" stop="20270102072900 -0300" channel="HBO2.mx">
+    <title lang="es">Tornados</title>
+    <desc lang="es">Kate, una ex cazadora de tormentas, Tyler Owens y su estridente equipo se hallan en medio de múltiples sistemas de tormentas que convergen sobre el centro de Oklahoma y los obligarán a luchar por sus vidas.</desc>
+  </programme>
+  <programme start="20270102072900 -0300" stop="20270102090000 -0300" channel="HBO2.mx">
+    <title lang="es">Inmaculada</title>
+    <desc lang="es">Cecilia, una joven recién llegada de EE.UU., ingresa como novicia en un convento. Un día descubre que a pesar de ser virgen está embarazada, y lo que en principio parece un milagro pronto se devela como un siniestro secreto.</desc>
+  </programme>
+  <programme start="20270102090000 -0300" stop="20270102111800 -0300" channel="HBO2.mx">
+    <title lang="es">La momia regresa</title>
+    <desc lang="es">Regresa la momia de Imhotep, y en esta ocasión su poder destructivo se enfrenta a otra fuerza del mal: el Rey Escorpión. Rich y Evie emprenderán una frenética carrera para salvar al mundo y a su hijo.</desc>
+  </programme>
+  <programme start="20270102111800 -0300" stop="20270102132700 -0300" channel="HBO2.mx">
+    <title lang="es">Jumanji: Bienvenidos a la jungla</title>
+    <desc lang="es">Cuatro adolescentes son absorbidos por un videojuego, en el que se convierten en avatares de personajes arquetípicos. Allí vivirán diferentes aventuras, al tiempo que buscan cómo salir de allí para volver a su mundo.</desc>
+  </programme>
+  <programme start="20270102132700 -0300" stop="20270102155900 -0300" channel="HBO2.mx">
+    <title lang="es">El hombre de acero</title>
+    <desc lang="es">Transportado a la Tierra hace años desde Krypton, Clark ha crecido en una granja de Kansas. Criado con los valores de sus padres adoptivos, descubre que tiene grandes poderes que le exigirán grandes responsabilidades.</desc>
+  </programme>
+  <programme start="20270102155900 -0300" stop="20270102180600 -0300" channel="HBO2.mx">
+    <title lang="es">El justiciero 2</title>
+    <desc lang="es">Robert McCall se entera de que una de sus amigas, Susan, ha sido asesinada. McCall decide volver a sus viejos métodos y buscar, encontrar y castigar a los perpetradores.</desc>
+  </programme>
+  <programme start="20270102180600 -0300" stop="20270102204800 -0300" channel="HBO2.mx">
+    <title lang="es">Batman: El caballero de la noche</title>
+    <desc lang="es">Con la ayuda del teniente Jim Gordon y el Fiscal del Distrito Harvey Dent, Batman tiene como objetivo destruir el crimen organizado en Ciudad Gótica. Ahora es el momento de enfrentar a la nueva mente criminal conocida como Joker.</desc>
+  </programme>
+  <programme start="20270102204800 -0300" stop="20270102231600 -0300" channel="HBO2.mx">
+    <title lang="es">Pecadores</title>
+    <desc lang="es">Dos hermanos gemelos regresan a su pueblo natal para empezar de nuevo, solo para descubrir que un mal aún mayor les espera para darles la bienvenida.</desc>
+  </programme>
+  <programme start="20270102231600 -0300" stop="20270103010000 -0300" channel="HBO2.mx">
+    <title lang="es">Resident Evil</title>
+    <desc lang="es">En una historia completamente nueva, Bryan, un mensajero médico, se ve atrapado sin querer en una frenética carrera por sobrevivir mientras una fatídica y espeluznante noche se hunde en el caos a su alrededor.</desc>
+  </programme>
+  <programme start="20270103010000 -0300" stop="20270103040800 -0300" channel="HBO2.mx">
+    <title lang="es">Oppenheimer</title>
+    <desc lang="es">Oppenheimer sumerge al público en la mente del físico J. Robert Oppenheimer, cuyo trabajo en el Proyecto Manhattan creó la la primera bomba atómica.</desc>
+  </programme>
+  <programme start="20270103040800 -0300" stop="20270103055800 -0300" channel="HBO2.mx">
+    <title lang="es">El teléfono negro</title>
+    <desc lang="es">Después de ser secuestrado por un asesino de niños y encerrado en un sótano a prueba de sonido, un chico de trece años comienza a recibir llamadas desde un teléfono desconectado de las víctimas anteriores del asesino.</desc>
+  </programme>
+  <programme start="20270103055800 -0300" stop="20270103071900 -0300" channel="HBO2.mx">
+    <title lang="es">Juega o muere</title>
+    <desc lang="es">Tres hermanos develan secretos de una presencia diabólica. Jo, el más joven, es atraído por el arma del demonio, e incita a los demás a jugar al juego del diablo. Pero Marcus -el mayor- es poseído.</desc>
+  </programme>
+  <programme start="20261231230300 -0300" stop="20270101000700 -0300" channel="HBO.cl">
+    <title lang="es">Harry Potter: El Sombrero Seleccionador • T01E02</title>
+    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry rápidamente se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
+  </programme>
+  <programme start="20270101000700 -0300" stop="20270101030400 -0300" channel="HBO.cl">
+    <title lang="es">Batman</title>
+    <desc lang="es">Después de dos años acechando por las calles de la ciudad como Batman, e infundiendo miedo en las mentes perversas de los criminales, Bruce Wayne está sumido en las profundidades de las sombras de Gotham City.</desc>
+  </programme>
+  <programme start="20270101030400 -0300" stop="20270101045700 -0300" channel="HBO.cl">
+    <title lang="es">Sé lo que hicieron el verano pasado</title>
+    <desc lang="es">Cuando cinco amigos provocan un accidente mortal de coche, ocultan su implicación y hacen un pacto para guardar el secreto. Un año después, su pasado vuelve para atormentarlos y enfrentarlos a la verdad.</desc>
+  </programme>
+  <programme start="20270101045700 -0300" stop="20270101060000 -0300" channel="HBO.cl">
+    <title lang="es">Nikki Glasser: algún día morirás</title>
+    <desc lang="es">En un programa especial, Nikki Glaser se sumerge en las razones por las que no quiere tener hijos, la dura realidad del envejecimiento, sus fantasías sexuales y sus planes para la muerte, todo ello con su estilo de comedia y honstidad.</desc>
+  </programme>
+  <programme start="20270101060000 -0300" stop="20270101083900 -0300" channel="HBO.cl">
+    <title lang="es">Batman: El caballero de la noche</title>
+    <desc lang="es">Con la ayuda del teniente Jim Gordon y el Fiscal del Distrito Harvey Dent, Batman tiene como objetivo destruir el crimen organizado en Ciudad Gótica. Ahora es el momento de enfrentar a la nueva mente criminal conocida como Joker.</desc>
+  </programme>
+  <programme start="20270101083900 -0300" stop="20270101111200 -0300" channel="HBO.cl">
+    <title lang="es">Spider-Man: Un nuevo día</title>
+    <desc lang="es">Tras el Día del Juicio Final, Peter Parker intenta centrarse en la universidad y abandonar a Spider-Man. Cuando una nueva amenaza pone en peligro a sus amigos, debe romper su promesa y volver al traje.</desc>
+  </programme>
+  <programme start="20270101111200 -0300" stop="20270101130800 -0300" channel="HBO.cl">
+    <title lang="es">Supergirl</title>
+    <desc lang="es">Cuando un adversario inesperado y despiadado ataca demasiado cerca de casa, Kara Zor-El, también conocida como Supergirl, une fuerzas a regañadientes con un compañero improbable en un épico viaje interestelar de venganza y justicia.</desc>
+  </programme>
+  <programme start="20270101130800 -0300" stop="20270101145000 -0300" channel="HBO.cl">
+    <title lang="es">Resident Evil</title>
+    <desc lang="es">En una historia completamente nueva, Bryan, un mensajero médico, se ve atrapado sin querer en una frenética carrera por sobrevivir mientras una fatídica y espeluznante noche se hunde en el caos a su alrededor.</desc>
+  </programme>
+  <programme start="20270101145000 -0300" stop="20270101171200 -0300" channel="HBO.cl">
+    <title lang="es">Jurassic World: El renacer</title>
+    <desc lang="es">Cinco años después de Jurassic World: Dominion, nos aventuramos en una expedición en remotas regiones ecuatoriales para extraer ADN de tres criaturas prehistóricas. El objetivo de lograr un avance médico revolucionario será un desafío.</desc>
+  </programme>
+  <programme start="20270101171200 -0300" stop="20270101192700 -0300" channel="HBO.cl">
+    <title lang="es">Michael</title>
+    <desc lang="es">Conoce la vida de Michael Jackson más allá de la música, recorriendo su trayectoria desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta su transformación en el artista más famoso del mundo.</desc>
+  </programme>
+  <programme start="20270101192700 -0300" stop="20270101215900 -0300" channel="HBO.cl">
+    <title lang="es">Spider-Man: Un nuevo día</title>
+    <desc lang="es">Tras el Día del Juicio Final, Peter Parker intenta centrarse en la universidad y abandonar a Spider-Man. Cuando una nueva amenaza pone en peligro a sus amigos, debe romper su promesa y volver al traje.</desc>
+  </programme>
+  <programme start="20270101215900 -0300" stop="20270101234100 -0300" channel="HBO.cl">
+    <title lang="es">Resident Evil</title>
+    <desc lang="es">En una historia completamente nueva, Bryan, un mensajero médico, se ve atrapado sin querer en una frenética carrera por sobrevivir mientras una fatídica y espeluznante noche se hunde en el caos a su alrededor.</desc>
+  </programme>
+  <programme start="20270101234100 -0300" stop="20270102234100 -0300" channel="HBO.cl">
+    <title lang="es">Jurassic World: El renacer</title>
+    <desc lang="es">Cinco años después de Jurassic World: Dominion, nos aventuramos en una expedición en remotas regiones ecuatoriales para extraer ADN de tres criaturas prehistóricas. El objetivo de lograr un avance médico revolucionario será un desafío.</desc>
+  </programme>
+  <programme start="20270102234100 -0300" stop="20270103020300 -0300" channel="HBO.cl">
+    <title lang="es">Jurassic World: El renacer</title>
+    <desc lang="es">Cinco años después de Jurassic World: Dominion, nos aventuramos en una expedición en remotas regiones ecuatoriales para extraer ADN de tres criaturas prehistóricas. El objetivo de lograr un avance médico revolucionario será un desafío.</desc>
+  </programme>
+  <programme start="20270103020300 -0300" stop="20270103035900 -0300" channel="HBO.cl">
+    <title lang="es">Evil Dead: en llamas</title>
+    <desc lang="es">Tras la pérdida de su esposo, una mujer busca consuelo con sus suegros en su aislada casa familiar. A medida que uno a uno se transforman en Deadites, descubre que los votos que hizo en vida perduran incluso en la muerte.</desc>
+  </programme>
+  <programme start="20270103035900 -0300" stop="20270103060000 -0300" channel="HBO.cl">
+    <title lang="es">Venom</title>
+    <desc lang="es">Eddie Brock lleva tiempo intentando desenmascarar al famoso genio científico Carlton Drake. Al investigar uno de los experimentos, el ente alienígena Venom se fusiona con el cuerpo de Eddie, y adquiere nuevos e increíbles superpoderes.</desc>
+  </programme>
+  <programme start="20261231233500 -0300" stop="20270101012000 -0300" channel="HBO2.cl">
+    <title lang="es">Llaman a la puerta</title>
+    <desc lang="es">Durante unas vacaciones en una cabaña en un bosque alejada de todo, una niña y sus padres se convierten en rehenes de cuatro desconocidos armados que obligan a la familia a tomar una decisión imposible para evitar el apocalipsis.</desc>
+  </programme>
+  <programme start="20270101012000 -0300" stop="20270101032500 -0300" channel="HBO2.cl">
+    <title lang="es">M3GAN 2.0</title>
+    <desc lang="es">Dos años después del incidente M3GAN, Gemma revive su muñeca AI para enfrentar a Amelia, un robot militar creado por contratistas que robaron y utilizaron indebidamente la tecnología de M3GAN.</desc>
+  </programme>
+  <programme start="20270101032500 -0300" stop="20270101060000 -0300" channel="HBO2.cl">
+    <title lang="es">Tenet</title>
+    <desc lang="es">Armado con tan solo una palabra, Tenet, un agente de la CIA sin nombre deberá pelear por la supervivencia del mundo entero en una misión que le lleva a viajar a través del oscuro mundo del espionaje internacional.</desc>
+  </programme>
+  <programme start="20270101060000 -0300" stop="20270101082700 -0300" channel="HBO2.cl">
+    <title lang="es">Mujer Maravilla</title>
+    <desc lang="es">Diana es la princesa del Amazonas y una gran guerrera. Cuando descubre un conflicto bélico que amenaza con destruirlo todo, decide abandonar su hogar para pelear junto a los hombres. Pronto conocerá sus verdaderos poderes.</desc>
+  </programme>
+  <programme start="20270101082700 -0300" stop="20270101101100 -0300" channel="HBO2.cl">
+    <title lang="es">Cuando papá está a cargo</title>
+    <desc lang="es">Una supermamá consigue un lucrativo contrato laboral y cambia los papeles con su marido, que es el sostén de la familia. Él lucha por adaptarse como padre que se queda en casa con sus tres hijas.</desc>
+  </programme>
+  <programme start="20270101101100 -0300" stop="20270101111600 -0300" channel="HBO2.cl">
+    <title lang="es">Harry Potter: El niño que sobrevivió • T01E01</title>
+    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una revelación asombrosa.</desc>
+  </programme>
+  <programme start="20270101111600 -0300" stop="20270101122100 -0300" channel="HBO2.cl">
+    <title lang="es">Harry Potter: El Sombrero Seleccionador • T01E02</title>
+    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry rápidamente se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
+  </programme>
+  <programme start="20270101122100 -0300" stop="20270101143000 -0300" channel="HBO2.cl">
+    <title lang="es">Cómo entrenar a tu dragón</title>
+    <desc lang="es">Un joven vikingo aspira a cazar dragones, pero se convierte inesperadamente en amigo de un joven dragón.</desc>
+  </programme>
+  <programme start="20270101143000 -0300" stop="20270101161300 -0300" channel="HBO2.cl">
+    <title lang="es">Super Mario Galaxy: la película</title>
+    <desc lang="es">Luego de vencer a Bowser y salvar Brooklyn, Mario y amigos enfrentan una nueva amenaza: Wario, con Bowser Jr., conspira para dominar el mundo. Deben aliarse con Yoshi para detener a este dúo malvado.</desc>
+  </programme>
+  <programme start="20270101161300 -0300" stop="20270101175600 -0300" channel="HBO2.cl">
+    <title lang="es">El final de la Calle Oak</title>
+    <desc lang="es">La familia Platt se une para desenvolverse en su nuevo entorno después de que un evento cósmico traslada su barrio residencial a un lugar desconocido.</desc>
+  </programme>
+  <programme start="20270101175600 -0300" stop="20270101201100 -0300" channel="HBO2.cl">
+    <title lang="es">Hechizo de amor: La magia continúa</title>
+    <desc lang="es">Durante siglos, una familia de brujas lleva la condena de no tener amor. En su intento por romper el hechizo, las mujeres enfrentan oscuros secretos y ofrecen sacrificios unas por otras.</desc>
+  </programme>
+  <programme start="20270101201100 -0300" stop="20270101220000 -0300" channel="HBO2.cl">
+    <title lang="es">Noche del demonio: están entre nosotros</title>
+    <desc lang="es">Demonios de The Further descubren el poder de una madre y hacen de nuestro mundo su patio de juegos.</desc>
+  </programme>
+  <programme start="20270101220000 -0300" stop="20270102220000 -0300" channel="HBO2.cl">
+    <title lang="es">La posesión de la momia</title>
+    <desc lang="es">La hija de un periodista desaparece en el desierto sin dejar rastro. Ocho años después, la familia, destrozada, se queda consternada cuando la niña regresa con ellos: lo que debería ser un reencuentro feliz se convierte en una pesadilla.</desc>
+  </programme>
+  <programme start="20270102220000 -0300" stop="20270103001900 -0300" channel="HBO2.cl">
+    <title lang="es">La posesión de la momia</title>
+    <desc lang="es">La hija de un periodista desaparece en el desierto sin dejar rastro. Ocho años después, la familia, destrozada, se queda consternada cuando la niña regresa con ellos: lo que debería ser un reencuentro feliz se convierte en una pesadilla.</desc>
+  </programme>
+  <programme start="20270103001900 -0300" stop="20270103012400 -0300" channel="HBO2.cl">
+    <title lang="es">Harry Potter: El niño que sobrevivió • T01E01</title>
+    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una revelación asombrosa.</desc>
+  </programme>
+  <programme start="20270103012400 -0300" stop="20270103022900 -0300" channel="HBO2.cl">
+    <title lang="es">Harry Potter: El Sombrero Seleccionador • T01E02</title>
+    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry rápidamente se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
+  </programme>
+  <programme start="20270103022900 -0300" stop="20270103041200 -0300" channel="HBO2.cl">
+    <title lang="es">Super Mario Galaxy: la película</title>
+    <desc lang="es">Luego de vencer a Bowser y salvar Brooklyn, Mario y amigos enfrentan una nueva amenaza: Wario, con Bowser Jr., conspira para dominar el mundo. Deben aliarse con Yoshi para detener a este dúo malvado.</desc>
+  </programme>
+  <programme start="20270103041200 -0300" stop="20270103060000 -0300" channel="HBO2.cl">
+    <title lang="es">Five Nights at Freddy's 2</title>
+    <desc lang="es">Tras una vida inestable, Jeremy Fitzgerald encuentra trabajo como guardia en la nueva pizzería Freddy's Fazbear, pero al entrar descubre que no todo es lo que parece.</desc>
   </programme>
 </tv>
