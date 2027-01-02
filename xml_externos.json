@@ -5,25 +5,25 @@
     "tz_forzada": null,
     "canales": {
       "HBO.mx": {
-        "nuevo_id": "HBO.mx",
+        "nuevo_id": "mi.HBO.mx",
         "nombre": "HBO (Norte)",
         "traducir": false,
         "tmdb": true
       },
       "HBO2.mx": {
-        "nuevo_id": "HBO2.mx",
+        "nuevo_id": "mi.HBO2.mx",
         "nombre": "HBO 2 (Norte)",
         "traducir": false,
         "tmdb": true
       },
       "HBOMundi.mx": {
-        "nuevo_id": "HBOMundi.cl",
+        "nuevo_id": "mi.HBOMundi.cl",
         "nombre": "HBO Mundi",
         "traducir": false,
         "tmdb": true
       },
       "HBOXtreme.mx": {
-        "nuevo_id": "HBOXtreme.cl",
+        "nuevo_id": "mi.HBOXtreme.cl",
         "nombre": "HBO Pop",
         "traducir": false,
         "tmdb": true
@@ -36,37 +36,37 @@
     "tz_forzada": null,
     "canales": {
       "HBO.cl": {
-        "nuevo_id": "HBO.cl",
+        "nuevo_id": "mi.HBO.cl",
         "nombre": "HBO (Sur)",
         "traducir": false,
         "tmdb": true
       },
       "HBO2.cl": {
-        "nuevo_id": "HBO2.cl",
+        "nuevo_id": "mi.HBO2.cl",
         "nombre": "HBO 2 (Sur)",
         "traducir": false,
         "tmdb": true
       },
       "CanalHBOPlus.cl": {
-        "nuevo_id": "HBOPlus.cl",
+        "nuevo_id": "mi.HBOPlus.cl",
         "nombre": "HBO Plus",
         "traducir": false,
         "tmdb": true
       },
       "HBOFamily.cl": {
-        "nuevo_id": "HBOFamily.cl",
+        "nuevo_id": "mi.HBOFamily.cl",
         "nombre": "HBO Family",
         "traducir": false,
         "tmdb": true
       },
       "HBOSignature.cl": {
-        "nuevo_id": "HBOSignature.cl",
+        "nuevo_id": "mi.HBOSignature.cl",
         "nombre": "HBO Signature",
         "traducir": false,
         "tmdb": true
       },
       "HBOPop.cl": {
-        "nuevo_id": "HBOPop.cl",
+        "nuevo_id": "mi.HBOPop.cl",
         "nombre": "HBO Pop",
         "traducir": false,
         "tmdb": true
@@ -79,43 +79,43 @@
     "tz_forzada": null,
     "canales": {
       "StarzEncoreEspanol.us": {
-        "nuevo_id": "StarzEncoreEspanol.us",
+        "nuevo_id": "mi.StarzEncoreEspanol.us",
         "nombre": "Starz Encore Español",
         "traducir": true,
         "tmdb": true
       },
       "StarzEncoreFamily.us": {
-        "nuevo_id": "StarzEncoreFamily.us",
+        "nuevo_id": "mi.StarzEncoreFamily.us",
         "nombre": "Starz Encore Family",
         "traducir": true,
         "tmdb": true
       },
       "HBOHits.us": {
-        "nuevo_id": "HBOHits.us",
+        "nuevo_id": "mi.HBOHits.us",
         "nombre": "HBO Hits",
         "traducir": true,
         "tmdb": true
       },
       "HBOComedy.us": {
-        "nuevo_id": "HBOComedy.us",
+        "nuevo_id": "mi.HBOComedy.us",
         "nombre": "HBO Comedy",
         "traducir": true,
         "tmdb": true
       },
       "HBOMovies.us": {
-        "nuevo_id": "HBOMovies.us",
+        "nuevo_id": "mi.HBOMovies.us",
         "nombre": "HBO Movies",
         "traducir": true,
         "tmdb": true
       },
       "HBODrama.us": {
-        "nuevo_id": "HBODrama.us",
+        "nuevo_id": "mi.HBODrama.us",
         "nombre": "HBO Drama",
         "traducir": true,
         "tmdb": true
       },
       "HBOLatino.us": {
-        "nuevo_id": "HBOLatino.us",
+        "nuevo_id": "mi.HBOLatino.us",
         "nombre": "HBO Latino",
         "traducir": true,
         "tmdb": true
