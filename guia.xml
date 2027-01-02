@@ -222,6 +222,12 @@
   <channel id="HBO2.cl">
     <display-name lang="es">HBO 2 (Sur)</display-name>
   </channel>
+  <channel id="StarzEncoreEspanol.us">
+    <display-name lang="es">Starz Encore Español</display-name>
+  </channel>
+  <channel id="StarzEncoreFamily.us">
+    <display-name lang="es">Starz Encore Family</display-name>
+  </channel>
   <programme start="20270102000000 -0300" stop="20270102020000 -0300" channel="hiperconectadostv.cl">
     <title lang="es">Tecnología en Hiperconectados</title>
     <desc lang="es">Señal televisiva chilena dedicada las 24 horas a la tecnología, la ciencia, los videojuegos y el entretenimiento digital, con análisis de tendencias, gadgets, entrevistas e innovación.</desc>
