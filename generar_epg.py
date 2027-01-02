@@ -1,4 +1,5 @@
 import os
+import time
 import re
 import json
 import gzip
@@ -50,13 +51,9 @@ def traducir_texto(texto, lang_xml=None):
         return texto_limpio
     if texto_limpio in cache_trad:
         return cache_trad[texto_limpio]
+    # Traducir y guardar en caché (respetando máximo 3 peticiones/seg)
     try:
-        if not lang_xml or not lang_xml.lower().startswith("en"):
-            if detect(texto_limpio) == "es":
-                return texto_limpio
-    except LangDetectException:
-        return texto_limpio
-    try:
+        time.sleep(0.35)
         traducido = traductor.translate(texto_limpio)
         if traducido:
             cache_trad[texto_limpio] = traducido
