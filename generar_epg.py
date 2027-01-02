@@ -4,6 +4,7 @@ import json
 import gzip
 import datetime
 import urllib.request
+import urllib.parse
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 import xml.sax.saxutils as saxutils
@@ -16,8 +17,10 @@ inicio_dia = ahora.replace(hour=0, minute=0, second=0, microsecond=0)
 
 TOTAL_DIAS = 14
 ARCHIVO_CACHE = "cache_traducciones.json"
+ARCHIVO_CACHE_TMDB = "cache_tmdb.json"
+TMDB_API_KEY = os.environ.get("TMDB_API_KEY", "").strip()
 
-# Cargar o inicializar caché de traducciones
+# Cargar cachés
 cache_trad = {}
 if os.path.exists(ARCHIVO_CACHE):
     try:
@@ -26,8 +29,17 @@ if os.path.exists(ARCHIVO_CACHE):
     except Exception:
         cache_trad = {}
 
+cache_tmdb = {}
+if os.path.exists(ARCHIVO_CACHE_TMDB):
+    try:
+        with open(ARCHIVO_CACHE_TMDB, "r", encoding="utf-8") as f:
+            cache_tmdb = json.load(f)
+    except Exception:
+        cache_tmdb = {}
+
 traductor = GoogleTranslator(source="auto", target="es")
 cache_modificado = False
+cache_tmdb_modificado = False
 
 def traducir_texto(texto, lang_xml=None):
     global cache_modificado
@@ -53,6 +65,100 @@ def traducir_texto(texto, lang_xml=None):
     except Exception as e:
         print(f"Aviso traducción omitida: {e}")
     return texto_limpio
+
+def tmdb_get(endpoint, params):
+    if not TMDB_API_KEY:
+        return None
+    params["api_key"] = TMDB_API_KEY
+    params["language"] = "es-MX"
+    url = f"https://themoviedb.org{endpoint}?{urllib.parse.urlencode(params)}"
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except Exception:
+        return None
+
+def enriquecer_con_tmdb(titulo, subtitulo="", codigo_ep="", desc=""):
+    """Consulta TMDb (es-MX) para obtener nombre oficial, episodio y sinopsis."""
+    global cache_tmdb_modificado
+    if not TMDB_API_KEY or not titulo:
+        return titulo, subtitulo, codigo_ep, desc
+
+    clave = f"{titulo.strip().lower()}|{subtitulo.strip().lower()}|{codigo_ep.strip().upper()}"
+    if clave in cache_tmdb:
+        res = cache_tmdb[clave]
+        return (
+            res.get("titulo") or titulo,
+            res.get("subtitulo") or subtitulo,
+            res.get("codigo_ep") or codigo_ep,
+            res.get("desc") or desc
+        )
+
+    nuevo_titulo = titulo
+    nuevo_sub = subtitulo
+    nuevo_cod = codigo_ep
+    nueva_desc = desc
+
+    es_serie = bool(codigo_ep or subtitulo)
+
+    if es_serie:
+        data = tmdb_get("search/tv", {"query": titulo})
+        if data and data.get("results"):
+            serie = data["results"][0]
+            serie_id = serie["id"]
+            nuevo_titulo = serie.get("name") or titulo
+            if serie.get("overview") and len(serie["overview"]) > len(nueva_desc):
+                nueva_desc = serie["overview"]
+
+            # Caso A: Ya tenemos T01E02 -> buscar título y sinopsis del episodio
+            match = re.match(r"T(\d+)E(\d+)", codigo_ep, re.IGNORECASE)
+            if match:
+                t_num, e_num = int(match.group(1)), int(match.group(2))
+                ep_data = tmdb_get(f"tv/{serie_id}/season/{t_num}/episode/{e_num}", {})
+                if ep_data:
+                    if ep_data.get("name"):
+                        nuevo_sub = ep_data["name"]
+                    if ep_data.get("overview"):
+                        nueva_desc = ep_data["overview"]
+
+            # Caso B: Tenemos subtítulo pero NO código (ej. HBO2.mx) -> buscar qué episodio es
+            elif subtitulo:
+                detalles = tmdb_get(f"tv/{serie_id}", {})
+                num_temps = detalles.get("number_of_seasons", 1) if detalles else 1
+                for t_idx in range(1, min(num_temps + 1, 10)):
+                    temp_data = tmdb_get(f"tv/{serie_id}/season/{t_idx}", {})
+                    if not temp_data:
+                        continue
+                    encontrado = False
+                    for ep_item in temp_data.get("episodes", []):
+                        ep_nombre = (ep_item.get("name") or "").strip().lower()
+                        if ep_nombre and (subtitulo.strip().lower() in ep_nombre or ep_nombre in subtitulo.strip().lower()):
+                            nuevo_sub = ep_item.get("name") or subtitulo
+                            nuevo_cod = f"T{t_idx:02d}E{ep_item['episode_number']:02d}"
+                            if ep_item.get("overview"):
+                                nueva_desc = ep_item["overview"]
+                            encontrado = True
+                            break
+                    if encontrado:
+                        break
+    else:
+        # Película
+        data = tmdb_get("search/movie", {"query": titulo})
+        if data and data.get("results"):
+            peli = data["results"][0]
+            nuevo_titulo = peli.get("title") or titulo
+            if peli.get("overview") and len(peli["overview"]) > len(nueva_desc):
+                nueva_desc = peli["overview"]
+
+    cache_tmdb[clave] = {
+        "titulo": nuevo_titulo,
+        "subtitulo": nuevo_sub,
+        "codigo_ep": nuevo_cod,
+        "desc": nueva_desc
+    }
+    cache_tmdb_modificado = True
+    return nuevo_titulo, nuevo_sub, nuevo_cod, nueva_desc
 
 def extraer_codigo_episodio(prog_elem):
     for ep in prog_elem.findall("episode-num"):
@@ -97,17 +203,14 @@ def a_minutos(hora_str):
     partes = hora_str.split(":")
     return int(partes[0]) * 60 + (int(partes[1]) if len(partes) > 1 else 0)
 
-# Cargar canales propios
 with open("canales.json", "r", encoding="utf-8") as f:
     canales_propios = json.load(f)
 
-# Cargar canales externos JSON (si existe externos.json)
 canales_externos = []
 if os.path.exists("externos.json"):
     with open("externos.json", "r", encoding="utf-8") as f:
         canales_externos = json.load(f)
 
-# Cargar fuentes XML/XML.GZ externas (si existe xml_externos.json)
 fuentes_xml = []
 if os.path.exists("xml_externos.json"):
     with open("xml_externos.json", "r", encoding="utf-8") as f:
@@ -275,6 +378,7 @@ for fuente in fuentes_xml:
             cfg_canal = mapa_canales[orig_channel]
             nuevo_cid = saxutils.escape(cfg_canal["nuevo_id"])
             debe_traducir = cfg_canal.get("traducir", False)
+            usar_tmdb = cfg_canal.get("tmdb", False)
             
             start_raw = prog.get("start")
             stop_raw = prog.get("stop")
@@ -293,13 +397,20 @@ for fuente in fuentes_xml:
             sub_txt = (sub_el.text or "") if sub_el is not None else ""
             desc_txt = (desc_el.text or "") if desc_el is not None else ""
             cat_txt = (cat_el.text or "") if cat_el is not None else ""
+            codigo_ep = extraer_codigo_episodio(prog)
             
+            # 1. Enriquecer con TMDb (si está activado en el canal)
+            if usar_tmdb:
+                titulo_txt, sub_txt, codigo_ep, desc_txt = enriquecer_con_tmdb(
+                    titulo_txt, sub_txt, codigo_ep, desc_txt
+                )
+            
+            # 2. Traducir solo si aún queda texto en inglés y está activado
             if debe_traducir:
                 titulo_txt = traducir_texto(titulo_txt, title_el.get("lang") if title_el is not None else None)
                 sub_txt = traducir_texto(sub_txt, sub_el.get("lang") if sub_el is not None else None)
                 desc_txt = traducir_texto(desc_txt, desc_el.get("lang") if desc_el is not None else None)
                 
-            codigo_ep = extraer_codigo_episodio(prog)
             titulo_final = construir_titulo(titulo_txt, sub_txt, codigo_ep)
             
             lineas.append(f'  <programme start="{str_inicio}" stop="{str_fin}" channel="{nuevo_cid}">')
@@ -329,5 +440,9 @@ with gzip.open("guia.xml.gz", "wt", encoding="utf-8") as f:
 if cache_modificado:
     with open(ARCHIVO_CACHE, "w", encoding="utf-8") as f:
         json.dump(cache_trad, f, ensure_ascii=False, indent=2)
+
+if cache_tmdb_modificado:
+    with open(ARCHIVO_CACHE_TMDB, "w", encoding="utf-8") as f:
+        json.dump(cache_tmdb, f, ensure_ascii=False, indent=2)
 
 print("EPG completa generada con éxito.")
