@@ -36,5 +36,24 @@
         "tmdb": true
       }
     }
+  },
+  {
+    "nombre_fuente": "Open-EPG USA",
+    "url": "https://www.open-epg.com/files/unitedstates.xml.gz",
+    "tz_forzada": null,
+    "canales": {
+      "HBO.mx": {
+        "nuevo_id": "StarzEncoreEspanol.us",
+        "nombre": "Starz Encore Español",
+        "traducir": true,
+        "tmdb": true
+      },
+      "HBO2.mx": {
+        "nuevo_id": "StarzEncoreFamily.us",
+        "nombre": "Starz Encore Family",
+        "traducir": true,
+        "tmdb": true
+      }
+    }
   }
 ]
